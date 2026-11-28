@@ -289,3 +289,10 @@ GNU General Public License v3.0.
 
 Used in: data/community-gpl (tarekmania-confirmed), from commit 17f4511: confirmed.json, which it builds partly
 from SixNG (GPL-3.0). Its dictionary.json stays in the MIT index as before (see above).
+
+## NeonTideVI/neon-tide
+
+Used in: data/community-gpl (neon-tide), from commit ca22e28b: the vehicle preset ids in
+neon-save-editor/src/presets.rs and lowline_police from neon-save-editor/src/vehicles.rs (ids only, not display names
+or descriptions). GNU General Public License v3.0 or later. Neon Tide takes the preset ids from the SixStarMods vehicle
+list (https://sixstarmods.com/wiki/vehicles/), which reads them from the game files; credit to both.

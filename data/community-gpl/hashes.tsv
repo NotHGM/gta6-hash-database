@@ -28,6 +28,7 @@ hash	names	sources	in_mit_index
 002b79a4	Param	sixng	yes
 002c6620	entity_set_style_9	two-play-openrage	yes
 002d479b	CAmbientModelVariations	two-play-openrage	yes
+002eb6cd	caddy_csc_mlm_initiation_preset1	neon-tide	
 002f77d9	pedappearance	tarekmania-confirmed	yes
 003102ba	UNUSED_58	sixng	yes
 0033f2ae	CircleTestsMoveDistToTestNewPos	two-play-openrage	yes
@@ -175,6 +176,7 @@ hash	names	sources	in_mit_index
 01bd4a73	fSoundRange_CarHighSpeed	two-play-openrage	yes
 01c8b896	SprintExhausted	two-play-openrage	yes
 01cb4c06	FlashFxLightEnabled	two-play-openrage	yes
+01cbdef4	cypher_unique_resto_preset1	neon-tide	
 01cc794f	BumpTexture	two-play-openrage	yes
 01cd1657	splashLodVfxRange	two-play-openrage	yes
 01d135df	VEH_INTERIORLIGHT	sixng	yes
@@ -311,6 +313,7 @@ hash	names	sources	in_mit_index
 02f8596e	FileTable	two-play-openrage	yes
 02f8e2cd	HudAccuracy	two-play-openrage	yes
 02fd6767	DoorInteraction	sixng	yes
+0302bd72	slamvan_unique_tw7_22_whs1_preset1	neon-tide	
 03065e0d	occlusionsampler	two-play-openrage	yes
 0307d588	VEHICLE_TYPE_TRAILER	two-play-openrage	yes
 030a2ecb	camCinematicHeliTrackingShotMetadata	two-play-openrage	yes
@@ -319,6 +322,7 @@ hash	names	sources	in_mit_index
 030cee92	FLAG_TWO_DOORS_ONE_SEAT	sixng,two-play-openrage	yes
 030e805b	BOTTOM	sixng	yes
 0312b64a	ProbabilityWeighting	two-play-openrage	yes
+03149f19	boxville_unique_grassrivers_cherrypopper_preset1	neon-tide	
 0317daa2	mp_bullettimeparams	two-play-openrage	yes
 031941e5	MeleeCooldown	sixng	yes
 031984d1	CVehicleConditionRoofState	two-play-openrage	yes
@@ -396,6 +400,7 @@ hash	names	sources	in_mit_index
 03d865b9	MaxThrottle	two-play-openrage	yes
 03da2d17	AT_THROW_TARGET	sixng	yes
 03dba839	LevelSettings	sixng	
+03ddeef4	penumbra_unique_capri_pink_preset1	neon-tide	
 03de492e	VEH_HANDLER_FRAME_3	sixng	yes
 03e3e512	plate_f	tarekmania-confirmed	
 03e44956	CarryingLayer	sixng	yes
@@ -422,6 +427,7 @@ hash	names	sources	in_mit_index
 041e96fa	SnapOpen	sixng	yes
 041ebd1d	AspectRatio	two-play-openrage	yes
 041f1086	set_lighting_wall_tint08	two-play-openrage	yes
+0420945d	baller2_unique_belville_goldenwheels_preset1	neon-tide	
 04220f8a	INPUT_DOCUMENT_SCROLL_DOWN_ONLY	sixng	yes
 04225e3d	MinTargetOffsetX	two-play-openrage	yes
 04238e38	LOADINGSCREEN_CONTEXT_LOADLEVEL	sixng,two-play-openrage	yes
@@ -434,6 +440,7 @@ hash	names	sources	in_mit_index
 0431f205	FollowOrientationConing	two-play-openrage	yes
 04321501	MaxDistanceForFineAimScaling	two-play-openrage	yes
 0433a1aa	goffsetscale0	two-play-openrage	yes
+04364df2	sanchez_mudclubraces_preset3	neon-tide	
 043693f5	HorseSpeeds	sixng	yes
 0436dea3	camThirdPersonCameraMetadataPivotOverBoungingBoxSettings	two-play-openrage	yes
 043770f4	vfxRoomSetups	two-play-openrage	yes
@@ -459,6 +466,7 @@ hash	names	sources	in_mit_index
 04585b94	OVERRIDE_HEADING	sixng	yes
 04590cde	iHeadingRandomizationTimeMax	two-play-openrage	yes
 0459b216	Force	sixng,two-play-openrage	yes
+0459c52d	riataclassic_excon_projectcars_preset1	neon-tide	
 045c8237	ActivityShops	sixng	
 045f2b93	MOUSE_AXIS_MAX	sixng,two-play-openrage	yes
 04605914	VFXGROUP_METAL_THIN	sixng	yes
@@ -469,6 +477,7 @@ hash	names	sources	in_mit_index
 0468df9b	set_int_mod_construction_02	two-play-openrage	yes
 046a198d	BlipRadius	sixng	yes
 0473e496	AttachMatrixDampingPitchHardLimits	two-play-openrage	yes
+047844df	italirsx_unique_crosstown_statusauto_preset1	neon-tide	
 0479ca7c	OffsetBlendRate	two-play-openrage	yes
 047a1de0	CLevelData	two-play-openrage	yes
 047a6899	gun_range_blocker_set	two-play-openrage	yes
@@ -611,6 +620,7 @@ hash	names	sources	in_mit_index
 05c610f2	MinHeadShotDistancePlayer	two-play-openrage	yes
 05c665ba	MENU_OPTION_REPLAY_AUTO_SAVE_RECORDING	two-play-openrage	yes
 05c68bbd	Tunings	sixng	yes
+05e0fdb3	chino_ie_seniorvigilante_preset1	neon-tide	
 05e73455	Disc	sixng	yes
 05e9c19e	primerGradientStart	tarekmania-confirmed	
 05ed6356	layer_mess_c	two-play-openrage	yes
@@ -720,6 +730,7 @@ hash	names	sources	in_mit_index
 06e543ff	DefaultClimbDownWaterClipId	two-play-openrage	yes
 06e5580e	lowLodBuoyancyHeightOffset	two-play-openrage	yes
 06e80f90	MayJump	sixng,two-play-openrage	yes
+06ec0aec	picador_unique_frogswater_psychedelic_preset1	neon-tide	
 06ecc62d	Scale_	two-play-openrage	yes
 06ef54f4	skipTags	sixng	
 06ef5ad7	PedDist	sixng	yes
@@ -862,6 +873,7 @@ hash	names	sources	in_mit_index
 081cf6ba	DefaultPos	sixng	yes
 081ee3a3	RemoveTags	sixng	yes
 0826a598	BuddyCoverFire	sixng	yes
+0827cb1b	gauntlet4_excon_mascotmystery_preset1	neon-tide	
 08284007	LayoutNodeList	two-play-openrage	yes
 082a06c6	aircraftSectionDamageSmokePtFxEnabled	two-play-openrage	yes
 082b73cd	set_int_mod_trophy_crowd	two-play-openrage	yes
@@ -874,6 +886,7 @@ hash	names	sources	in_mit_index
 083fb5bd	CONTENT_VALIDATION_FILE	sixng	
 084275e1	types	two-play-openrage	yes
 08470577	CONTENT_UNLOCKING_META_FILE	sixng,two-play-openrage	yes
+084b316a	dominator7_unique_ambrosia_americanaracecar_preset1	neon-tide	
 084b978b	maxPitchRoll	two-play-openrage	yes
 084db6a8	iFrontX	two-play-openrage	yes
 085007d5	May	sixng	yes
@@ -1005,6 +1018,7 @@ hash	names	sources	in_mit_index
 0962093a	CanSlide	two-play-openrage	yes
 0962acf6	heathazetex1params	two-play-openrage	yes
 0965086b	FCT_SIGMOID	two-play-openrage	yes
+09695f4e	ganado_excon_orangecar_preset1	neon-tide	
 096a0a5a	RouteArrivalDistance	two-play-openrage	yes
 096ad21b	KitItem	sixng	yes
 096e8a5a	ForcedAllowed	sixng	yes
@@ -1022,6 +1036,7 @@ hash	names	sources	in_mit_index
 097d9199	MENU_OPTION_GAME_FLOW	two-play-openrage	yes
 097e49fb	SAT_GHOST	two-play-openrage	yes
 098481b6	AimOffsetEndPosMedFPSIdle	two-play-openrage	yes
+098bd363	enduro_unique_grassrivers_offroadmotorcycle_preset1	neon-tide	
 098df159	fMinScale	sixng	yes
 098f2e02	SecondaryEntity	sixng	yes
 098f71d4	BlendoutPhase	two-play-openrage	yes
@@ -1151,10 +1166,12 @@ hash	names	sources	in_mit_index
 0a9dd468	bStrong	sixng	yes
 0aa48a56	DriveByInfo	two-play-openrage	yes
 0aa66a6f	LOADINGSCREEN_CONTEXT_SWAP	two-play-openrage	yes
+0aa70462	avarus_unique_millport_strippedcar_preset1	neon-tide	
 0aaa9ab0	bApplyVehicleEMP	two-play-openrage	yes
 0aad372a	ShouldTerminateForDistanceToTarget	two-play-openrage	yes
 0aaef903	VEH_ARM3	sixng	yes
 0aafbcb8	INPUT_SELECT_WEAPON	two-play-openrage	yes
+0ab22d5b	caddy_golfclub_birthdayballoons_preset1	neon-tide	
 0abc0f5b	Hot	sixng	yes
 0abc9320	downtown_hipsters	two-play-openrage	yes
 0abdbbec	WallProbeDistance	two-play-openrage	yes
@@ -1247,6 +1264,7 @@ hash	names	sources	in_mit_index
 0b578639	EXP_TAG_MOLOTOV	sixng	yes
 0b57b5ca	standard_player_male	two-play-openrage	yes
 0b594642	IdealTurnApproachRateSlow	two-play-openrage	yes
+0b5a1449	manana_excon_sidewalkshooting_preset1	neon-tide	
 0b5d9356	vfxPedFootPtFxInfos	two-play-openrage	yes
 0b5f349b	WeightMultiplier	sixng	yes
 0b6060ff	set_int_mod_booth_ben	two-play-openrage	yes
@@ -1419,6 +1437,7 @@ hash	names	sources	in_mit_index
 0cd3c328	RoofDown	sixng	yes
 0cd3e2bb	CScenarioConditionPopulation	two-play-openrage	yes
 0cdb9594	noise2sampler	two-play-openrage	yes
+0cddb44c	youga2_discoverable_pyschic_preset1	neon-tide	
 0cdf9db3	VehicleCoverBoundOffsetInfos	two-play-openrage	yes
 0ce1333f	MaxNoTargetPitch	two-play-openrage	yes
 0ce1ce49	Radio_Genre_Club_Pop	sixng	
@@ -1466,6 +1485,7 @@ hash	names	sources	in_mit_index
 0d3fed13	Simple	sixng	yes
 0d40509e	Stuck	sixng	yes
 0d40ba4b	vfxGroup	two-play-openrage	yes
+0d410244	dubsta_unique_rialtoislands_red_preset1	neon-tide	
 0d44063e	BONETAG_L_FINGER22	two-play-openrage	yes
 0d447392	gunclubwallhooks	two-play-openrage	yes
 0d4522af	clutter	two-play-openrage	yes
@@ -1491,6 +1511,7 @@ hash	names	sources	in_mit_index
 0d810651	StartModel	sixng,two-play-openrage	yes
 0d815dc8	veh_poor_mp	two-play-openrage	yes
 0d8649b2	CAgitatedConditionIsFlippingOff	two-play-openrage	yes
+0d86c547	kamacho_cmp_polilla_safehouse_preset1	neon-tide	
 0d8948a5	BOAR	two-play-openrage	yes
 0d89b4ab	specfalloffadjust	two-play-openrage	yes
 0d8b2581	EmergencyService	sixng	yes
@@ -1509,6 +1530,7 @@ hash	names	sources	in_mit_index
 0db31bdd	AbilityType	two-play-openrage	yes
 0db3abbe	EVehicleModelColorMetallic_7	sixng,two-play-openrage	yes
 0db3be88	MotionState_Crouch_Idle	sixng,two-play-openrage	yes
+0db71d5f	volatus_unique_airport_bluecamo_preset1	neon-tide	
 0dbb104f	splashWadePtFxSizeEvoMax	two-play-openrage	yes
 0dbbbcf1	pedFlags	sixng	
 0dbd7ccf	ClipSet	two-play-openrage	yes
@@ -1563,6 +1585,7 @@ hash	names	sources	in_mit_index
 0e307dd4	water_splash_plane_in	two-play-openrage	yes
 0e3117bd	Content	sixng,two-play-openrage	yes
 0e319597	fTractionCurveMin	two-play-openrage	yes
+0e3292e8	mobilityscooter_unique_pinkpattern_preset1	neon-tide	
 0e34dd4a	INPUT_MELEE_BLOCK	sixng,two-play-openrage	yes
 0e35a5c9	TYPE_BOUNCE_IN	sixng	yes
 0e373713	CTaskNMBrace__Tunables__VelocityLimits	two-play-openrage	yes
@@ -1695,6 +1718,7 @@ hash	names	sources	in_mit_index
 0f7bbe65	crime	sixng	yes
 0f7be0bf	bFoundFaceAnimation	two-play-openrage	yes
 0f7c83ca	BoundBox	two-play-openrage	yes
+0f7cea84	elegy_csc_streetracer_postmod_preset1	neon-tide	
 0f7e6731	StepOutX	two-play-openrage	yes
 0f7ecbf5	DLC_SCRIPT_METAFILE	two-play-openrage	yes
 0f813386	CScenarioSniperInfo	two-play-openrage	yes
@@ -1996,6 +2020,7 @@ hash	names	sources	in_mit_index
 12196d1c	sblade_3_lfast	two-play-openrage	yes
 1219c47e	EXP_TAG_VEHICLEMINE	two-play-openrage	yes
 121dcabe	rage__cutfScreenFadeEventArgs	two-play-openrage	yes
+1220ebb7	caracara4x4_unique_portgellhorn_kolt_preset1	neon-tide	
 12212f41	DamageMotionBlurDuration	two-play-openrage	yes
 1224c299	CTaskMotionSwimming__Tunables__ScubaMaskProp | fCargoFuel	two-play-openrage	yes
 1227e5ba	Manifest	sixng	yes
@@ -2068,6 +2093,7 @@ hash	names	sources	in_mit_index
 12ba4916	ProximityFuseTimeVehicleMin	two-play-openrage	yes
 12baffe2	ActionType	two-play-openrage	yes
 12bcdf71	txyn_texture	two-play-openrage	yes
+12bee238	emerus_excon_cargo_preset1	neon-tide	
 12c3baf2	CoverLeftIncreaseModifier	two-play-openrage	yes
 12c7a3a2	IntialAngle	two-play-openrage	yes
 12ca7a23	Param8	sixng	yes
@@ -2141,6 +2167,7 @@ hash	names	sources	in_mit_index
 1347f41c	Evaluator	sixng	yes
 13489a64	studio_lo_booze_a	two-play-openrage	yes
 134b39c9	CAnimSceneBoolean	two-play-openrage	yes
+134c1165	sanchez_excon_killerkaren_preset1	neon-tide	
 134c3d58	CEventDataResponseTaskShockingEventStopAndStare	two-play-openrage	yes
 134dd4ee	KneeHeight	two-play-openrage	yes
 134e65c2	BF_CanFlank	two-play-openrage	yes
@@ -2213,6 +2240,7 @@ hash	names	sources	in_mit_index
 13d14fa4	range	two-play-openrage	yes
 13d508b5	LinearVZForPitchRatioMax	two-play-openrage	yes
 13d6ff8b	Under	sixng	yes
+13d7a18d	cypher_unique_crosstown_statusauto_preset1	neon-tide	
 13d7b246	misc_r	sixng,two-play-openrage	yes
 13dc33ec	EXP_TAG_GRENADE	sixng	yes
 13df26c0	MaxValidBirdDistance	two-play-openrage	yes
@@ -2271,6 +2299,7 @@ hash	names	sources	in_mit_index
 1442eb2f	ShouldAttachToFollowPedSeat	two-play-openrage	yes
 1443b000	RequiresBasicPhysicsConstraint	sixng	
 1443b586	set_box_sanitation	two-play-openrage	yes
+144530d7	tempesta_mis_robber_gtvhcl_aftermath_preset1	neon-tide	
 1445769d	DistanceToStartTrackHead	two-play-openrage	yes
 1445c10c	RelativeAttachSpringConstantLimitsForPassengers	two-play-openrage	yes
 1447dedf	splashOutPtFxSpeedUpwardEvoMin	two-play-openrage	yes
@@ -2299,6 +2328,7 @@ hash	names	sources	in_mit_index
 148636d9	DontApplyPostOpenBreakoutAngleUntilInteractionFinished	sixng	
 1488498d	gang_chinese	two-play-openrage	yes
 1489a048	Max	sixng,two-play-openrage	yes
+148e3b60	cavalcade3_unique_downtown_narcoscar_preset1	neon-tide	
 148f0cb7	SGeneralPauseDataConfig	two-play-openrage	yes
 14903c9a	NumWoundsToScarsOnDeathSP	two-play-openrage	yes
 14918c60	KIT_SETTINGS	sixng	yes
@@ -2310,6 +2340,7 @@ hash	names	sources	in_mit_index
 149887bf	shockingEventAudioRangeOverride	two-play-openrage	yes
 1498a07a	palettecolor1	two-play-openrage	yes
 149a9422	guseshadows	two-play-openrage	yes
+149b25ef	polmav_unique_policespecial_preset1	neon-tide	
 149c21c8	aircraftSectionDamageSmokePtFxName	two-play-openrage	yes
 14a132fe	FirstPersonSmoothRateToSlowSteering	two-play-openrage	yes
 14a2a927	Exchanges	two-play-openrage	yes
@@ -2325,6 +2356,7 @@ hash	names	sources	in_mit_index
 14b35c74	fSoundRange_BarelyAudible	two-play-openrage	yes
 14b612ef	veh_bikes	two-play-openrage	yes
 14b6a5ee	LEG_RIGHT_FRONT	sixng	yes
+14b94cea	woodland_unique_keylento_hippy_preset1	neon-tide	
 14bd9e2f	UseReturnOvershoot	two-play-openrage	yes
 14c01f86	DistanceScalingFactorForDof	two-play-openrage	yes
 14c48aa6	kernelparam	two-play-openrage	yes
@@ -2637,6 +2669,7 @@ hash	names	sources	in_mit_index
 1789b914	KEY_E	sixng,two-play-openrage	yes
 178a3f92	PathFinding	two-play-openrage	yes
 178c335b	naSET_Veh_Offroad	sixng	yes
+178f37a4	yougaxl_unique_millport_strippedcar_preset1	neon-tide	
 179010b1	InRangePlayerDistanceThreshold	two-play-openrage	yes
 17916a8f	EXP_TAG_OPPRESSOR2_CANNON	two-play-openrage	yes
 1791cc49	TurnToFacePlayerStanding	two-play-openrage	yes
@@ -2714,6 +2747,7 @@ hash	names	sources	in_mit_index
 183d98a1	VFXGROUP_ASH	sixng	yes
 18427a0a	IsJasonOrLucia	sixng	
 1844403f	HasIncomingEdges	two-play-openrage	yes
+184543ff	mobilityscooter_unique_retro_preset1	neon-tide	
 184932e4	PoseMatcherName	two-play-openrage	yes
 184a7826	FLAG_FLEE_FROM_COMBAT	sixng,two-play-openrage	yes
 184f8e22	AccessableSeats	two-play-openrage	yes
@@ -2729,6 +2763,7 @@ hash	names	sources	in_mit_index
 185f047c	matdiffusecolor	two-play-openrage	yes
 18621b5d	WeaponAccuracyModifierForEvasiveMovement	two-play-openrage	yes
 186250ba	set_int_02_security	two-play-openrage	yes
+1868974c	erode_excon_forestfigure_preset1	neon-tide	
 186c73ee	Sonar	sixng,two-play-openrage	yes
 186dd95b	taa	sixng	yes
 186fc68d	ReactToOtherEntity	two-play-openrage	yes
@@ -3099,6 +3134,7 @@ hash	names	sources	in_mit_index
 1bc84e35	C2dEffectConfig	two-play-openrage	yes
 1bcadd8f	StartThreshold	sixng	yes
 1bd1bb09	MENU_OPTION_ACTION_SEPARATOR	two-play-openrage	yes
+1bd38367	fcr_mis_club_scuffle_preset1	neon-tide	
 1bd6b58b	VehicleLodBias	two-play-openrage	yes
 1bd83bc6	iTexture	two-play-openrage	yes
 1bdbcf43	FlashLightBone	two-play-openrage	yes
@@ -3123,6 +3159,7 @@ hash	names	sources	in_mit_index
 1c09dd5c	DoubleDamping	two-play-openrage	yes
 1c0c19e1	MinTimeBetweenShootOutTiresGlobal	two-play-openrage	yes
 1c114e61	facialengine	tarekmania-confirmed	
+1c1470af	vigero3_unique_keylento_custom_preset1	neon-tide	
 1c149e9a	stenciltech	two-play-openrage	yes
 1c14fd40	LawVehicle	sixng	yes
 1c1561a9	PrimaryVehicle	sixng	yes
@@ -3137,6 +3174,7 @@ hash	names	sources	in_mit_index
 1c2f284a	HeadingCorrection	two-play-openrage	yes
 1c3053ec	CTunableObjectEntry	tarekmania-confirmed,two-play-openrage	yes
 1c33a259	CAgitatedConditionIsFleeing	two-play-openrage	yes
+1c34e01f	blazer4_mudclubraces_preset3	neon-tide	
 1c359634	debugPedName	two-play-openrage	yes
 1c365216	Witnesses	two-play-openrage	yes
 1c378472	fFadeOutGameDuration	two-play-openrage	yes
@@ -3151,6 +3189,7 @@ hash	names	sources	in_mit_index
 1c456d71	MaxHandleHeightDiff	two-play-openrage	yes
 1c467713	ShouldTerminateForOcclusion	two-play-openrage	yes
 1c470c1b	CameraPosition	sixng	yes
+1c47e318	squalo_unique_portgellhorn_90s_preset1	neon-tide	
 1c489b94	aiFlags	sixng	yes
 1c4929eb	IsDoor	sixng,two-play-openrage	yes
 1c4f7a35	MENU_OPTION_ROLL_YAW_PITCH	two-play-openrage	yes
@@ -3222,6 +3261,7 @@ hash	names	sources	in_mit_index
 1cd9a535	fStoppieBalancePoint	two-play-openrage	yes
 1cdd71c5	matrixGlobalVarName	two-play-openrage	yes
 1ce177b3	disableDrivebySeatSecondary	two-play-openrage	yes
+1ce31f57	cliffhanger_unique_gellhorn_metal_preset1	neon-tide	
 1ce6aa83	DisableTimeslicingHeadingThresholdD	two-play-openrage	yes
 1ce9ebce	AngleForMin	two-play-openrage	yes
 1cea2183	alta_business	two-play-openrage	yes
@@ -3381,6 +3421,7 @@ hash	names	sources	in_mit_index
 1e5f3ef1	GAME_SHAPE_LAYER_FILE	sixng	
 1e5fc6fb	Comparison	sixng,two-play-openrage	yes
 1e631276	CombatEntryPickUpPullUpRate	two-play-openrage	yes
+1e64b305	shifter_unique_keylento_shrimpandsave_preset1	neon-tide	
 1e64f584	ped_tint_hair	tarekmania-confirmed	
 1e650a10	StayUpright	two-play-openrage	yes
 1e65a3dc	gperspectiveshearparams1	two-play-openrage	yes
@@ -3426,6 +3467,7 @@ hash	names	sources	in_mit_index
 1ed7d804	minMult	sixng	yes
 1ed8b497	filePath	sixng	yes
 1ed90ff2	EnterClipId	two-play-openrage	yes
+1ed9ab07	bobcatxl_unique_capri_flamingo_preset1	neon-tide	
 1edcbb93	entity_set_container	two-play-openrage	yes
 1edf7421	camControlHelperMetadataViewModeSettings	two-play-openrage	yes
 1ee0fc12	Navigation	sixng	yes
@@ -3455,6 +3497,7 @@ hash	names	sources	in_mit_index
 1f4552de	InventoryTag	sixng	yes
 1f4b17e4	ePark_Exit	sixng	yes
 1f4de481	DA_DISABLE_IN_FIRST_PERSON	sixng,two-play-openrage	yes
+1f500350	tempesta_excon_police_oceanbeach_preset1	neon-tide	
 1f50320b	LeanSidewaysAngleSmoothingRateMin	two-play-openrage	yes
 1f5173cc	MinDistToPlayEntryAnim	two-play-openrage	yes
 1f5634df	entity_set_bombs	two-play-openrage	yes
@@ -3550,6 +3593,7 @@ hash	names	sources	in_mit_index
 201c6a35	EntityMayNotAlwaysExist	two-play-openrage	yes
 20245319	stateNameRegions	tarekmania-confirmed	
 20265bdb	TextureSetName	two-play-openrage	yes
+20269d0b	mobilityscooter_unique_camodrunk_preset1	neon-tide	
 202ee4ae	Suspect	sixng	yes
 20316255	RAGDOLL_BUTTOCKS	two-play-openrage	yes
 2032007b	CNmMessage	two-play-openrage	yes
@@ -3613,6 +3657,7 @@ hash	names	sources	in_mit_index
 20d16b4b	redoff	two-play-openrage	yes
 20d38b35	Lang	sixng	yes
 20d4a18b	EXP_TAG_BURIEDMINE	two-play-openrage	yes
+20d6702f	yougaxl_unique_keylento_customwrap_preset1	neon-tide	
 20d8a94b	ChancePlayingInitalTurnAnimBigReact	two-play-openrage	yes
 20dc8e7f	VEH_MISC_A	sixng	yes
 20dd97b7	Hide	sixng	yes
@@ -3627,6 +3672,7 @@ hash	names	sources	in_mit_index
 20ea69f4	FireSpawnDelayMin	two-play-openrage	yes
 20eb3eb1	fAccuracyReductionFloor	two-play-openrage	yes
 20ec66c1	billboard	two-play-openrage	yes
+20eebb17	carbonrs_excon_hangingtree_preset1	neon-tide	
 20ef093c	gpuPtFxMaxLevelFullWind	two-play-openrage	yes
 20efd92d	MinUnarmedDrivebyYawIfWindowRolledUp	two-play-openrage	yes
 20f3d23e	exteriorVisibiltyDepth	sixng,two-play-openrage	yes
@@ -3700,6 +3746,7 @@ hash	names	sources	in_mit_index
 218346ed	set_mod2_style_07	two-play-openrage	yes
 21850d51	ON_FALSE	sixng	
 21895507	StopThreshold	sixng	yes
+218a42c8	vamos_excon_robbersmystery_preset1	neon-tide	
 218dfa80	StartLocomotionHeadingDeltaBlendoutThreshold	two-play-openrage	yes
 21912021	MENU_UNIQUE_ID_PARTY_OPTIONS	two-play-openrage	yes
 21927282	Global	sixng	yes
@@ -3840,7 +3887,9 @@ hash	names	sources	in_mit_index
 22e37d1f	cached	two-play-openrage	yes
 22ee85d1	fProbeLength	sixng,two-play-openrage	yes
 22f010a4	BicycleInfo	two-play-openrage	yes
+22f02d4f	cruiser_excon_ghostbike_preset1	neon-tide	
 22f1daf8	OpenSafe	sixng	yes
+22fba983	yougaxl_amb_fortflaccid_preset1	neon-tide	
 22fbabac	set_mechanic_basic	two-play-openrage	yes
 22fd8635	vPos	sixng,two-play-openrage	yes
 23018a6d	TargetWeaponRange	sixng	yes
@@ -3885,6 +3934,7 @@ hash	names	sources	in_mit_index
 23518129	Pathing_Chase	sixng	yes
 23532a3b	compInfos	two-play-openrage	yes
 23533d30	MENU_UNIQUE_ID_LOBBY_LIST	two-play-openrage	yes
+235764f0	walton_unique_donk_preset1	neon-tide	
 235813c9	ragdollScale	sixng	yes
 2359684b	boneMask	two-play-openrage	yes
 235b6093	CalmingQuad	two-play-openrage	yes
@@ -3892,8 +3942,10 @@ hash	names	sources	in_mit_index
 23603e72	LOOT_DATA_FILE	sixng	yes
 2362a6c8	fSeatOffsetDistX	two-play-openrage	yes
 23631d07	fLostTargetTime	two-play-openrage	yes
+236436bf	furia_ie_mistakenvalet_preset1	neon-tide	
 2367433b	v_64_side_upper	two-play-openrage	yes
 23689354	RA_PROCESS_POST_HIT_RESULTS_ON_CONTACT_FRAME	two-play-openrage	yes
+236b45dd	duster_unique_frogswater_colourful_preset1	neon-tide	
 23762435	fMass	two-play-openrage	yes
 2376cfea	entity_set_art_3_nomod	two-play-openrage	yes
 237c5f1f	MENU_UNIQUE_ID_FRIENDS_MP	two-play-openrage	yes
@@ -3966,6 +4018,7 @@ hash	names	sources	in_mit_index
 241f9a16	TimeBetweenInvalidateInvalidDispatchVehicles	two-play-openrage	yes
 2420afd1	texturesampler_layer1	two-play-openrage	yes
 24251043	CPED_CONFIG_FLAG_VisibleOnScreen	sixng,two-play-openrage	yes
+2427c93d	vitello_unique_rialtoislands_celebrity_preset1	neon-tide	
 24284c53	IntensityLevelDecayMax	two-play-openrage	yes
 24294430	smoulderPtFxEnabled	two-play-openrage	yes
 2431fe84	FirstPersonDriveByRightRearPassengerIKOffset	two-play-openrage	yes
@@ -4035,6 +4088,7 @@ hash	names	sources	in_mit_index
 24a5159c	MinTime	two-play-openrage	yes
 24a6bf97	MinRotScale	two-play-openrage	yes
 24a6e9a1	ForceAllowDrivebyShootTires	sixng	
+24a93b08	cometretro_excon_rarevehicles_preset1	neon-tide	
 24a9e033	MinTimeToChangeChaseOnFootSpeed	two-play-openrage	yes
 24aa05c7	AttackFrequencyBestFighterMinInMs	two-play-openrage	yes
 24ab5b70	fBoxSideMult	two-play-openrage	yes
@@ -4423,6 +4477,7 @@ hash	names	sources	in_mit_index
 283586af	RA_IS_NON_MELEE_HIT_REACTION	two-play-openrage	yes
 283b7b9b	garage_decor_03	two-play-openrage	yes
 283bdf67	ImpactDirection	sixng	yes
+283ca5fb	caddy_unique_swamp_preset1	neon-tide	
 283d1a0c	EnableCompoundChats	sixng	yes
 283d5ca5	MOUNTED_THROW	two-play-openrage	yes
 283e1fef	CTaskAimGunFromCoverIntro__Tunables	two-play-openrage	yes
@@ -4443,6 +4498,7 @@ hash	names	sources	in_mit_index
 28571530	LightDistance	two-play-openrage	yes
 285735f7	CheckForObstructionEvenInClusters	two-play-openrage	yes
 28582048	Lead_Couple	sixng	
+2858d6bf	paragon_unique_waningsands_blackandgold_preset1	neon-tide	
 285a985d	DriveMultiplier	sixng	yes
 285bd054	PlayerPitchIdealRate	two-play-openrage	yes
 285cceca	Mod	sixng,tarekmania-confirmed	yes
@@ -4560,6 +4616,7 @@ hash	names	sources	in_mit_index
 2977ee0c	ScreenRatioForMaxFootRoomInTightSpace	two-play-openrage	yes
 297b0ffe	ExtraFleeDistance	two-play-openrage	yes
 297c95bc	ImmediateHighFallSpeedAi	two-play-openrage	yes
+297ce0d3	furia_unique_rialtoislands_leopard_preset1	neon-tide	
 297dbd85	HANDLING_TYPE_SEAPLANE	two-play-openrage	yes
 2983fe1e	UseDirectionalBreatheAdditives	two-play-openrage	yes
 29859094	PROCPLANT_NOSHADOW	two-play-openrage	yes
@@ -4690,6 +4747,7 @@ hash	names	sources	in_mit_index
 2aaab547	WHEEL_SMG	two-play-openrage	yes
 2aab17cb	ProcessGripAnim	two-play-openrage	yes
 2aab2549	AvoidanceProbeLength	two-play-openrage	yes
+2aad89ea	sovereign107_unique_kellycounty_whiteandturquoise_preset1	neon-tide	
 2ab72b48	specdesaturateintensity	two-play-openrage	yes
 2ab8e02c	Full	sixng	yes
 2aba02c9	entity_set_office	two-play-openrage	yes
@@ -4908,6 +4966,7 @@ hash	names	sources	in_mit_index
 2ca30b2e	Timid	sixng	yes
 2ca5ba08	CTaskNMOnFire__Tunables	two-play-openrage	yes
 2ca5c8ee	Use	sixng	yes
+2ca6bdbb	manchez_ptt_youngen_illegalgoodsstore_preset1	neon-tide	
 2cae4413	boundOffset	sixng	yes
 2cb3d4e3	CExtensionDefBuoyancy	sixng,two-play-openrage	yes
 2cb8ae62	LawSupport	sixng	yes
@@ -4964,6 +5023,7 @@ hash	names	sources	in_mit_index
 2d3fba3f	plateProbabilities	two-play-openrage	yes
 2d3fdd16	MP_STATS_DISPLAY_LIST_FILE	two-play-openrage	yes
 2d401380	AimAssistCapsuleMaxLengthFreeAimSniper	two-play-openrage	yes
+2d44696c	growler_excon_dancermystery_preset1	neon-tide	
 2d4481c0	UseEnclosedSearchRegions	two-play-openrage	yes
 2d468dfd	FadeMin	sixng	yes
 2d490184	WorldPitchLimits	two-play-openrage	yes
@@ -4976,6 +5036,7 @@ hash	names	sources	in_mit_index
 2d51d72b	CTaskNMBehaviour__Tunables__TunableForce	two-play-openrage	yes
 2d5482df	Tint	sixng,two-play-openrage	yes
 2d54c368	VehicleCollisionNormalPitchUnderVehicle	two-play-openrage	yes
+2d5543ac	caracara4x4_cmp_kolt_docks_preset1	neon-tide	
 2d5579ed	AngleForMax	two-play-openrage	yes
 2d57f6c3	DuckAndCoverCanTriggerForPlayerTime	two-play-openrage	yes
 2d5ec2a6	InitialHeadingWithRespectToLookAtToExtendStartPoistion	two-play-openrage	yes
@@ -5103,6 +5164,7 @@ hash	names	sources	in_mit_index
 2e871406	InitiallyDisabled	two-play-openrage	yes
 2e87b60a	swag_drugstatue3	two-play-openrage	yes
 2e882f6d	WeaponAimReloadEmptyClipId	two-play-openrage	yes
+2e8939ab	avarus_front_bikerbar_preset1	neon-tide	
 2e8b1d70	TrailFxRemovedOnImpact	sixng,two-play-openrage	yes
 2e8c608b	TargetDistanceFallOffMin	two-play-openrage	yes
 2e8c8664	pProps	two-play-openrage	yes
@@ -5194,6 +5256,7 @@ hash	names	sources	in_mit_index
 2f54d981	tracks	sixng,two-play-openrage	yes
 2f551907	RequestPriority	sixng	yes
 2f56ab83	DampenRootTargetWeight	two-play-openrage	yes
+2f56bea2	bison1800_police_excon_rarevehicles_preset1	neon-tide	
 2f57c0c6	EVENT_PLAYER_HAT_KNOCKED_OFF	sixng	yes
 2f584072	FlowSpeed	sixng	yes
 2f5becb9	NormalWeightPower	two-play-openrage	yes
@@ -5271,6 +5334,7 @@ hash	names	sources	in_mit_index
 2ff7a52b	vDestination	two-play-openrage	yes
 2ff8abf4	Apply	sixng,two-play-openrage	yes
 2ffa19a3	WeaponBlocked	sixng	yes
+2ffe9be7	hustler_unique_keylento_custom_preset1	neon-tide	
 30051281	uicolorxformoffset	two-play-openrage	yes
 30064373	DesiredOffset	sixng	yes
 30073f58	keyEntryData	two-play-openrage	yes
@@ -5396,6 +5460,7 @@ hash	names	sources	in_mit_index
 31252d87	WHEEL_RIFLE	two-play-openrage	yes
 3127c466	DefaultBeJackedDeadPedOnVehicleIntoWaterClipId	two-play-openrage	yes
 3129f253	UNUSED_15	sixng	yes
+312a6ab5	deviant_excon_projectcars_preset1	neon-tide	
 312c612c	OutroDuration	sixng	yes
 312dd170	startupScript	two-play-openrage	yes
 3132029f	EnableTacticalPointsWhenDefensive	sixng	
@@ -5544,6 +5609,7 @@ hash	names	sources	in_mit_index
 3288ad87	kSkinOnly	two-play-openrage	yes
 328ac28b	fintensity	two-play-openrage	yes
 328b86c5	INPUT_PARACHUTE_TURN_RIGHT_ONLY	sixng,two-play-openrage	yes
+328dcdd4	blista2_unique_portgellhorn_allthat_preset1	neon-tide	
 328f3101	Passed	sixng	yes
 328f860c	albedoPalette	tarekmania-confirmed	yes
 329098ae	CScenarioPhoneConversationInProgress	two-play-openrage	yes
@@ -5647,6 +5713,7 @@ hash	names	sources	in_mit_index
 337ef962	MinPercentage	sixng	yes
 3383fc3b	IsMutuallyExclusive	two-play-openrage	yes
 338e1522	PedPopulationFrameRate_Base	two-play-openrage	yes
+3390171f	stanierg2_unique_donk_preset1	neon-tide	
 33913e78	FLAG_USE_ROOT_AS_BASE_LOCKON_POS	two-play-openrage	yes
 3398d5da	MaxPassengersForAttraction	two-play-openrage	yes
 339b7281	letterindex2	two-play-openrage	yes
@@ -5760,6 +5827,7 @@ hash	names	sources	in_mit_index
 34904e4f	ShouldIgnoreVerticalPivotOffsetForFootRoom	two-play-openrage	yes
 34926b07	DM_COMMON	sixng	yes
 3493303a	PedPopulationCyclesPerFrameMP_Base	two-play-openrage	yes
+34980c21	volatus_unique_downtown_leonidapoint_preset1	neon-tide	
 349ba637	PROCPLANT_UNDERWATER	two-play-openrage	yes
 349c8d17	CanClimb	sixng	yes
 349d273f	tintmaskmetallic	tarekmania-confirmed	
@@ -5833,6 +5901,7 @@ hash	names	sources	in_mit_index
 351e3131	ShopName	sixng	yes
 351ff2f1	InMotionAlignmentVelocityTolerance	two-play-openrage	yes
 352031f9	PedPopulationFrameRate	two-play-openrage	yes
+352265cc	tempesta_unique_tequesta_iridescentgreen_preset1	neon-tide	
 3522fd1f	suncolor	two-play-openrage	yes
 35244737	uTimeBetweenLookBacks	two-play-openrage	yes
 3524c7b7	MultiplayerEnterExitJackVehicleRateModifier	two-play-openrage	yes
@@ -6219,8 +6288,10 @@ hash	names	sources	in_mit_index
 388f8fb6	standard_uber_4lyr_dfm_dm_hbb	tarekmania-confirmed	
 389206d1	standard_vehicle_alpha	tarekmania-confirmed	
 3897b531	Town	sixng	yes
+38987adc	marshall_excon_beercar_preset1	neon-tide	
 38999564	physicsDictionaries	sixng,two-play-openrage	yes
 389f8bcd	CAmbientPedModelVariations	two-play-openrage	yes
+389fa419	stallion_unique_waningsands_restomod_preset1	neon-tide	
 38a2f7f5	alphatest	two-play-openrage	yes
 38a936e6	Entity	sixng	yes
 38aa48f6	minHeightAbove	two-play-openrage	yes
@@ -6607,13 +6678,16 @@ hash	names	sources	in_mit_index
 3ba1b958	CTC_Invalid	sixng	yes
 3ba272e0	MaxAttrsScrollBar	two-play-openrage	yes
 3ba4dfa4	bodyOverlay3	two-play-openrage	yes
+3bad7c24	dibnah_unique_arty_preset1	neon-tide	
 3bb179e6	povTurretCameraName	two-play-openrage	yes
 3bb22c47	RelativeAttachOffsetForOpeningRearHeliDoors	two-play-openrage	yes
 3bb461e0	UseTwistLimits	two-play-openrage	yes
 3bb4abad	VEH_TAILLIGHT_R	sixng	yes
+3bb77b15	buccaneer_m7_weed_grow_reward_preset1	neon-tide	
 3bb7fe32	ModelToTuneMapping	two-play-openrage	yes
 3bb87028	CTaskNMShot__Tunables__StayUpright	two-play-openrage	yes
 3bb999b8	VC_COUPE	sixng,two-play-openrage	yes
+3bbddba4	bmx_excon_abandoned_swimmingpool_preset1	neon-tide	
 3bbe18a5	AddTime	sixng	yes
 3bbfdbec	umtriwave1params	two-play-openrage	yes
 3bc1d362	BumpedByPedIsQuadruped	two-play-openrage	yes
@@ -6656,6 +6730,7 @@ hash	names	sources	in_mit_index
 3c166101	heightmapsampler	two-play-openrage	yes
 3c1cd06b	Services	sixng	yes
 3c20327a	furnoiseuvscale	two-play-openrage	yes
+3c230275	supervolito_unique_tequesta_whiteandred_preset1	neon-tide	
 3c242a84	fYawMult	two-play-openrage	yes
 3c249268	gusecomputeshaderoutputbuffer	two-play-openrage	yes
 3c259fff	fProwRaiseMult	two-play-openrage	yes
@@ -6767,6 +6842,7 @@ hash	names	sources	in_mit_index
 3d0a8321	RRA_ALLOW_PED_GETUP_GROUND_OVERRIDE	two-play-openrage	yes
 3d0a9407	MinSpeedToRagdollOpenDoorPlayer	two-play-openrage	yes
 3d0a9e9c	set_trophy_10x	two-play-openrage	yes
+3d0ae4d0	picador_unique_ambrosia_racecar_preset1	neon-tide	
 3d0c3e19	rage__cutfBlockingBoundsObject	two-play-openrage	yes
 3d0c8bf5	FleeMBR	two-play-openrage	yes
 3d0d740d	CoreWeaponClipSetId	two-play-openrage	yes
@@ -6879,6 +6955,7 @@ hash	names	sources	in_mit_index
 3dffe65f	CONTENTS_PARTICLES	sixng	
 3e00127b	Allow_Radio_For_Anim	sixng	
 3e05f72d	minimumResidentTime	two-play-openrage	yes
+3e07a5d6	windsor2_amb_fabulouslypink_preset1	neon-tide	
 3e098276	TeeterEdge	two-play-openrage	yes
 3e0c1779	BurstDurationInCover	two-play-openrage	yes
 3e0cbfd3	weaponName	sixng	yes
@@ -7058,6 +7135,7 @@ hash	names	sources	in_mit_index
 3f76e163	int02_ba_weed04	two-play-openrage	yes
 3f791122	sand_wet	two-play-openrage	yes
 3f7dc9af	INPUT_EMOTE_ACTION	sixng	yes
+3f809001	elegy_excon_constructionsite_puzzle_preset1	neon-tide	
 3f840bf9	BasePivotPosition	two-play-openrage	yes
 3f84b72e	Retreat	sixng	yes
 3f8a3faa	Threshhold	two-play-openrage	yes
@@ -7119,6 +7197,7 @@ hash	names	sources	in_mit_index
 401e662c	AnimRate	sixng	yes
 4022dc0d	set_plan_stealth_outfits	two-play-openrage	yes
 402680a0	WINDINFO_FILE	sixng	yes
+4027cd57	yosemite1500_unique_portgellhorn_lifted_preset1	neon-tide	
 40281a28	gdeferredlightinvsqrradius	two-play-openrage	yes
 402d6d92	projectedTextureKey	two-play-openrage	yes
 40330948	MustBeWitnessed	two-play-openrage	yes
@@ -7991,6 +8070,7 @@ hash	names	sources	in_mit_index
 4811792e	MENU_UNIQUE_ID_CREW_FRIENDS	two-play-openrage	yes
 4815fa6a	Old	sixng	yes
 4816c989	RunningPedModifier	two-play-openrage	yes
+481945fb	youga2_excon_hippynftguy_preset1	neon-tide	
 481b9243	DyingHealthThreshold	two-play-openrage	yes
 481f3029	bloodEntryDecalRange	two-play-openrage	yes
 4821a0a7	tailLight	two-play-openrage	yes
@@ -8068,6 +8148,7 @@ hash	names	sources	in_mit_index
 48bc6cf9	CTacticalAnalysisNavMeshPoints__Tunables	two-play-openrage	yes
 48c03fa6	EVENT_LASSO_DETACHED	sixng	yes
 48c10f15	gdiffuse	two-play-openrage	yes
+48c566ad	bfinjection4_excon_rarevehicles_preset1	neon-tide	
 48c7e286	naSET_Weapon_Fired	sixng	yes
 48c829f2	AMBIENT_PROP_MODEL_SET_FILE	sixng,two-play-openrage	yes
 48ca9cbf	TauntFrequencyMaxInMs	two-play-openrage	yes
@@ -8238,6 +8319,7 @@ hash	names	sources	in_mit_index
 4a42e319	ePark_Parallel	sixng	yes
 4a487626	LookAroundScalingForUnarmedDriveby	two-play-openrage	yes
 4a496853	CTaskHumanLocomotion__Tunables__sMovingVars	two-play-openrage	yes
+4a4a9eae	hustler_excon_fumigationtent_02_hotel_preset1	neon-tide	
 4a4c39c2	PropDescription	two-play-openrage	yes
 4a4deaa0	UsePerControlTwistLimits	two-play-openrage	yes
 4a50afc1	PlayerOutOfWaterThreshold	two-play-openrage	yes
@@ -8304,6 +8386,7 @@ hash	names	sources	in_mit_index
 4acaec06	Ellipsoid	sixng	yes
 4acb771e	bodyColorRemap2	sixng,two-play-openrage	yes
 4acdcfc3	iaa_conf2_chairs	two-play-openrage	yes
+4acfe1df	walton_haitian_taptap_preset1	neon-tide	
 4ad332c5	GlancingChance	sixng	yes
 4ad36856	SidestepClipSet	two-play-openrage	yes
 4ad8c6ea	CWeaponInfoBlob__SlotEntry	two-play-openrage	yes
@@ -8311,6 +8394,7 @@ hash	names	sources	in_mit_index
 4ad93704	mural_08	two-play-openrage	yes
 4adabb0a	AT_OBJECT_DISCARD_HIT_REACTION	sixng	
 4adac7cf	FLAG_HAS_REAR_SEAT_ACTIVITIES	sixng,two-play-openrage	yes
+4adb02d1	sanchez_unique_grassrivers_supermoto_preset2	neon-tide	
 4adb72b7	MinDist	sixng,two-play-openrage	yes
 4adf7af0	VEH_WHEEL_RM3	sixng	yes
 4ae10ae5	AT_ENVIRONMENTAL_KICK	sixng	
@@ -8353,6 +8437,7 @@ hash	names	sources	in_mit_index
 4b3e9fb8	WorldDir	sixng	yes
 4b4043fa	HomingAttractor	two-play-openrage	yes
 4b405ec2	ValidOnlyIfSourceIsThreatening	two-play-openrage	yes
+4b445e4c	walton_excon_giantpeachcar_preset1	neon-tide	
 4b450425	NotAllowedForDriveby	sixng,two-play-openrage	yes
 4b47aa74	PCF_DisablePickups	sixng	yes
 4b492523	Sizes	sixng	yes
@@ -8366,6 +8451,7 @@ hash	names	sources	in_mit_index
 4b5acc2f	rage__eLodType	sixng,tarekmania-confirmed,two-play-openrage	yes
 4b5bf5a3	UpperBodyShadowExpressionEnabled	two-play-openrage	yes
 4b604228	MainLightIntensity	two-play-openrage	yes
+4b60a6db	chino_excon_rarevehicles_preset1	neon-tide	
 4b621302	Flags	tarekmania-confirmed,two-play-openrage	yes
 4b62d3b2	language	sixng	yes
 4b633f8b	pearl_necklace_set	two-play-openrage	yes
@@ -8434,6 +8520,7 @@ hash	names	sources	in_mit_index
 4c172ea9	veh_exhaust_spacecraft	two-play-openrage	yes
 4c19d9a1	ChanceToDeleteOnExitVehicle	two-play-openrage	yes
 4c1a4b62	vfxvehicleinfo_bus_generic	two-play-openrage	yes
+4c1eb8ec	bobcatxl_discoverable_sos_preset1	neon-tide	
 4c21e028	set_plan_vault_laser_alt	two-play-openrage	yes
 4c22c2a1	ShopsDisabled	sixng	yes
 4c230337	rage__SLightDetails	two-play-openrage	yes
@@ -8608,6 +8695,7 @@ hash	names	sources	in_mit_index
 4da93434	MinCameraMoveSpeedToSweepInDirectionOfTravel	two-play-openrage	yes
 4dadde1a	numletters	two-play-openrage	yes
 4dae59c2	rage__cutfNamedAnimatedObject	two-play-openrage	yes
+4dae8100	caddy_unique_swampysalspecial_preset1	neon-tide	
 4db5be59	VEH_EXTRA_13	sixng	yes
 4db99ec5	WetnessPercentage	sixng	yes
 4dba91cf	ptFxTintR	two-play-openrage	yes
@@ -8641,6 +8729,7 @@ hash	names	sources	in_mit_index
 4dfa2cb4	PCF_ForceMeleeDamage	sixng	yes
 4dfbccd0	InAirMovementRate	two-play-openrage	yes
 4dfe9f26	camThirdPersonCameraMetadataStealthZoomSettings	two-play-openrage	yes
+4e013ee0	mobilityscooter_ie_mobilityscooter_race_preset1	neon-tide	
 4e017c07	HasOutgoingEdges	two-play-openrage	yes
 4e034815	HasLowCoverReloads	two-play-openrage	yes
 4e036667	Color	two-play-openrage	yes
@@ -8650,6 +8739,7 @@ hash	names	sources	in_mit_index
 4e073d98	maxHealth	two-play-openrage	yes
 4e0a4c85	PropScale	sixng	yes
 4e0b6053	CONTROLLER_LABELS_FILE	sixng,two-play-openrage	yes
+4e0f7865	mallard_unique_gellhorn_chrome_preset1	neon-tide	
 4e0fc6ca	multiples	two-play-openrage	yes
 4e11d6a2	LowCover	sixng	yes
 4e18d50f	Dim	two-play-openrage	yes
@@ -8880,6 +8970,7 @@ hash	names	sources	in_mit_index
 5012e2a4	GARAGE_NONE	sixng,two-play-openrage	yes
 50150b0a	VDT_CAVALCADE	two-play-openrage	yes
 5016acf3	PREF_VOICE_MIC_SENSITIVITY	two-play-openrage	yes
+5016bd80	toros_unique_leaflinks_golden_preset1	neon-tide	
 50172d21	mod_n	two-play-openrage	yes
 5018ef8a	MELEE_CONDITIONS	sixng	yes
 501e718e	MENU_UNIQUE_ID_REPLAY_EDITOR	two-play-openrage	yes
@@ -8891,6 +8982,7 @@ hash	names	sources	in_mit_index
 503032f6	AT_ENVIRONMENTAL_TARGET	sixng	yes
 5030b2ee	CustomShuffleBeJackedDeadClipId	two-play-openrage	yes
 50320401	MaxStopPhaseToResumeMovement	two-play-openrage	yes
+503a05a9	caddy_unique_patriotic_preset1	neon-tide	
 503ac99e	neonColR	two-play-openrage	yes
 503acba1	scenes	two-play-openrage	yes
 503fccb9	cash_medium	two-play-openrage	yes
@@ -9010,6 +9102,7 @@ hash	names	sources	in_mit_index
 51356950	plate05_n	two-play-openrage	yes
 51397c7b	drill_force	two-play-openrage	yes
 513acf64	LowCoverClipRate	two-play-openrage	yes
+513ad221	bison900_unique_grassrivers_gatorshacktruck_preset1	neon-tide	
 513c8584	velocity1	two-play-openrage	yes
 513d67b6	FromCarHit	two-play-openrage	yes
 513f8313	normalmapmod	two-play-openrage	yes
@@ -9166,6 +9259,7 @@ hash	names	sources	in_mit_index
 52d4e93f	HasLowCoverSwaps	two-play-openrage	yes
 52d55499	primaryColor	two-play-openrage	yes
 52d55a13	pedPropID	two-play-openrage	yes
+52d5b685	dominator_cmp_kolt_abandoned_hotel_preset1	neon-tide	
 52d9b264	CWeaponComponentData	two-play-openrage	yes
 52d9ba9d	MENU_UNIQUE_ID_HEADER_TEXT_SELECTION	two-play-openrage	yes
 52dd2670	naSET_Veh_Collision	sixng	yes
@@ -9254,6 +9348,7 @@ hash	names	sources	in_mit_index
 53a4bc3d	INPUT_VEH_FLY_PITCH_UD	sixng,two-play-openrage	yes
 53a96728	MaxVariationForDesiredPitch	two-play-openrage	yes
 53aaa037	curves	two-play-openrage	yes
+53aaedf4	elegy_unique_sb45_intcon3_preset1	neon-tide	
 53ad4891	netInventoryPackedStatsItem	two-play-openrage	yes
 53adda23	SoftLockFineAimBreakXYValue	two-play-openrage	yes
 53c10bef	DT_Gangs	two-play-openrage	yes
@@ -9300,6 +9395,7 @@ hash	names	sources	in_mit_index
 5405a4f4	crc	sixng	yes
 54070a2f	fForwardAngleMin	two-play-openrage	yes
 54095694	INPUT_LOOK_BEHIND	sixng,two-play-openrage	yes
+540aa6fd	zombieb_unique_washingtonbeach_skyblue_preset1	neon-tide	
 540bf691	counterfeit_small	two-play-openrage	yes
 540ca436	ClockMirror	tarekmania-confirmed	yes
 540f6db7	S4S	sixng	
@@ -9314,6 +9410,7 @@ hash	names	sources	in_mit_index
 5424cb96	StartDistance	sixng	yes
 54274551	GameType	two-play-openrage	yes
 54283a90	exhaustPtFxCutOffSpeed	two-play-openrage	yes
+5429b908	ganado_amb_vintagegarage_preset1	neon-tide	
 542c6155	InvertSense	two-play-openrage	yes
 542ca9c8	StartClipWaitTimePlayer	two-play-openrage	yes
 542e650b	ChainId	sixng	yes
@@ -9408,6 +9505,7 @@ hash	names	sources	in_mit_index
 54f2cf5f	ArrestingCopMaxDistanceFromTarget	two-play-openrage	yes
 54f7017f	rage__NMParam	two-play-openrage	yes
 54f747c2	OceanWaveMinAmplitude	two-play-openrage	yes
+54f80f13	mobilityscooter_unique_bling_preset1	neon-tide	
 54fa14df	CScenarioPointManifest	two-play-openrage	yes
 54fabd5d	PanicVariations	two-play-openrage	yes
 54fb4b4e	MetallicSettings	sixng,two-play-openrage	yes
@@ -9593,6 +9691,7 @@ hash	names	sources	in_mit_index
 56b46a49	weed_growthg_stage3	two-play-openrage	yes
 56b60aa8	ModifierId	sixng	yes
 56b841f1	naSET_Friendly_Fire_React	sixng	yes
+56b9d012	zorrusso_excon_rarevehicles_preset1	neon-tide	
 56bb35b1	CTuning	two-play-openrage	yes
 56bfb3d7	ReflectionSLodRangeEnd	two-play-openrage	yes
 56c37dc2	SignalContainers	sixng	
@@ -9610,6 +9709,7 @@ hash	names	sources	in_mit_index
 56de3ed1	popRangeMultiplier	two-play-openrage	yes
 56df0684	StateFlags	sixng	yes
 56df2692	TwoHanded	sixng,two-play-openrage	yes
+56e2e2f9	phoenix_unique_watsonbay_superchargedcar_preset1	neon-tide	
 56e4cf96	PersChars	sixng	yes
 56e6fdaa	gdeferredlightconeangle	two-play-openrage	yes
 56e79c9e	camCinematicOnFootAssistedAimingReactionShotMetadata	two-play-openrage	yes
@@ -9669,6 +9769,7 @@ hash	names	sources	in_mit_index
 576fb76a	EVENT_SHOCKING_DANGEROUS_ANIMAL	sixng,two-play-openrage	yes
 57711dd0	MaxAttrsSpawnPoint	two-play-openrage	yes
 5771ddb3	iColour	two-play-openrage	yes
+5772eb1f	dubsta_unique_rialtoislands_goldenwheels_preset1	neon-tide	
 57783582	ScenarioDelayAfterSuccessMin	two-play-openrage	yes
 577e64db	BreakingImpulse	two-play-openrage	yes
 578009e3	ELECTRIC	sixng,two-play-openrage	yes
@@ -9685,6 +9786,7 @@ hash	names	sources	in_mit_index
 5791ac98	CTaskDraggingToSafety__Tunables__ObstructionProbe	two-play-openrage	yes
 5793c454	MaxStoppingEdgeCheckProbeOffset	two-play-openrage	yes
 579535ca	backgroundDistortionVisibilityPercentage	two-play-openrage	yes
+5795aecd	picador_excon_abandoned_trainyard_preset1	neon-tide	
 579614b9	entity_set_m_limo_photo	two-play-openrage	yes
 5799cf7e	StdDoorOpenBothDir	two-play-openrage	yes
 579a09c8	aircraftDownwashPtFxEnabled	two-play-openrage	yes
@@ -9694,6 +9796,7 @@ hash	names	sources	in_mit_index
 579c9554	AT_Insulted	two-play-openrage	yes
 579db21d	set_bedroom_clutter	two-play-openrage	yes
 579f8054	lsia_parking_station	two-play-openrage	yes
+57a00fa1	sandkingxt_cmp_ind_weed_grow_preset1	neon-tide	
 57a5a61b	texIndex	two-play-openrage	yes
 57a5c556	roughnessMultiplier	sixng	yes
 57aae041	CTaskShockingEventReactToAircraft__Tunables	two-play-openrage	yes
@@ -9844,6 +9947,7 @@ hash	names	sources	in_mit_index
 58e0c1a4	delay	two-play-openrage	yes
 58e2da17	Binoculars	sixng	yes
 58e6c4a6	fDefaultRopeLength	two-play-openrage	yes
+58e721f3	dubsta_amb_garagesteal_preset1	neon-tide	
 58e83861	FirstPersonBulletBendingNearRadius	two-play-openrage	yes
 58ebd97b	cullDist	sixng	yes
 58ee2b78	CStreamingRequestMasterList	two-play-openrage	yes
@@ -9876,6 +9980,7 @@ hash	names	sources	in_mit_index
 593bc9c3	Kits	two-play-openrage	yes
 593c0cdb	MELEE_TARGET_TYPES	sixng	
 594186ac	VEH_SIREN_GLASS_10	sixng	yes
+59445280	wymankitcar_excon_projectcars_preset1	neon-tide	
 5946a477	UseStandardInVehicleAnims	two-play-openrage	yes
 5948d66a	UNUSED_6	sixng	yes
 59495f01	INPUT_VEH_ROCKET_BOOST	two-play-openrage	yes
@@ -10130,6 +10235,7 @@ hash	names	sources	in_mit_index
 5b83d8f4	mod_ak	two-play-openrage	yes
 5b860e89	EXTRA_1	sixng,two-play-openrage	yes
 5b86f4d1	SearchFlags	sixng	yes
+5b88a42c	sanchez_unique_grassrivers_supermoto_preset1	neon-tide	
 5b896212	g_hdao_params1	two-play-openrage	yes
 5b97ad71	ignoreDepth	sixng	yes
 5b981f17	HA_CHECK_TARGET_DISTANCE	sixng,two-play-openrage	yes
@@ -10357,6 +10463,7 @@ hash	names	sources	in_mit_index
 5db0f3f4	CScenarioJoggingInfo	two-play-openrage	yes
 5db17233	DSN_OffroadRace	sixng	
 5db21520	addToPointCloud	two-play-openrage	yes
+5db2284c	avarus_ie_final_chapter_biker_procession	neon-tide	
 5db47ec6	interactive_music	two-play-openrage	yes
 5db7d864	Fashionista	sixng	yes
 5dbbf65b	BadRoute	two-play-openrage	yes
@@ -10379,6 +10486,7 @@ hash	names	sources	in_mit_index
 5dd8e5c3	MaxDotToTarget	two-play-openrage	yes
 5dd9ca52	SeatCollisionBoundsOffset	two-play-openrage	yes
 5dd9ef3f	ReportLink_PlayerMadeMissions	two-play-openrage	yes
+5ddb8dea	akane_unique_keylento_cousincarlo_preset1	neon-tide	
 5ddbb5b5	set_office_trinket_04	two-play-openrage	yes
 5dde2e31	iPosY	two-play-openrage	yes
 5ddee5c4	SearchThreatMaxDot	two-play-openrage	yes
@@ -10564,6 +10672,7 @@ hash	names	sources	in_mit_index
 5fabe75a	StorageSlot	sixng	yes
 5fadccd9	SSAO	two-play-openrage	yes
 5faf7f1a	bokehsortlevelmask	two-play-openrage	yes
+5fafaf2f	marshall_mudclubraces_preset2	neon-tide	
 5fb31d9d	Casino	sixng	yes
 5fb720a4	ValidOnlyIfFriendlyWithTarget	two-play-openrage	yes
 5fb907bd	GPR_MEDIUM	sixng	yes
@@ -10584,6 +10693,7 @@ hash	names	sources	in_mit_index
 5fcb6539	OrderNumber	two-play-openrage	yes
 5fcc7cd4	sourceAssets	two-play-openrage	yes
 5fd111e9	weed_hosed	two-play-openrage	yes
+5fd36bb9	caddy_unique_bling_preset1	neon-tide	
 5fd3e106	CAmbientModel	two-play-openrage	yes
 5fd3e669	IsInGangTerritory	two-play-openrage	yes
 5fd417e3	BicycleEnterForce	two-play-openrage	yes
@@ -10702,6 +10812,7 @@ hash	names	sources	in_mit_index
 60b4601d	BLEND_SCREEN	sixng	yes
 60b52d28	rotationOffset	sixng	yes
 60b74346	flee_back	two-play-openrage	yes
+60bdcfcd	growler_amb_pinkypink_preset1	neon-tide	
 60be5bc0	CAgitatedConditionIsArgumentative	two-play-openrage	yes
 60bf6eac	FocusLayers	sixng	yes
 60c1a819	avoidPitchChangeSpeed	two-play-openrage	yes
@@ -10851,6 +10962,7 @@ hash	names	sources	in_mit_index
 620c923d	Spacing	two-play-openrage	yes
 620dce68	POLICE_SCANNER_COLOUR_white	two-play-openrage	yes
 6211c641	CTaskMotionOnBicycleController__Tunables	two-play-openrage	yes
+62135f37	squalo_unique_keylento_customwrap_preset1	neon-tide	
 6214b7dc	mlaapointsampler	two-play-openrage	yes
 6214e594	VFXGROUP_PINE_NEEDLES	sixng	yes
 621e1de7	color5	two-play-openrage	yes
@@ -10926,6 +11038,7 @@ hash	names	sources	in_mit_index
 62cc4c3e	FLAG_THIRD_TURRET_MOD	two-play-openrage	yes
 62d0f99c	CEventRespondedToThreat__Tunables	two-play-openrage	yes
 62d53e6d	FLAG_HAS_RAMMING_SCOOP_MOD	two-play-openrage	yes
+62d89a6a	carbonrs_excon_constructpuzzle_preset1	neon-tide	
 62d8bf6b	UINT32	sixng	yes
 62db6e28	CondPedOther	two-play-openrage	yes
 62dcb749	MinVelThroughNormalForSideSwipe	two-play-openrage	yes
@@ -11190,6 +11303,7 @@ hash	names	sources	in_mit_index
 65775a51	ScanDistance	two-play-openrage	yes
 6578a916	parachuteCanopyTrailPtFxName	two-play-openrage	yes
 65801dbd	stanceSettings	sixng	
+65806164	zion2_unique_belville_pink_preset1	neon-tide	
 65823334	ForceRollUp	two-play-openrage	yes
 6582472c	MinImpulseForWantedStatus	two-play-openrage	yes
 6583dbb9	bokehalphacutoff	two-play-openrage	yes
@@ -11381,6 +11495,7 @@ hash	names	sources	in_mit_index
 672d4771	minExtents	sixng,two-play-openrage	yes
 672ff44b	Breach	sixng	yes
 67312be7	clips	sixng,two-play-openrage	yes
+6733de34	jubilee_unique_leaflinks_bronze_preset1	neon-tide	
 67352073	maxDesiredAngleRollDegrees	two-play-openrage	yes
 6737c0e5	FIREFX_FILE	two-play-openrage	yes
 673a58fe	MaxXYDistanceForNewPosition	two-play-openrage	yes
@@ -11431,6 +11546,8 @@ hash	names	sources	in_mit_index
 679b8581	StartOffset	sixng	yes
 679e71bb	topcloudlight	two-play-openrage	yes
 67ace972	CustomEdgeData	two-play-openrage	yes
+67ad1c63	seasparrow_unique_swamp_preset1	neon-tide	
+67ae2ad1	caddy2_unique_portgellhorn_candypaint_preset1	neon-tide	
 67afbe7a	FLAG_TURRET_MODS_ON_CHASSIS5	two-play-openrage	yes
 67b4e2e5	RAGDOLL_THIGH_LEFT	two-play-openrage	yes
 67b52a94	bonemask_armonly_l	two-play-openrage	yes
@@ -11492,6 +11609,7 @@ hash	names	sources	in_mit_index
 6833694b	CAudioSettings	two-play-openrage	yes
 683e18ae	CoverEntryStandStrafeDistance	two-play-openrage	yes
 683e3f29	MaxLateralLeanBlendWeightDelta	two-play-openrage	yes
+6843c29c	bandito_unique_hamlet_patrioticbuggy_preset1	neon-tide	
 68448bb9	INPUT_VEH_FLY_ATTACK2	two-play-openrage	yes
 6844c579	fDownforceModifier	two-play-openrage	yes
 684593f3	CT_PED_NECK	two-play-openrage	yes
@@ -11636,6 +11754,7 @@ hash	names	sources	in_mit_index
 69a60723	Curve	sixng	yes
 69a683ff	PTFXASSETINFO_FILE	sixng,two-play-openrage	yes
 69a8798c	fPlayerThreatDistance	two-play-openrage	yes
+69ac6a85	parkland_excon_halloweenhouse_preset1	neon-tide	
 69ac90e9	fSegmentRadius	sixng	yes
 69ad6d19	boatPropellerPtFxDepthEvoMax	two-play-openrage	yes
 69b41724	AimOffsetMin	two-play-openrage	yes
@@ -11701,6 +11820,7 @@ hash	names	sources	in_mit_index
 6a31ccc2	Positive	sixng,two-play-openrage	yes
 6a33c36a	rage__cutfLightObject	two-play-openrage	yes
 6a378bf2	InitiallyVisible	two-play-openrage	yes
+6a3806d9	tempesta_amb_stolenbling_preset1	neon-tide	
 6a3bcc0f	boatWashPtFxName	two-play-openrage	yes
 6a3bfb19	expressionSets	two-play-openrage	yes
 6a3f4d84	numbering_style09_n1	two-play-openrage	yes
@@ -11814,6 +11934,7 @@ hash	names	sources	in_mit_index
 6b0a976b	AttachOrientationZ	two-play-openrage	yes
 6b0ca255	HealthSets	sixng	yes
 6b186ab8	moontexconvert	two-play-openrage	yes
+6b189d60	tao_excon_holidayboat_preset1	neon-tide	
 6b196754	INPUT_CONTEXT_ACTION_ALT	sixng	
 6b1adf78	cloudfadeout	two-play-openrage	yes
 6b1dc796	LightDeltaPos	two-play-openrage	yes
@@ -11825,6 +11946,7 @@ hash	names	sources	in_mit_index
 6b2c035e	swag_booze_cigs	two-play-openrage	yes
 6b2c9e4d	MaxDistanceFromNavMesh	two-play-openrage	yes
 6b2d9f4c	FLAG_EXTRAS_RARE	sixng,two-play-openrage	yes
+6b2e1a88	schafters_cmp_guardia_stagingpoints_preset1	neon-tide	
 6b2e44e5	HighMax	sixng	yes
 6b2e466b	offsetTime	sixng	yes
 6b2f4e8e	FadeDistanceStart	sixng	yes
@@ -11851,6 +11973,8 @@ hash	names	sources	in_mit_index
 6b5398c7	MENU_OPTION_DISPLAY_VOICE_TYPE	two-play-openrage	yes
 6b554fa9	camGameplayDirectorMetadata	two-play-openrage	yes
 6b579ca1	LandingGearRetract	sixng	yes
+6b59623f	nightblade2_amb_greencustom_preset1	neon-tide	
+6b5cd6bb	emerus_amb_exotic_cars_preset1	neon-tide	
 6b5dc665	CAnimScenePlaySceneEvent	two-play-openrage	yes
 6b5e08c1	Completed	sixng	yes
 6b610cbd	AwardVehicleJumpTime	two-play-openrage	yes
@@ -11871,6 +11995,7 @@ hash	names	sources	in_mit_index
 6b7c25e4	UseLastTypeUsageTimer	sixng	yes
 6b8738a8	VEH_TURRET_2_BARREL	sixng	yes
 6b8782b1	DisableMovingThroughDoorwaySpeedAdjustment	sixng	
+6b8cd4ba	squalo_char_jason_scuba_se_boat_preset1	neon-tide	
 6b8d1034	fWindSpeed	sixng	yes
 6b8e262f	PED_PERCEPTION_FILE	sixng,two-play-openrage	yes
 6b8e6497	CA_Depressant	sixng	
@@ -12047,6 +12172,7 @@ hash	names	sources	in_mit_index
 6d074437	entitiesExtentsMax	sixng,two-play-openrage	yes
 6d0923fd	TextureNames	sixng	
 6d09f4ca	VFX_DISTURBANCE_ASH	sixng	yes
+6d0b2bee	torlan_unique_waningsands_gold_preset1	neon-tide	
 6d0be3d3	FXStack	two-play-openrage	yes
 6d0e1569	UseLeftHandIk	two-play-openrage	yes
 6d11a084	MinSize	sixng,two-play-openrage	yes
@@ -12096,6 +12222,7 @@ hash	names	sources	in_mit_index
 6d62488e	framemap	two-play-openrage	yes
 6d6254d1	BikeEntryCapsuleRadiusScale	two-play-openrage	yes
 6d629b08	vPosition	sixng,two-play-openrage	yes
+6d630011	tulip2_cmp_s4s_importgarage_preset01	neon-tide	
 6d634cb6	Reflect	sixng	yes
 6d668a1b	RearSeatLink	two-play-openrage	yes
 6d679399	FlashFxFPAlt	two-play-openrage	yes
@@ -12104,6 +12231,7 @@ hash	names	sources	in_mit_index
 6d72a765	SMC_AUTO	two-play-openrage	yes
 6d7318ff	CENTER	sixng	yes
 6d73ac9b	GPR_EDITOR	sixng	yes
+6d7489a3	calder_unique_tequesta_pink_preset1	neon-tide	
 6d7546f8	veh_vent_plane_tula	two-play-openrage	yes
 6d75cc19	PedSchedule	sixng	yes
 6d766a1a	exposurecurve	two-play-openrage	yes
@@ -12288,6 +12416,7 @@ hash	names	sources	in_mit_index
 6f617c44	CScenarioConditionCanStartNewPhoneConversation	two-play-openrage	yes
 6f66c2bd	firePos	sixng	yes
 6f690830	luminancedownsampleoosrcdstsize	two-play-openrage	yes
+6f691726	zombieb_unique_ambrosia_allgreen_preset1	neon-tide	
 6f70072b	AnimFlags	sixng	yes
 6f72b89f	damageMax	sixng	yes
 6f766224	int_03_ba_design_22	two-play-openrage	yes
@@ -12338,6 +12467,7 @@ hash	names	sources	in_mit_index
 6fcd55c5	INPUT_VEH_MOVE_LEFT_ONLY	sixng,two-play-openrage	yes
 6fcd75f7	VelMagStairsSpringMin	two-play-openrage	yes
 6fd0d625	vehicles_horns_loud	two-play-openrage	yes
+6fd0ee70	vitello_excon_tackyhouse_preset1	neon-tide	
 6fd6afff	ShouldReportAsCameraTypeTest	two-play-openrage	yes
 6fd957fc	IdealDistanceOnBikeAndTargetArmed	two-play-openrage	yes
 6fd98bbd	KEY_CAPITAL	sixng,two-play-openrage	yes
@@ -12378,6 +12508,7 @@ hash	names	sources	in_mit_index
 701b4424	PCF_DisablePushing	sixng	yes
 701d41c1	bodyColorRemap3	sixng,two-play-openrage	yes
 701d48c7	ClimbUpOnly	sixng,two-play-openrage	yes
+701f3482	sultan_workshop_rbshaw_preset3	neon-tide	
 70201d5b	MinFovForNetworkPlay	two-play-openrage	yes
 70239316	Case12	sixng	yes
 7026e415	AnimMode	two-play-openrage	yes
@@ -12408,6 +12539,7 @@ hash	names	sources	in_mit_index
 70754c3b	PlayerMoveDecel	two-play-openrage	yes
 70776dab	rage__ptxgpuDropEmitterSettings	two-play-openrage	yes
 7078ad69	MinNormalZForFlatten	two-play-openrage	yes
+70792e8b	phantom3_unique_ambrosia_election_preset1	neon-tide	
 707bafe4	MinReactToFireRate	two-play-openrage	yes
 707c72c5	gmirrorbounds	two-play-openrage	yes
 707efa47	MinStickInputToEnableCoverToCover	two-play-openrage	yes
@@ -12541,6 +12673,7 @@ hash	names	sources	in_mit_index
 71dfa269	AngleThreshold	sixng,two-play-openrage	yes
 71dfa489	CoronaSize	sixng,two-play-openrage	yes
 71e1ac39	Disarmed	sixng	yes
+71e3d1fc	mobilityscooter_unique_lowrider_preset1	neon-tide	
 71e45cf5	OCEAN_WAVE_PRESET_CURVES_FILE	sixng	
 71e4fa5d	fadeInColor	two-play-openrage	yes
 71e54fca	FirstPersonDriveByLeftPassengerUnarmedIKOffset	two-play-openrage	yes
@@ -12548,6 +12681,7 @@ hash	names	sources	in_mit_index
 71f06a5e	EXP_TAG_PIPEBOMB	two-play-openrage	yes
 71f238dc	MinTimeBetweenMeleeJackAttemptsOnNetworkClone	two-play-openrage	yes
 71f78169	BumpedByCarFriendly	two-play-openrage	yes
+71fa6e48	cometretro_unique_capri_musician_preset1	neon-tide	
 71fb1ea5	QuadSprintRunTransitionTime	two-play-openrage	yes
 71fb53a4	NumPlaneLandings	two-play-openrage	yes
 71fb9012	weaponSlot	two-play-openrage	yes
@@ -12794,6 +12928,7 @@ hash	names	sources	in_mit_index
 73f8c69e	VirtualPositions	sixng	yes
 73f8f712	gcolortint	two-play-openrage	yes
 73fd498f	RA_USE_KINEMATIC_PHYSICS	sixng,two-play-openrage	yes
+740083fa	sungrazer_excon_bigsugarmystery_preset1	neon-tide	
 740126b0	Faster	sixng	yes
 7402a4ec	CAmbientModelSets	two-play-openrage	yes
 7403aba1	ActionCombatAlignRate	two-play-openrage	yes
@@ -12945,6 +13080,7 @@ hash	names	sources	in_mit_index
 75749ca8	DownedPed	sixng	yes
 7578647f	OFF	sixng	yes
 757865d5	VehicleAmbientDensityMultiplier	two-play-openrage	yes
+757c3544	cheetah2_excon_artpuzzle_preset1	neon-tide	
 757d5cb5	INPUT_PARACHUTE_BRAKE_RIGHT	sixng,two-play-openrage	yes
 757d769b	MENU_UNIQUE_ID_BETTING	two-play-openrage	yes
 757dbf78	EXP_TAG_VEHICLE_BULLET	sixng,two-play-openrage	yes
@@ -13026,6 +13162,7 @@ hash	names	sources	in_mit_index
 7624f5a6	CPlantInfo	two-play-openrage	yes
 76259dac	windscale	tarekmania-confirmed	
 762618d2	DefaultJackDeadPedFromOnVehicleClipId	two-play-openrage	yes
+7626fed7	coquette2_char_raul_1	neon-tide	
 7628d0cc	EdgeEndYOffset	two-play-openrage	yes
 762ab41b	NonGroupMinDistToAdjustSpeed	two-play-openrage	yes
 762dc09d	standard_security_set	two-play-openrage	yes
@@ -13147,6 +13284,7 @@ hash	names	sources	in_mit_index
 774012a0	FailIfWeHitAnything	sixng	yes
 7742557c	ScriptHigh	sixng	yes
 77474676	AngularSpeeds	sixng	yes
+774971c3	maverick_stunts_underthebridge_preset2	neon-tide	
 774a6947	Reacting	sixng	yes
 774aaed6	boxes	two-play-openrage	yes
 774ae275	SwapCreate	sixng	yes
@@ -13196,6 +13334,7 @@ hash	names	sources	in_mit_index
 77acff38	EVENT_VEHICLE_CREATED	sixng	yes
 77ad0933	result_perfect	two-play-openrage	yes
 77ad0c0a	bThrowSmokeGrenadeEnabled	two-play-openrage	yes
+77b61b90	walton_ambrosiaraces_preset3	neon-tide	
 77b6662c	CAgitatedSetWaterSurvivalTime	two-play-openrage	yes
 77b842ed	normalmapmult	two-play-openrage	yes
 77bc5e79	CONTENTS_DLC_MAP_DATA	sixng,two-play-openrage	yes
@@ -13569,6 +13708,7 @@ hash	names	sources	in_mit_index
 7b1fa471	CPedCompRestriction__Restriction	two-play-openrage	yes
 7b21d8f4	EVehicleModelAudioPrefix	two-play-openrage	yes
 7b28f566	LayoutFlags	two-play-openrage	yes
+7b2b0a02	reclaimerclassic_excon_giantfish_preset1	neon-tide	
 7b2ebcf8	DURATION_TIME	sixng	yes
 7b32ca00	DeleteOffscreenTimeMS_MAX	two-play-openrage	yes
 7b336940	HBC_Randomize	sixng,two-play-openrage	yes
@@ -13635,6 +13775,7 @@ hash	names	sources	in_mit_index
 7bbecfe4	Width	two-play-openrage	yes
 7bbf52d2	SpineAdditiveBlendInDelay	two-play-openrage	yes
 7bc24743	SpawnPos	sixng	yes
+7bc324cb	blista2_excon_streetart_preset1	neon-tide	
 7bc4c60d	VEHICLE_BICYCLE	sixng,two-play-openrage	yes
 7bc755ee	DefaultThreshold	sixng	yes
 7bc8bd1e	ReadWrite	sixng	yes
@@ -13648,6 +13789,7 @@ hash	names	sources	in_mit_index
 7be0df5b	matwheelworldviewproj	two-play-openrage	yes
 7be277a2	HF_HEAVYARMOUR	sixng	yes
 7bed12df	IN_HELI	two-play-openrage	yes
+7bef7717	ruiner_unique_keylento_custom_preset1	neon-tide	
 7bef9b44	OCMSideTestDepth	two-play-openrage	yes
 7bf19025	LowVelocityReactionThreshold	two-play-openrage	yes
 7bf6e742	Entrances	two-play-openrage	yes
@@ -14040,6 +14182,7 @@ hash	names	sources	in_mit_index
 7f5832ee	wakeStrength	sixng	yes
 7f5835a3	GridName	sixng	yes
 7f5863df	FOGVOLUME_LIGHTING_DIRECTIONAL	two-play-openrage	yes
+7f5e17f6	azure_excon_deadseasharker_preset1	neon-tide	
 7f601150	TalkResponses	two-play-openrage	yes
 7f61184b	EVENT_SHOCKING_SEEN_VEHICLE_TOWED	sixng,two-play-openrage	yes
 7f62840a	minimumChargeForActivation	two-play-openrage	yes
@@ -14085,6 +14228,7 @@ hash	names	sources	in_mit_index
 7fc7a8ff	VFXGROUP_SAND_UNDERWATER	two-play-openrage	yes
 7fc7c04e	Placement	sixng	yes
 7fc8f241	veh_salt_mp	two-play-openrage	yes
+7fc98542	lowline_police	neon-tide	
 7fcbf0a1	StairsFootInterpCoverAim	two-play-openrage	yes
 7fcd2de4	AlignmentFlags	sixng	yes
 7fcf6103	INPUT_FRONTEND_ACCEPT	sixng,two-play-openrage	yes
@@ -14285,6 +14429,7 @@ hash	names	sources	in_mit_index
 817ed7a4	valueHash	tarekmania-confirmed,two-play-openrage	yes
 818017fb	SpecialCondition	two-play-openrage	yes
 81829720	CDefaultTaskDataSet	two-play-openrage	yes
+81836fd3	jugular_excon_rarevehicles_preset1	neon-tide	
 81840d59	misc_a	sixng,two-play-openrage	yes
 81844703	Case1	sixng	yes
 81848599	IOM_POV2_LEFT	sixng,two-play-openrage	yes
@@ -14465,6 +14610,7 @@ hash	names	sources	in_mit_index
 830fc835	CharacterModel	sixng	yes
 8310458c	I_SPECIAL_ABILITY	two-play-openrage	yes
 83111db3	SpecularFalloff	two-play-openrage	yes
+83122241	rancher_excon_psychedelic_preset1	neon-tide	
 83125968	CBaseStatsSaveStructure__CIntStatStruct	two-play-openrage	yes
 831276b6	fExtraRopeLength	two-play-openrage	yes
 8312be02	INPUT_CREATOR_LS	two-play-openrage	yes
@@ -14477,6 +14623,7 @@ hash	names	sources	in_mit_index
 832c9443	INPUT_FRONTEND_TOUCH_ZOOM_Y	sixng	yes
 832eaed5	CScenarioGroupInfo	two-play-openrage	yes
 832f9801	ExitVehicleMaxDistance	two-play-openrage	yes
+83320098	cavalcade3_unique_peacockbay_bootybang_preset1	neon-tide	
 83346206	October	sixng	yes
 83361866	CTaskPlayerOnFoot__Tunables__ScubaGear__VelocityInheritance	two-play-openrage	yes
 83382c36	Proximity	sixng	yes
@@ -14599,6 +14746,7 @@ hash	names	sources	in_mit_index
 8426d554	CScenarioConditionIsPlayerInMultiplayerGame	two-play-openrage	yes
 84296089	HitCar	two-play-openrage	yes
 8429d2fb	SwapAnimations	sixng	yes
+842a9a8f	toros_cmp_san4san_drug_house_preset1	neon-tide	
 842ae777	CWeaponCamera	sixng	yes
 842c9d82	decalTextureScaleMin	two-play-openrage	yes
 842f1eab	HdStreamingInFlight	two-play-openrage	yes
@@ -15060,6 +15208,7 @@ hash	names	sources	in_mit_index
 883768d9	wrinklesampler_a	two-play-openrage	yes
 883807d6	INPUT_OPEN_EMOTE_WHEEL	sixng	yes
 883a3502	segmentName	sixng	
+883da9e1	dominator7_unique_kellycounty_racecar_preset1	neon-tide	
 883e9101	coke_stash3	two-play-openrage	yes
 883eab9d	DisturbFxDirt	two-play-openrage	yes
 8840ae57	ConditionalActions	two-play-openrage	yes
@@ -15469,6 +15618,7 @@ hash	names	sources	in_mit_index
 8bcacf9f	OnFootPickupActions	two-play-openrage	yes
 8bcc0589	ForceMPAnimRatesInSP	two-play-openrage	yes
 8bcc3b8b	RC_Expressway	sixng	
+8bcd6c57	blazer4_unique_watsonbay_shinyatv_preset1	neon-tide	
 8bcdad93	PedPersonalities	two-play-openrage	yes
 8bd059a2	Triggers	two-play-openrage	yes
 8bd31c28	underwaterDisturbPtFxNameFoliage	two-play-openrage	yes
@@ -15830,6 +15980,7 @@ hash	names	sources	in_mit_index
 8ef03452	DoorBreacher	sixng	yes
 8ef04b0b	decorative_01	two-play-openrage	yes
 8ef5d12d	HeadMask	sixng	yes
+8ef66517	dominatorbuggy_pv_preset1	neon-tide	
 8ef931f5	IsRunning	sixng	yes
 8efb2975	refractsampler	two-play-openrage	yes
 8efb35b4	Rooftop	sixng	yes
@@ -16190,6 +16341,7 @@ hash	names	sources	in_mit_index
 92784cda	INPUT_FRONTEND_LEADERBOARD	sixng,two-play-openrage	yes
 9279c2ed	IOM_AXIS_WHEEL_RELATIVE	sixng,two-play-openrage	yes
 9279c659	set_int_02_parts_cheno2	two-play-openrage	yes
+927d9791	sovereign107_excon_shippingcontainer_preset1	neon-tide	
 928081bc	ConditionPassed	sixng	yes
 92810a8a	Gradient	two-play-openrage	yes
 92817eba	KEY_DECIMAL	sixng,two-play-openrage	yes
@@ -16277,6 +16429,7 @@ hash	names	sources	in_mit_index
 932c9c23	VDT_GENTAXI	two-play-openrage	yes
 932ca7bb	forkliftAttachAngledAreaOrigin	two-play-openrage	yes
 932faade	int_03_ba_design_15	two-play-openrage	yes
+9330c9c3	caracara4x4_unique_capri_jackals_preset1	neon-tide	
 9331d7d9	PredictiveBraceBlendOutDuration	two-play-openrage	yes
 9332e1fe	INPUT_CELLPHONE_CAMERA_SELFIE	two-play-openrage	yes
 933301be	wheelScale	tarekmania-confirmed,two-play-openrage	yes
@@ -16370,6 +16523,7 @@ hash	names	sources	in_mit_index
 94061376	rage__cutfBoolValueEventArgs	two-play-openrage	yes
 94065fba	cloth_upper_cop	two-play-openrage	yes
 94067e6c	TYPE_GENERIC	sixng	yes
+9406b65d	rancher_excon_apple_farm_preset1	neon-tide	
 940b508b	InvalidInCrosswalk	two-play-openrage	yes
 940c73f2	UseBikeInVehicleAnims	two-play-openrage	yes
 940e954d	Discovery	sixng	yes
@@ -16527,6 +16681,8 @@ hash	names	sources	in_mit_index
 95529d37	RRA_ALLOW_PED_DEAD_GROUND_OVERRIDE	two-play-openrage	yes
 9552b11c	PAFT_AI	two-play-openrage	yes
 9556372b	entity_set_mural_neon_option_08	two-play-openrage	yes
+9556b575	manchez_unique_kellycounty_street_preset1	neon-tide	
+955ba150	mammatus_unique_pink_preset1	neon-tide	
 9560b61b	entity_set_fix_stu_ext_p1	two-play-openrage	yes
 9561e2a0	INPUT_CREATOR_LT	two-play-openrage	yes
 9566ca74	kAutoDetectRotation	two-play-openrage	yes
@@ -16547,6 +16703,7 @@ hash	names	sources	in_mit_index
 9588187b	StoppingDistanceRunMBR	two-play-openrage	yes
 958a4570	ValidOnlyForDrivers	two-play-openrage	yes
 958b1a05	INPUT_VEH_HYDRAULICS_CONTROL_LR	two-play-openrage	yes
+958cf13b	golfcarthotrod_unique_waningsands_flames_preset1	neon-tide	
 958eb755	comboheightsamplerfur45	two-play-openrage	yes
 958fe7cb	ShuffleClipId	two-play-openrage	yes
 9591985c	MinDistanceForBackAway	two-play-openrage	yes
@@ -16736,6 +16893,7 @@ hash	names	sources	in_mit_index
 96fd109a	CAnimSceneEntity	two-play-openrage	yes
 96feb622	FLAG_RECESSED_HEADLIGHT_CORONAS	sixng,two-play-openrage	yes
 97020f76	ShapeId	sixng	yes
+9703cc21	mambagt_excon_projectcars_preset1	neon-tide	
 97070993	StepTransitionMinAngle	two-play-openrage	yes
 97071119	rawinstancebuffer	two-play-openrage	yes
 9708d572	CrouchedRightFireOffset	two-play-openrage	yes
@@ -16998,6 +17156,7 @@ hash	names	sources	in_mit_index
 993b4005	meth_lab_basic	two-play-openrage	yes
 993b83ad	CloseTill	sixng	yes
 993c2bca	MultiplayerIdleTurnRateModifier	two-play-openrage	yes
+993e3cb6	astron_amb_pinkypink_preset1	neon-tide	
 99467eb2	entity_set_wpaper_7	two-play-openrage	yes
 99475856	MinSqdDistToSetPos	two-play-openrage	yes
 994cf78f	ClipDictionaryName	two-play-openrage	yes
@@ -17051,6 +17210,7 @@ hash	names	sources	in_mit_index
 99a22764	ACQUAINTANCE_TYPE_PED_IGNORE	sixng	yes
 99a44681	MoodSettings	sixng	yes
 99a61fc2	RightWire	two-play-openrage	yes
+99a7c190	sanchez_csc_stuntpromoter_preset1	neon-tide	
 99aa130d	dj_01_lights_04	two-play-openrage	yes
 99ab9848	CAdditionalVfxWaterSample	two-play-openrage	yes
 99abc726	CTaskNMBehaviour__Tunables__KickOnGroundTuning	two-play-openrage	yes
@@ -17159,6 +17319,7 @@ hash	names	sources	in_mit_index
 9a7a1749	breathScubaPtFxRange	two-play-openrage	yes
 9a7b6e6d	guid	sixng,two-play-openrage	yes
 9a7e7cea	OriginPosition	sixng	yes
+9a7e96f5	kamacho_cmp_criminal_weaponsexport_preset1	neon-tide	
 9a7f5354	rendertargetsize	two-play-openrage	yes
 9a805379	MaxDistanceForBackAway	two-play-openrage	yes
 9a84b96b	breathPtFxEnabled	two-play-openrage	yes
@@ -17248,12 +17409,14 @@ hash	names	sources	in_mit_index
 9b5263f5	naSET_Auto_Buddy_Idle	sixng	
 9b541105	MotionTypes	sixng	yes
 9b57b0af	maxRate	sixng	yes
+9b5807e5	marshall_unique_portgellhorn_olsonpaperco_preset1	neon-tide	
 9b58fa51	terraingridmidheightcol	two-play-openrage	yes
 9b5dcd73	colorRed	tarekmania-confirmed	yes
 9b62a5ea	NervousRetreat	sixng	yes
 9b63329f	RejectApproachIfTooSteep	sixng,two-play-openrage	yes
 9b649621	roomTo	sixng,two-play-openrage	yes
 9b6972ea	sundirection	two-play-openrage	yes
+9b7157cf	phoenix_mis_carcollateral_preset2	neon-tide	
 9b734c5e	DoesRevivableDamage	sixng,two-play-openrage	yes
 9b74a5ec	INPUT_PARACHUTE_BRAKE_LEFT	sixng,two-play-openrage	yes
 9b7aa552	numactiveshadowcascades	two-play-openrage	yes
@@ -17295,6 +17458,7 @@ hash	names	sources	in_mit_index
 9bf34331	TimeToStartCatchFallPlayer	two-play-openrage	yes
 9bf6810e	FixieSkidRightCharClip0Id	two-play-openrage	yes
 9bf68c93	mooncolorconstant	two-play-openrage	yes
+9bf92beb	cypher_unique_bayside_artistcar_preset1	neon-tide	
 9bf9c928	February	sixng	yes
 9bfa5450	AiClearedVehicleDelay	two-play-openrage	yes
 9bfde9ee	MeleeApproach	sixng	yes
@@ -17313,6 +17477,7 @@ hash	names	sources	in_mit_index
 9c27f198	StuntJumpPitchInDirectionForce	two-play-openrage	yes
 9c2807d8	RemoveFlags	sixng	yes
 9c2809cd	fPitchMult	two-play-openrage	yes
+9c2859e6	caddy_unique_donk_preset1	neon-tide	
 9c2c7fce	PROCOBJ_ALIGN_OBJ	two-play-openrage	yes
 9c2d28a9	collisionModel	sixng	yes
 9c2e4302	CoreWeaponAimingFPSClipSetId	two-play-openrage	yes
@@ -17351,6 +17516,7 @@ hash	names	sources	in_mit_index
 9c5d3230	TintIndex	sixng	yes
 9c625a00	DrivingSet	sixng	yes
 9c62f08c	INPUT_MAP_POI	sixng,two-play-openrage	yes
+9c63a4a4	outlaw_mudclubraces_preset3	neon-tide	
 9c64e454	InvalidSlot	sixng	yes
 9c651567	phRumbleProfile	two-play-openrage	yes
 9c67ae21	DangerousArea	sixng	yes
@@ -17393,6 +17559,8 @@ hash	names	sources	in_mit_index
 9cc0870c	GroundProbeSampleType_Orientation	sixng	
 9cc09f9c	swap_sofa_b	two-play-openrage	yes
 9cc1ace7	SurfaceZOffset	two-play-openrage	yes
+9cc2e20e	emperor_unique_lowrider_preset1	neon-tide	
+9cc332fd	emerus_unique_kellycounty_racecar_preset1	neon-tide	
 9cc5bf1c	animatednormalmapmask0sampler	two-play-openrage	yes
 9cc5d112	int01_ba_trophy09	two-play-openrage	yes
 9cce071a	EXP_TAG_PETROL_PUMP	sixng	yes
@@ -17690,6 +17858,7 @@ hash	names	sources	in_mit_index
 9f8ae601	standard_alpha_liquid	tarekmania-confirmed	
 9f8e560f	RangeToUseDynamicCoverPointMin	two-play-openrage	yes
 9f9065ee	sharpenEnabled	sixng	yes
+9f91b4b6	thrax_char_andrewnode_preset1	neon-tide	
 9f91f80d	Contraband	sixng	yes
 9f950a3a	MaxTotalPeds_Base	two-play-openrage	yes
 9f9c8b64	CVfxPedInfoMgr	two-play-openrage	yes
@@ -17754,6 +17923,7 @@ a009ca0d	fDistanceInnerOffset	two-play-openrage	yes
 a00a66f2	CStatGroup	sixng	yes
 a00cfcbb	March	sixng	yes
 a00da2db	AttachParentHeightScalingForCameraRelativeVerticalOffset	two-play-openrage	yes
+a00ef733	sovereign107_amb_fireman_preset1	neon-tide	
 a011fe8a	sortIndex	two-play-openrage	yes
 a0122ecb	CWanted__Tunables__Difficulty	two-play-openrage	yes
 a0129522	INPUT_EXPAND_RADAR	sixng	yes
@@ -17848,6 +18018,7 @@ a0bebf67	Pathing_Tactical	sixng	yes
 a0bfcb41	fAcceleration	sixng	yes
 a0c25746	variantComponents	two-play-openrage	yes
 a0c31b78	engravingheight	tarekmania-confirmed	
+a0c42eb1	caddy_amb_highend_preset1	neon-tide	
 a0c43561	CTaskNMPrototype__Tunables	two-play-openrage	yes
 a0c762f4	set_int_02_parts_cheno3	two-play-openrage	yes
 a0c87e82	EnsureAliasBasisMatrixIsCoplanarWithFakeDoorPlane	sixng	
@@ -17856,6 +18027,7 @@ a0cb27ca	attachSlot	sixng	yes
 a0cb3ad9	sprintMultiplier	two-play-openrage	yes
 a0cf3ef5	veh_boats_freeway_mp	two-play-openrage	yes
 a0d642b3	fSoundRange_ClearlyAudible	two-play-openrage	yes
+a0d6e555	airgator_unique_patriotichunter_preset1	neon-tide	
 a0dd64a7	VEH_EXTRA_10	sixng	yes
 a0ddd721	CrimeInfosArcadeCNC	two-play-openrage	yes
 a0df0cdc	set_card_maze	two-play-openrage	yes
@@ -17910,6 +18082,7 @@ a14d67fc	InspectThreshold	sixng	yes
 a14d7817	MENU_UNIQUE_ID_CORONA_INVITE	two-play-openrage	yes
 a14e3f7a	HF_DONT_RAISE_BOUNDS_AT_SPEED	sixng	yes
 a1501d9d	pEffects	two-play-openrage	yes
+a1533edc	airgator_excon_researchoutpost_preset1	neon-tide	
 a154212b	set_crate_mask	two-play-openrage	yes
 a157860c	SMC_SAFE	two-play-openrage	yes
 a1590312	dev	sixng	yes
@@ -18242,12 +18415,14 @@ a42fe97a	engineDamagePtFxPanelShutName	two-play-openrage	yes
 a436b07e	ClipSetForIntro	two-play-openrage	yes
 a436c00b	BaseNearClip	two-play-openrage	yes
 a43a23ac	eventDecisionMakerResponseData	two-play-openrage	yes
+a442345e	vitello_amb_exotic_cars_preset1	neon-tide	
 a442af8f	WidthMax	sixng,two-play-openrage	yes
 a4496a18	fThrowDistance	sixng	yes
 a44995a8	face	sixng	yes
 a44a11f9	CAgitatedConditionIsLeaderInState	two-play-openrage	yes
 a44b12e1	fTimeBetweenQuickGlancesMin	two-play-openrage	yes
 a44b6a17	AI_TARGET_IN_COMBAT_ROLL_MODIFIER	two-play-openrage	yes
+a450e72b	declasse500_unique_leonardcounty_twotone_preset1	neon-tide	
 a45138a8	canBreak	sixng,two-play-openrage	yes
 a451e7a6	MaxPlayerBloodWoundsMP	two-play-openrage	yes
 a45268eb	camVehicleCustomSettingsMetadataExitSeatPhaseForCameraExitSettings	two-play-openrage	yes
@@ -18336,6 +18511,7 @@ a4ffa5a2	CDeformableBoneData	two-play-openrage	yes
 a502bd3c	transparentsrcmap	two-play-openrage	yes
 a5035101	decalWetColR	two-play-openrage	yes
 a50488b2	set_int_mod_trophy_career	two-play-openrage	yes
+a5088879	coquette4_excon_police_capri_preset1	neon-tide	
 a50a9ba8	MinNumberFakeApproaches	two-play-openrage	yes
 a50d8d66	set_lighting_hangar_b	two-play-openrage	yes
 a50e5312	StrafeDirectionLerpRateMaxPlayer	two-play-openrage	yes
@@ -18377,9 +18553,11 @@ a56a0cde	Minimal	sixng	yes
 a56b4978	colorshiftlowlum	two-play-openrage	yes
 a57064cf	TighterTurn	two-play-openrage	yes
 a57582e6	Ability	sixng	yes
+a57c3cc4	infernus2_excon_rarevehicles_preset1	neon-tide	
 a57d3f87	Vibrancy	sixng	
 a57f19f2	HighFallExtraHeightWaterDepthMin	two-play-openrage	yes
 a5811be6	CGarages__CGarageInitDataList	two-play-openrage	yes
+a5871f08	emerus_cmp_drug_king_pin_preset1	neon-tide	
 a58a0560	Pursue	two-play-openrage	yes
 a58cc03f	leftArmInfo	two-play-openrage	yes
 a58f8956	CAgitatedConditionCanWalkAway	two-play-openrage	yes
@@ -18395,6 +18573,7 @@ a5a06fbe	ANCHOR_HIP	two-play-openrage	yes
 a5a12052	set_int_02_outfit_riot_van	two-play-openrage	yes
 a5a3d26b	bUseStayUpright	two-play-openrage	yes
 a5a7aa69	eWeaponEffectGroup	two-play-openrage	yes
+a5aaf75f	esskey_unique_southside_thicktires_preset1	neon-tide	
 a5adace5	FirstPersonAlternateData	two-play-openrage	yes
 a5b05772	EVENT_PED_SEEN_DEAD_PED	two-play-openrage	yes
 a5b10acc	InFoliage	sixng	yes
@@ -18436,6 +18615,7 @@ a5f2038b	gdeferredlightshaftparams	two-play-openrage	yes
 a5f31795	HighlightIntensity	sixng	yes
 a5f39069	SCUMMINESS_BELOW_AVERAGE	two-play-openrage	yes
 a5f3a46e	INPUT_LOOK_DOWN_ONLY	sixng,two-play-openrage	yes
+a5f685c8	chavosxs_unique_diydesigner_preset1	neon-tide	
 a5f6d578	ik	sixng	yes
 a5f7b2ee	depthmaptexsampler	two-play-openrage	yes
 a5f8b219	Custom10	sixng	yes
@@ -18723,6 +18903,7 @@ a8a2a21c	MinStruggleTime	two-play-openrage	yes
 a8a88086	VEH_HANDLER_FRAME_PICKUP_4	sixng	yes
 a8adf176	PlayTauntBeforeAttacking	two-play-openrage	yes
 a8aec876	MaxLookAroundSideOffsetLeft	two-play-openrage	yes
+a8afcfc9	baller8_unique_washingtonbeach_black_preset1	neon-tide	
 a8b02f4e	CarriableItem	sixng	yes
 a8b08eeb	veh_panel_open_truck	two-play-openrage	yes
 a8b09cd5	CGrassScalingParams_AllLODs	two-play-openrage	yes
@@ -18948,6 +19129,7 @@ aaaeee78	DisablePotentialToBeWalkedIntoResponse	sixng,two-play-openrage	yes
 aab117eb	prop_ch_toilet_door_derelict	two-play-openrage	yes
 aab1981a	MaxTimeSinceGetUpForAmbientIdles	two-play-openrage	yes
 aab23b7f	swap_sofa_a	two-play-openrage	yes
+aab63904	yosemite_excon_rarevehicles_preset1	neon-tide	
 aabba400	ControlSettings	two-play-openrage	yes
 aac33848	FixieSkidRightBikeClip1Id	two-play-openrage	yes
 aac3fce6	ChangeToSafeTypeOnResume	sixng,two-play-openrage	yes
@@ -19047,6 +19229,7 @@ ab97103f	CTaskTargetUnreachableInInterior__Tunables	two-play-openrage	yes
 ab98831e	texturesamplerdiffpal	two-play-openrage	yes
 ab9ac3c5	yankton_plate_n	two-play-openrage	yes
 ab9c5f36	VMCP_RIGHT	sixng,two-play-openrage	yes
+ab9fa91f	burrito_excon_sera_conspiracy_preset1	neon-tide	
 aba38920	StandardQuit	sixng	
 aba3e602	ReportLink_Other	two-play-openrage	yes
 aba54dc9	Minor	sixng	yes
@@ -19193,6 +19376,7 @@ acf13146	INPUT_GAME_MENU_RIGHT_STICK_UP	sixng	yes
 acf3fb71	KEY_SEMICOLON	sixng,two-play-openrage	yes
 acf61642	fStartStrength	sixng,two-play-openrage	yes
 acf669ae	veh_sanctus_backfire	two-play-openrage	yes
+acf677a7	lurepredator_unique_policespecial_preset1	neon-tide	
 acf6b788	MPST_Strong	sixng	
 acf6f38c	EXP_TAG_BOMB_STANDARD	two-play-openrage	yes
 acf91bfa	UI_TRACKING_FILE	sixng	yes
@@ -19207,6 +19391,7 @@ ad079bc6	_vecvehcollr	two-play-openrage	yes
 ad0891ec	fJumpForceScale	two-play-openrage	yes
 ad0a3f8d	INPUT_VEH_SUB_ASCEND	sixng,two-play-openrage	yes
 ad0aaddf	IOMS_PAD_DIGITALBUTTONANY	two-play-openrage	yes
+ad0b00cd	azure_unique_keylento_customwrap_preset1	neon-tide	
 ad0d5631	EndOffset	sixng	yes
 ad13b990	OnVehicle	sixng	yes
 ad1518e5	detailnormalsampler	two-play-openrage	yes
@@ -19290,6 +19475,7 @@ adc794b1	rage__cutfFinalNamedObject	two-play-openrage	yes
 adcaccd6	event	sixng	yes
 adcca8ab	GroupHash	two-play-openrage	yes
 adcd032f	AIEnterTransitionClips	two-play-openrage	yes
+add130de	caddy_unique_lowrider_preset1	neon-tide	
 add302e4	MaxFleeMoveBlendRatio	two-play-openrage	yes
 add58ea9	Inspect	sixng	yes
 addbe772	Use2DBodyBlend	sixng,two-play-openrage	yes
@@ -19327,6 +19513,7 @@ ae13ae30	BlipTime	sixng	yes
 ae13eb89	PCF_PreventAllMeleeTaunts	sixng	yes
 ae15d38e	INPUTGROUP_CELLPHONE_NAVIGATE	sixng,two-play-openrage	yes
 ae1bfe7c	PropGraphics	sixng	yes
+ae1f0b09	banshee_unique_hamlet_liftedracecar_preset1	neon-tide	
 ae1f35fd	freeway_haulage	two-play-openrage	yes
 ae23b988	TuningName	sixng,two-play-openrage	yes
 ae290523	postfxadaptivedofcustomplanesparams	two-play-openrage	yes
@@ -19347,6 +19534,7 @@ ae45d4ca	InValid	sixng	yes
 ae46324e	gammacorrection	two-play-openrage	yes
 ae4888f5	UseRouteInterceptionCheckToExitVehicle	two-play-openrage	yes
 ae4cd994	FleeIfApproachedBySourceEntity	two-play-openrage	yes
+ae4e9174	grouse_ambrosiaraces_preset1	neon-tide	
 ae4f6d2b	ToggleWhenAiming	two-play-openrage	yes
 ae562aa7	kDamageZoneLeftArm	two-play-openrage	yes
 ae59cdf7	KEY_OEM_5	sixng,two-play-openrage	yes
@@ -19588,6 +19776,7 @@ b09d2b9b	CloudBurstCommonSettings	two-play-openrage	yes
 b09e7101	fRotation	two-play-openrage	yes
 b09f25fd	MotionState_InVehicle	sixng,two-play-openrage	yes
 b0a4da95	MountPoints	sixng	yes
+b0a71748	avarus_excon_collectible_preset1	neon-tide	
 b0a99d53	fPontoonLengthFractionForSamples	two-play-openrage	yes
 b0ab7ed8	OnFootMaxMouseSensitivity	two-play-openrage	yes
 b0b09eb3	CVehicleWheel	sixng,two-play-openrage	yes
@@ -19605,6 +19794,7 @@ b0cbe174	InitialForce	two-play-openrage	yes
 b0cd1701	AttackFrequencyBestFighterMaxInMs	two-play-openrage	yes
 b0d26dca	TimeBetweenMarkDispatchVehiclesForDespawn	two-play-openrage	yes
 b0d4087b	DefaultSmallImpactCharClipId	two-play-openrage	yes
+b0d6247e	sovereign107_unique_grassrivers_preset1	neon-tide	
 b0d71e57	MaxPitchAngle2H	two-play-openrage	yes
 b0d7e6e9	ModifierName	two-play-openrage	yes
 b0d8f621	INPUT_VEH_MOVE_UD	sixng,two-play-openrage	yes
@@ -19711,6 +19901,7 @@ b1c32edd	TempVehicle	sixng	yes
 b1c34a7e	cAnimExportCtrlSpecFile	two-play-openrage	yes
 b1c3b2fc	DisableJackingAndBusting	sixng,two-play-openrage	yes
 b1c4a372	RagdollUnderWheelTuning	two-play-openrage	yes
+b1c9ab7c	dominator7_unique_rockridge_blackwindows_preset1	neon-tide	
 b1ca375b	NoTurnControlThreshold	two-play-openrage	yes
 b1cb8916	PREF_MOUSE_ON_FOOT_SCALE	two-play-openrage	yes
 b1cc1fc4	screenres	two-play-openrage	yes
@@ -19773,6 +19964,7 @@ b262651b	LawSpawnDelayMax	two-play-openrage	yes
 b2664f25	HotWire	sixng	yes
 b26931c3	ambience_weather	two-play-openrage	yes
 b26bdde3	INPUT_FRONTEND_MAP_NAV_LEFT	sixng	yes
+b26cbbb3	airgator_unique_kowaachobeespecial_preset1	neon-tide	
 b26e54d8	EaseIn	sixng,two-play-openrage	yes
 b274b033	DefaultClimbUpClipId	two-play-openrage	yes
 b27937cf	CT_Cautious	sixng	yes
@@ -19933,6 +20125,7 @@ b3ed4982	input	sixng	yes
 b3f0fb36	barberHairColors	two-play-openrage	yes
 b3f3cdd5	UserData	two-play-openrage	yes
 b3f3dd40	AimAlignment	sixng	
+b3f46357	elegy_unique_kellycounty_driftcar_preset1	neon-tide	
 b3f46c6a	INPUT_VEH_ROOF	sixng,two-play-openrage	yes
 b3f608cf	MAPPERS_MAX	two-play-openrage	yes
 b3f86e59	Mist	sixng	yes
@@ -19960,6 +20153,8 @@ b42c1d35	INPUT_LOOK_UD	sixng,two-play-openrage	yes
 b42cc432	param0	two-play-openrage	yes
 b42d000b	LOADINGSCREEN_CONTEXT_LEGALMAIN	two-play-openrage	yes
 b43181ad	MaxDriverTimeToLeaveVehicle	two-play-openrage	yes
+b431823b	manchez_excon_bridgejump_fail_preset1	neon-tide	
+b432af1a	hermes_excon_shippingcontainer_preset1	neon-tide	
 b4330555	PCF_PreventAutoShuffleToDriversSeat	sixng	yes
 b436f825	vfxregioninfo_snow	two-play-openrage	yes
 b437af70	CollisionRadiusElevated	two-play-openrage	yes
@@ -20124,6 +20319,7 @@ b58a0a93	FLAG_HAS_DIRECTIONAL_SHUFFLES	sixng,two-play-openrage	yes
 b5919007	swag_pills3	two-play-openrage	yes
 b592964a	fBikeWheelGroundSideFrictionMult	two-play-openrage	yes
 b595625e	ActiveTip	sixng	
+b5999686	futo_unique_monster_preset1	neon-tide	
 b59a0035	EVENT_SHOCKING_CAR_CHASE	two-play-openrage	yes
 b59d3b0b	wrapLength	sixng	yes
 b59d5954	maskalphareverse	two-play-openrage	yes
@@ -20136,6 +20332,7 @@ b5a9a53c	GripOnly	sixng	yes
 b5acde69	DiveRampPow	two-play-openrage	yes
 b5ad3915	Branch	sixng	yes
 b5aee4fb	MinVehVelMagForBicycleSideSwipe	two-play-openrage	yes
+b5b18426	coquette4_unique_stockyard_vicevinyl_preset1	neon-tide	
 b5b24734	TransitionToScenarioConditionalAnims	two-play-openrage	yes
 b5b34b58	RuleName	sixng	yes
 b5b39eb1	GradientPositions	sixng	yes
@@ -20144,6 +20341,7 @@ b5b6aca6	MinBlendDurationForLockOnSwitch	two-play-openrage	yes
 b5b9f710	baseRate	sixng	yes
 b5ba05f3	envEffScaleMax	two-play-openrage	yes
 b5bae63b	fGait	sixng	yes
+b5c00ec0	sanchez_activity_stuntjump_berserker_preset1	neon-tide	
 b5c1dd6f	TacticalAdvance	sixng	yes
 b5c8ae6e	TrackingShotSideOffset	two-play-openrage	yes
 b5c8cc22	Shadow_aircraftExpWeight	two-play-openrage	yes
@@ -20158,6 +20356,7 @@ b5e57aec	Closest	sixng	yes
 b5e63bae	CScenarioActionConditionIsASecurityPed	two-play-openrage	yes
 b5eb3f50	RagdollType	two-play-openrage	yes
 b5eba9c0	murrieta_tramps	two-play-openrage	yes
+b5eedf9c	airgator_unique_swampsafari_flames_preset1	neon-tide	
 b5ef27e3	GaitProfiles	sixng	
 b5ef3f22	Pedtype	two-play-openrage	yes
 b5fb552b	LerpRate	sixng	yes
@@ -20195,6 +20394,7 @@ b650b7f8	shaderSettings	sixng	yes
 b6521526	AssassinLvl2WeaponPrimary	two-play-openrage	yes
 b65753a4	AllowSingleSideOvershoot	two-play-openrage	yes
 b65b8b20	CPED_SCENARIO_CONFIG_FLAG_BlockRagdoll	sixng	
+b65c2846	yougaxl_excon_sexylady_preset1	neon-tide	
 b6606c9e	z	two-play-openrage	yes
 b6626525	Playlists	two-play-openrage	yes
 b66381c2	naSET_Ambient_Combat_Taunt	sixng	yes
@@ -20229,6 +20429,7 @@ b69edcee	LightShadowFadeDistanceMult	two-play-openrage	yes
 b69f43a5	segmentIndex	sixng	
 b6a0114a	set_int_02_clutter2	two-play-openrage	yes
 b6a7e4d7	camCinematicVehicleOrbitCameraInitalSettings	two-play-openrage	yes
+b6a86885	zombieb_unique_lummoxcounty_thicktires_preset1	neon-tide	
 b6abfe83	set_pit_fence_ovala	two-play-openrage	yes
 b6ac99bf	WEAPON_EFFECT_GROUP_LASER	two-play-openrage	yes
 b6ac9d58	InitialRumbleDurationFps	two-play-openrage	yes
@@ -20308,6 +20509,7 @@ b75eeba3	ptFxRange	two-play-openrage	yes
 b76111af	CScenarioWanderingInfo	two-play-openrage	yes
 b765cfeb	VEH_LAST_MISC	sixng	yes
 b7682cb2	bManualSection	two-play-openrage	yes
+b769cbe3	picador_unique_lowrider_preset1	neon-tide	
 b76aa1bb	isBlood	sixng	yes
 b76b3e8b	CTCClearanceCapsuleEndForwardOffset	two-play-openrage	yes
 b76ec073	maxX	two-play-openrage	yes
@@ -20362,6 +20564,7 @@ b8070053	IkRecoilDisplacementScaleBackward	two-play-openrage	yes
 b80780f0	DD_BACKWARD_RIGHT	two-play-openrage	yes
 b808791f	gwrapscale	two-play-openrage	yes
 b80c6ae8	audio	sixng,two-play-openrage	yes
+b80c8db9	jubilee_amb_pink_preset1	neon-tide	
 b80d3ae5	WeaponAnimsFPSLT	two-play-openrage	yes
 b8107038	EnableRotationScaling	two-play-openrage	yes
 b810fe9c	iHeadlookRandomizationTimeMax	two-play-openrage	yes
@@ -20373,6 +20576,7 @@ b81a8c3f	ThrowSmokeGrenadeTuning	two-play-openrage	yes
 b8245cd9	MinDistPercentageToScaleScanArc	two-play-openrage	yes
 b824ceff	SnowAmount	sixng	yes
 b8253a42	MaxTimeStreamShuffleClipSetInBeforeWarp	two-play-openrage	yes
+b826e959	schutzen_mis_club_viral_video_preset2	neon-tide	
 b8292f0b	LightPower	two-play-openrage	yes
 b82c8c41	historyCheckDist	two-play-openrage	yes
 b82d6e86	MemoryProfileModuleStat	two-play-openrage	yes
@@ -20611,6 +20815,7 @@ ba88b6ab	RequiredSet	sixng	yes
 ba8b599e	_vecvehcoll3r	two-play-openrage	yes
 ba8c5de8	StartAnimatedTurnsD	two-play-openrage	yes
 ba8d9a1f	COMImpulseComponent	two-play-openrage	yes
+ba8dfc4c	bmx_amb_paydaystoreroom_preset1	neon-tide	
 ba8fd82c	MinDistanceToBlockAimIntro	two-play-openrage	yes
 ba90a0db	BikeExitForce	two-play-openrage	yes
 ba97ac67	Radio_Genre_Covers	sixng	
@@ -20665,6 +20870,7 @@ bb1ef5e4	offsetlum	two-play-openrage	yes
 bb231963	AdditionalSpeedCap	two-play-openrage	yes
 bb23214d	UseReticuleSlowDown	two-play-openrage	yes
 bb236f70	INPUT_SELECT_CHARACTER_TREVOR	two-play-openrage	yes
+bb27f000	rebel_ambrosiaraces_preset1	neon-tide	
 bb2cad0d	OnRoadHighGrip	sixng	
 bb302c18	fontnormalsampler	two-play-openrage	yes
 bb32aed4	animationName	sixng	yes
@@ -20726,6 +20932,7 @@ bbaafe0c	MinFaultVelocityThreshold	two-play-openrage	yes
 bbb029a6	ABON_YEA | CVA_WHEEL_REAR_LEFT	sixng,two-play-openrage	yes
 bbb2131e	BrakingDifferenceForLinearVZMin	two-play-openrage	yes
 bbb49060	iEventId	sixng,two-play-openrage	yes
+bbb49691	coquette2_unique_crosstown_rustyclassic_preset1	neon-tide	
 bbb90442	VEH_STRUTS	sixng	yes
 bbbe2843	FLAG_HAS_TOMBSTONE	two-play-openrage	yes
 bbc0ea64	peds_wind	two-play-openrage	yes
@@ -20770,6 +20977,7 @@ bc1836d8	burton_bevhills	two-play-openrage	yes
 bc19a56a	coronaIntensityModifier	two-play-openrage	yes
 bc1a6b9b	iNameHash	two-play-openrage	yes
 bc1c2609	camShakeName	two-play-openrage	yes
+bc1f0515	skivvy_excon_merman_preset1	neon-tide	
 bc242376	umovementparams	two-play-openrage	yes
 bc259493	VEH_WHEEL_LM3	sixng	yes
 bc286aa2	IsTargetMale	two-play-openrage	yes
@@ -20859,6 +21067,7 @@ bcdd9721	vfxvehicleinfo_trailer_home	two-play-openrage	yes
 bcdf883e	CharId	sixng	yes
 bcdf954b	DLC_WEAPON_PICKUPS	sixng,two-play-openrage	yes
 bce40ac1	IS_COMBO_3	two-play-openrage	yes
+bce463cc	mallard_knifefight_blackdragon_preset2	neon-tide	
 bce6048d	groundcolor	two-play-openrage	yes
 bce70628	IsCasual	two-play-openrage	yes
 bce9b136	SCALEFORM_VALID_METHODS_FILE	two-play-openrage	yes
@@ -20894,6 +21103,7 @@ bd20bc7f	itemKey	two-play-openrage	yes
 bd21c82b	randomAll	sixng,two-play-openrage	yes
 bd238c93	MaskFrame	sixng	yes
 bd241df1	numbering_style04_n2	two-play-openrage	yes
+bd3535d5	slamvan_excon_rarevehicles_preset1	neon-tide	
 bd35fb0d	ChancesToDive	two-play-openrage	yes
 bd399c7b	VEH_EXTRA_20	sixng	yes
 bd3a7cde	PerceptionInfo	two-play-openrage	yes
@@ -21033,6 +21243,7 @@ be9b5f05	AttachParentRelativeHeadingForDriveby	two-play-openrage	yes
 be9c669a	AlwaysKeepMovingWhilstFollowingLeaderPath	two-play-openrage	yes
 be9c7262	SpineAdditiveBlendInDurationStill	two-play-openrage	yes
 be9d1b38	PREF_FEED_STATS	two-play-openrage	yes
+bea54383	dubsta_css_survivalcompound_preset1	neon-tide	
 bea59f13	CameraLookAtBlendRate	two-play-openrage	yes
 bea72fb1	OverrideConditions	sixng	yes
 bea8943a	MaxLookAroundAngleToBlendInHeightOffset	two-play-openrage	yes
@@ -21092,6 +21303,7 @@ bf1a35a2	DisableSpinOutDuringVehicleChase	sixng
 bf1eafe6	IOM_JOYSTICK_BUTTON2	sixng,two-play-openrage	yes
 bf2034a3	camSeatSpecificCameras	two-play-openrage	yes
 bf216095	MaxAttrsAudio	two-play-openrage	yes
+bf21b971	dominatorclassic_unique_bayside_parkinglot_preset1	neon-tide	
 bf21d4ec	Slowdown_Relaxed	sixng	
 bf25281c	EVENT_NETWORK_CHEAT_TRIGGERED	two-play-openrage	yes
 bf286189	rage__tcInstBoxInstLoader	two-play-openrage	yes
@@ -21244,6 +21456,7 @@ c082b74d	DeadTint	sixng	yes
 c0888797	CEventPedJackingMyVehicle__Tunables	two-play-openrage	yes
 c089610f	LIGHTEMITTERINFO_FILE	sixng	yes
 c08bc8ac	g_pointsampler	two-play-openrage	yes
+c08cd01e	chino_cmp_guardia_boatyard_preset1	neon-tide	
 c08da272	Challenge3	sixng	yes
 c09027c5	DistMax	sixng	yes
 c09087bb	Blackboard	sixng	yes
@@ -21287,6 +21500,7 @@ c0f7204d	SearchDir	sixng	yes
 c0f79021	set_int_02_outfit_stromberg	two-play-openrage	yes
 c0f830d1	sblade_1_lfast	two-play-openrage	yes
 c0f85a48	PROP_CONTAINER_FILE	sixng	yes
+c0fdb773	mallard_unique_grassrivers_coolsmallplane_preset1	neon-tide	
 c0febb35	Crab	sixng	yes
 c0ff3c7b	windstr	two-play-openrage	yes
 c10ef29f	CAgitatedConditionIsUsingTerritoryScenario	two-play-openrage	yes
@@ -21338,6 +21552,7 @@ c16d79de	MemoryProfileLocationList	two-play-openrage	yes
 c16f4e2f	TimeInMilliseconds	two-play-openrage	yes
 c1710fc4	IOM_AXIS_X_LEFT	sixng,two-play-openrage	yes
 c1732b8a	RadiusScale	two-play-openrage	yes
+c174e22c	stallion_excon_prisontunnel_preset1	neon-tide	
 c175b932	LSTICK_UPDOWN	two-play-openrage	yes
 c17853c9	rage__ropeWire32	two-play-openrage	yes
 c178a122	cloudcolor	two-play-openrage	yes
@@ -21547,6 +21762,7 @@ c345aaec	NoAmmoDisplay	sixng,two-play-openrage	yes
 c35841d4	Axis	sixng,two-play-openrage	yes
 c3630c88	UnholsterClipSetId	two-play-openrage	yes
 c363f560	EVENT_SHOCKING_HORN_SOUNDED	sixng,two-play-openrage	yes
+c364f9fd	scorcher_unique_portgellhorn_candypaint_preset1	neon-tide	
 c367fe3a	FixedAfterExplosion	sixng,two-play-openrage	yes
 c36a3b5e	FirstPersonBulletBendingFarRadius	two-play-openrage	yes
 c36a407c	VMT_NITROUS	sixng,two-play-openrage	yes
@@ -21582,6 +21798,7 @@ c39bae6b	Maintenance	sixng	yes
 c39ddffe	LifeTimePlayerVehicleLockedOverrideMP	two-play-openrage	yes
 c39fa38f	NavCapabilitiesName	two-play-openrage	yes
 c39fe550	DoorwayNormal	sixng	
+c3a10d19	sfb1000_mis_club_heli_preset1	neon-tide	
 c3a17587	PropSlot	two-play-openrage	yes
 c3a2f469	ContentName	sixng	yes
 c3a3f78a	fAttachLimitRoll	two-play-openrage	yes
@@ -21824,6 +22041,7 @@ c62b3381	csr_aftermissiona	two-play-openrage	yes
 c62c5ecd	LookAtTarget	sixng	yes
 c62f0047	TREE_INFO_FILE	sixng	yes
 c6302aea	StickDir	sixng	yes
+c632596d	schafters_unique_tequesta_iridescentgreen_preset1	neon-tide	
 c635b631	PREF_GFX_VID_OVERRIDE	two-play-openrage	yes
 c6373d86	ChangeSpeed	sixng	yes
 c637e7a7	ValidOnlyIfSourceEntityIsOtherEntity	two-play-openrage	yes
@@ -21999,6 +22217,7 @@ c7b0729e	RobberSlot	sixng	yes
 c7b141e1	FastPitchingApproachRate	two-play-openrage	yes
 c7b4711a	rage__cutfObject	two-play-openrage	yes
 c7b6710c	mag_assist	tarekmania-confirmed	
+c7b68315	blazer4_unique_pink_preset1	neon-tide	
 c7b85271	camCinematicParachuteHeliShotMetadata	two-play-openrage	yes
 c7bd93cc	WeaponClipSetStreamedHash	two-play-openrage	yes
 c7bf3210	set_level_b1	two-play-openrage	yes
@@ -22199,6 +22418,7 @@ c9bcac4a	TimeBetweenBlockingAreaChecksMS	two-play-openrage	yes
 c9bcacd9	MPDarkGlowIntensity	two-play-openrage	yes
 c9c252e8	vfxRegion	two-play-openrage	yes
 c9c4fe2a	Arrival	sixng	yes
+c9c8417d	moocher_ci_conspiracypreacher_rants_preset1	neon-tide	
 c9ca5389	SeatConfigs	sixng	yes
 c9ccb4ec	MinTargetStandingOnTrainSpeed	two-play-openrage	yes
 c9ce56db	INPUT_INTERACT_OPTION1	sixng	yes
@@ -22246,6 +22466,7 @@ ca2da330	entity_set_wallpaper_07	two-play-openrage	yes
 ca2fd92c	water_swimming	two-play-openrage	yes
 ca3259ca	DiveMBR	two-play-openrage	yes
 ca3465fe	maxY	two-play-openrage	yes
+ca351ff3	gauntlet5_unique_ambrosia_bigblock_preset1	neon-tide	
 ca3646ca	CustomRange	sixng	yes
 ca384878	Activity	sixng	yes
 ca39c11d	AF_Center	sixng,two-play-openrage	yes
@@ -22286,6 +22507,7 @@ ca7e4552	MinBlendDurationForInitialLockOn	two-play-openrage	yes
 ca7ed31d	AllowPredictiveEvaluation	sixng	
 ca7f4127	SurfaceSwimmingDepthOffset	two-play-openrage	yes
 ca80f3ba	VFXGROUP_VEH_GLASS_BULLETPROOF	sixng	
+ca82007f	mallard_mis_farmmonsterman_cropdusting_preset1	neon-tide	
 ca885470	CombatVehicle	sixng	yes
 ca8c1d6c	BONETAG_R_IK_HAND	two-play-openrage	yes
 ca915554	InMeleeCombat	sixng	
@@ -22314,6 +22536,7 @@ cacfb128	LowLodBaseAnim	two-play-openrage	yes
 cad1fe9e	BaseElementLocations	two-play-openrage	yes
 cad2afce	VEH_BRAKELIGHT_R	sixng	yes
 cad4c6f7	ropecolor	two-play-openrage	yes
+cad4df57	transgressor_excon_projectcars_preset1	neon-tide	
 cad4e012	configFlags	sixng	yes
 cad4fad7	ProfileId	sixng	yes
 cad607ea	indicator_lf	sixng,two-play-openrage	yes
@@ -22399,6 +22622,7 @@ cb8be0c4	g_textcolour	two-play-openrage	yes
 cb8c3ce3	DefaultTargetAimPitchMax	two-play-openrage	yes
 cb906495	TimeAfterAttractionMs	two-play-openrage	yes
 cb955fce	DisableHeliFleeFromGunshots	sixng	
+cb96b655	zombieb_excon_substations_preset1	neon-tide	
 cb9aab86	IO_OR_IMPULSE_1	two-play-openrage	yes
 cba30e86	CStrikeBone	two-play-openrage	yes
 cba541dc	profileName	sixng,two-play-openrage	yes
@@ -22412,6 +22636,7 @@ cbabcddb	radialfadearea	two-play-openrage	yes
 cbad1079	AlternateControlStickInputThreshold	two-play-openrage	yes
 cbaf25d2	rage__SVehicleRemoval	two-play-openrage	yes
 cbaf3749	backpartfive	two-play-openrage	yes
+cbb02426	rhode_ambrosiaelection_preset1	neon-tide	
 cbb08ecc	InputFlags	sixng	yes
 cbb2be0e	trailers	two-play-openrage	yes
 cbb56bf2	NONE	sixng,two-play-openrage	yes
@@ -22440,6 +22665,7 @@ cbdbf631	crackedgebumpamount	two-play-openrage	yes
 cbdc7ee0	DesiredSpeedToBringLegIn	two-play-openrage	yes
 cbdd3f04	ExitVehicleBlendOutDuration	two-play-openrage	yes
 cbde349c	Till	sixng	yes
+cbdec502	elegy_pv_preset1	neon-tide	
 cbe0db3b	MinHeightAboveVehicleDriverSeat	two-play-openrage	yes
 cbe278a4	BloodFresnel	two-play-openrage	yes
 cbe338c4	DOT_LAST	sixng	yes
@@ -22606,6 +22832,7 @@ cd2a93ff	counterfeit_cashpile10c	two-play-openrage	yes
 cd3163c6	MotionState_Crouch_Walk	sixng,two-play-openrage	yes
 cd325d1c	RankMin	sixng	yes
 cd33e1fb	MultiplayerWantedLevelRadius	two-play-openrage	yes
+cd340ca1	sanchez_csc_drt_cnvy_preset1	neon-tide	
 cd35de18	MENU_OPTION_SCREEN_TYPE	two-play-openrage	yes
 cd379715	WATER_CANNON	sixng,two-play-openrage	yes
 cd3a34c3	MinAccumulatedImpactForSideSwipe	two-play-openrage	yes
@@ -22820,6 +23047,7 @@ cfa0b4a8	Definitions	sixng,two-play-openrage	yes
 cfa104de	BONETAG_L_FINGER0	two-play-openrage	yes
 cfa47893	RRA_CHECK_ANGULAR_RANGE	sixng,two-play-openrage	yes
 cfa9975b	MaxDistanceToTargetForExtraZoom	two-play-openrage	yes
+cfa9a40d	burrito_excon_bugstars_preset1	neon-tide	
 cfaf03b0	Ambient	sixng	yes
 cfb1d368	MaxTranslationalScale	two-play-openrage	yes
 cfb33aca	moondirection	two-play-openrage	yes
@@ -22985,6 +23213,7 @@ d11ece9d	FrictionMultiplier	sixng,two-play-openrage	yes
 d1207581	CinematicShootingCameraHash	two-play-openrage	yes
 d120f173	TimeToIncreaseFriendlyFirePlayer2PlayerPriority	two-play-openrage	yes
 d1216b32	CAgitatedConditionIsGettingUp	two-play-openrage	yes
+d122e505	erode_unique_portgellhorn_bluewheels_preset1	neon-tide	
 d1236e1d	camCinematicMountedCameraMetadataMovementOnAccelerationSettings	two-play-openrage	yes
 d124b2a6	DefaultJackDeadPedOnVehicleIntoWaterClipId	two-play-openrage	yes
 d126be57	MinDistanceFromPlayerToDeleteHurriedPed	two-play-openrage	yes
@@ -23059,6 +23288,7 @@ d1c3fbbd	exhaust_24	two-play-openrage	yes
 d1c4281e	crackInBetweenPiecesSizeMax	two-play-openrage	yes
 d1c4b07a	mod_v	two-play-openrage	yes
 d1c5465c	MinWaitTimeBetweenTakeOffsMS	two-play-openrage	yes
+d1c6b30c	penumbraff_unique_ambrosia_racecar_preset1	neon-tide	
 d1c789f2	CVehicleModelInfo__InitDataList	two-play-openrage	yes
 d1c833b9	LowIntensity	sixng	yes
 d1cc93be	camReplayPresetCameraMetadata	two-play-openrage	yes
@@ -23075,6 +23305,7 @@ d1e27114	EVENT_SHOCKING_MOUNT_STOLEN	sixng	yes
 d1e2cddc	AimIntroMaxTimedOutPhaseChangeRate	two-play-openrage	yes
 d1e4788a	Size	sixng	yes
 d1e4beda	set_int_mod_trophy_tower	two-play-openrage	yes
+d1e4f6c0	caddy_unique_pink_preset1	neon-tide	
 d1e6ed40	Rpg	sixng,two-play-openrage	yes
 d1e766df	padding3	two-play-openrage	yes
 d1ec3d7a	EVENT_ACQUAINTANCE_PED_DISLIKE	sixng,two-play-openrage	yes
@@ -23336,6 +23567,7 @@ d45e8806	nArmour	two-play-openrage	yes
 d461cd1b	WeaponPose_UseOneHanded	sixng	yes
 d4623cc4	fadealphalod1dist	two-play-openrage	yes
 d464f88c	MinClearDistanceBelow	two-play-openrage	yes
+d46930c2	mobilityscooter_unique_patriotic_reset1	neon-tide	
 d46d9aef	Stats	sixng	yes
 d46e3a27	HeadingLimit	two-play-openrage	yes
 d46e4770	CarDoorCover	sixng	
@@ -23367,6 +23599,7 @@ d4b7abe4	ThreatLevel	sixng	yes
 d4ba07c6	mTransitionMidPoint	two-play-openrage	yes
 d4bc4167	scenarioAnimsTimeout	two-play-openrage	yes
 d4c4c56c	TYPE_BEZIER_IN	sixng	
+d4cb11ea	zombieb_cmp_finalchapter_methfacility_preset1	neon-tide	
 d4cbe1ba	SetOnFireOnImpact	sixng,two-play-openrage	yes
 d4cd6403	componentDecals	sixng	yes
 d4ce8398	int02_ba_forged01	two-play-openrage	yes
@@ -23452,6 +23685,7 @@ d5a424a2	MenuScreen	two-play-openrage	yes
 d5a55373	MaxExtraHeightForTowedVehicles	two-play-openrage	yes
 d5a8d724	COVFLAG_NAVMESH_EDGE	sixng	yes
 d5a93b6f	standard_alpha_secmo	tarekmania-confirmed	
+d5a96ff8	gauntlet5_unique_grayson_rustedout_preset1	neon-tide	
 d5a9b6f8	Reaction	sixng,two-play-openrage	yes
 d5aa123a	RosTitleVersion	two-play-openrage	yes
 d5aa62b4	CAssassinsDispatch__Tunables	two-play-openrage	yes
@@ -23575,6 +23809,7 @@ d6ad822d	attach	sixng	yes
 d6ade101	MayEnterWater	two-play-openrage	yes
 d6adfc2d	set_int_02_flightrecord_complete	two-play-openrage	yes
 d6b3d729	VEH_DOOR_DSIDE_F	sixng	yes
+d6b5257b	gauntlet4_cmp_finalchapter_carwash_preset1	neon-tide	
 d6b7ed46	CutoffBones	sixng	
 d6bc5d47	SemiTrailer	sixng	yes
 d6c042e0	BikeJump	sixng	yes
@@ -23873,6 +24108,7 @@ d9394f28	opacity	two-play-openrage	yes
 d93a4170	partitionDesc	two-play-openrage	yes
 d93bb5ba	TRAIN	sixng,two-play-openrage	yes
 d93cd63f	rage__clothBridgeSimGfx	two-play-openrage	yes
+d93e2ca2	crawler_excon_celltower_preset1	neon-tide	
 d93f0a84	EASE_QUARTIC_OUT	sixng	yes
 d944e1ce	gextralightmult	two-play-openrage	yes
 d9465d64	ThresholdDegrees	two-play-openrage	yes
@@ -23882,6 +24118,7 @@ d94b1642	MaxRelativeHeading	two-play-openrage	yes
 d94cbae3	DownedRetreat	sixng	yes
 d9507349	CoverDirToCameraWeightMaxScaleDist	two-play-openrage	yes
 d9508733	VEH_SIREN_1	sixng	yes
+d9510b52	lectro_amb_gasgarage_preset1	neon-tide	
 d95566b6	fWindMult	sixng,two-play-openrage	yes
 d9560b66	InMotionTighterTurnsVelocityTolerance	two-play-openrage	yes
 d95a22df	IdleYStartOffset	two-play-openrage	yes
@@ -24143,6 +24380,7 @@ dba71fcc	matdiffusespecularrampenabled	two-play-openrage	yes
 dba83a5b	boatPropellerPtFxBackwardSpeedEvoMin	two-play-openrage	yes
 dbaabc30	New	sixng	yes
 dbad3e87	vehicles_bicycles	two-play-openrage	yes
+dbad8e5d	journey_unique_watsonbay_rustyrv_preset1	neon-tide	
 dbaf32a4	SecondaryLightFadeDistance	two-play-openrage	yes
 dbaf80c3	PED_SPECIAL_ABILITIES_FILE	sixng,two-play-openrage	yes
 dbb1aab9	cloth_lower_pants_suit	two-play-openrage	yes
@@ -24243,6 +24481,7 @@ dca450c2	BackgroundColor	sixng	yes
 dca92529	Reservations	two-play-openrage	yes
 dcaa1645	EVENT_VEHICLE_RACE	sixng	yes
 dcaa7821	MaxDistanceForBurst	two-play-openrage	yes
+dcad3f31	phoenix_mis_cmp_chopshop_preset1	neon-tide	
 dcaf59d8	VehicleDriveByInfos	two-play-openrage	yes
 dcb1efa6	vfxregioninfo_lake	two-play-openrage	yes
 dcb2a363	hdrpointsampler	two-play-openrage	yes
@@ -24277,6 +24516,7 @@ dcefdf47	CB_FALSE	sixng,two-play-openrage	yes
 dcf01864	gdeferredlightconeanglei	two-play-openrage	yes
 dcf1e2b9	meth_medium	two-play-openrage	yes
 dcf2a459	StandingHeights	sixng	yes
+dcfa746e	italirsx_unique_vi_05b_garage_preset1	neon-tide	
 dcfd492a	PV_COMP_UPPR	two-play-openrage	yes
 dcfd7abd	collisions_louder	two-play-openrage	yes
 dcfe520d	RemovalDistance	sixng	yes
@@ -24314,6 +24554,7 @@ dd31b6a2	CloudPiercingLightPower_Strength_NormalStrength_Thickness	two-play-open
 dd3279cd	PrioMeleeDownedCombatThreat	two-play-openrage	yes
 dd3444e4	EXP_TAG_SCRIPT_MISSILE	two-play-openrage	yes
 dd3a0995	LOOKIK_BLEND_RATE_SLOWEST	sixng,two-play-openrage	yes
+dd3ad68c	sanchez_unique_leonardcounty_animalprint_preset1	neon-tide	
 dd3ee955	recipes	sixng	yes
 dd451680	NoCoverSouthFaceEast	sixng,two-play-openrage	yes
 dd466dfe	lightGroups	tarekmania-confirmed	
@@ -24549,6 +24790,7 @@ df8e3d1b	FLAG_HAS_GLIDER	two-play-openrage	yes
 df954fb7	CPED_RESET_FLAG_IsClimbing	sixng	yes
 df966dfb	DefaultTargetAimPitchMin	two-play-openrage	yes
 df97a610	fDragCoefficient	two-play-openrage	yes
+df9cbd9e	bandito_excon_rarevehicles_preset1	neon-tide	
 df9f2f45	vfxRegionGpuPtFxGroundInfos	two-play-openrage	yes
 df9facfe	MaskScale	sixng	
 dfa3d9b3	v_michael_s_items_swap	two-play-openrage	yes
@@ -24557,6 +24799,7 @@ dfa6269f	April	sixng	yes
 dfa89201	DT_ArmyVehicle	two-play-openrage	yes
 dfa8ebb1	InAirProbeDistance	two-play-openrage	yes
 dfaa73ad	CScenarioConditionInInterior	two-play-openrage	yes
+dfad0ea9	journey_unique_watsonbay_swingerrv_preset1	neon-tide	
 dfae1d59	CAgitatedActionSetFleeAmbientClips	two-play-openrage	yes
 dfb3dfd3	CAgitatedConditionWasRecentlyBumpedWhenStill	two-play-openrage	yes
 dfb5f8aa	fShotWeaponAngleToFireGun	two-play-openrage	yes
@@ -24568,6 +24811,7 @@ dfc20241	smoulderPtFxBoneTagA	two-play-openrage	yes
 dfc99750	pChildEvents	two-play-openrage	yes
 dfc9dbf9	LosTestRadius	two-play-openrage	yes
 dfcbca2b	AimProbeRadiusOverrideFPSIdleStealth	two-play-openrage	yes
+dfcd02d2	airgator_excon_gatortrainer_preset1	neon-tide	
 dfce07ce	bCanApplyRealDamage	two-play-openrage	yes
 dfd1b9d4	NotUnarmed	two-play-openrage	yes
 dfd2d54f	COUGAR_ON_FOOT	two-play-openrage	yes
@@ -24703,6 +24947,7 @@ e0fdfd4c	CenteredInteractionPoint	sixng
 e101cc40	IOM_AXIS_LRIGHT	sixng,two-play-openrage	yes
 e1024072	Scenarios	sixng,two-play-openrage	yes
 e102b39b	int01_ba_lights_screen	two-play-openrage	yes
+e10576e1	grouse_ambrosiaraces_preset2	neon-tide	
 e1075fce	UseVehicleWeaponBoneForward	two-play-openrage	yes
 e107afd0	PREF_VOICE_FEEDBACK	two-play-openrage	yes
 e1097af2	Die	sixng	yes
@@ -24937,6 +25182,7 @@ e34291d2	NeverStopNavmeshTaskEarlyInFollowLeader	two-play-openrage	yes
 e34ee08d	fSoundRange_WeaponSpinUp	two-play-openrage	yes
 e3509fa3	PreventJackInterrupt	two-play-openrage	yes
 e350f485	standard_player_female	two-play-openrage	yes
+e3517767	caracara4x4_unique_ambrosia_elections_preset1	neon-tide	
 e354e862	gwindbasevel	two-play-openrage	yes
 e355ac16	WalkDistance	sixng	yes
 e35b4677	SetFallingReactionInjured	two-play-openrage	yes
@@ -24972,6 +25218,7 @@ e3971c30	CA_Chaotic	sixng
 e397c62f	camCinematicIdleCameraMetadata	two-play-openrage	yes
 e39b459f	youngrichman	two-play-openrage	yes
 e39dae8a	HeadAndBrain	sixng	yes
+e39dd5a4	sungrazer_unique_capri_green_preset1	neon-tide	
 e39ddb93	CanCombatAsLoneHeliPilot	sixng	
 e3a4c140	DefaultBeJackedAlivePedFromOutsideClipId	two-play-openrage	yes
 e3a5e5aa	RegenDamageCooldown	two-play-openrage	yes
@@ -25014,6 +25261,7 @@ e3fa4206	WeaponBlockingOffsetInLeftCoverFPS	two-play-openrage	yes
 e4026c0a	MovingForward	sixng	yes
 e403fb41	furlayerparams2	two-play-openrage	yes
 e404322d	DefaultMPRapidFireKillShotImpulseMult	two-play-openrage	yes
+e4071965	sandking_4dr_csc_papaaudacity_stadiumjump_preset1	neon-tide	
 e407de78	AimDistance	sixng,two-play-openrage	yes
 e409674a	PedalToFreewheelBlendDuration	two-play-openrage	yes
 e40cd1ff	int_03_ba_design_08	two-play-openrage	yes
@@ -25062,6 +25310,7 @@ e466b28e	FilterId	sixng	yes
 e46c9516	OCMCrouchedForwardClearanceOffset	two-play-openrage	yes
 e46d9313	FixedShotSideOffset	two-play-openrage	yes
 e4759d21	CAmmoRocketInfo	two-play-openrage	yes
+e477c482	rebel_excon_bustedcheater_preset1	neon-tide	
 e4786e49	AllowCloseQuarterKills	sixng,two-play-openrage	yes
 e47b8295	DefaultTargetHeadingWeightMeleeRunning	two-play-openrage	yes
 e47e6624	CanCallPolice	sixng,two-play-openrage	yes
@@ -25079,6 +25328,7 @@ e49c659b	BaseColor	two-play-openrage	yes
 e49d97a9	fAbsoluteMinDistanceToTarget	two-play-openrage	yes
 e4a1698d	VEHICLE_TYPE_QUADBIKE	sixng,two-play-openrage	yes
 e4a17899	EVENT_SHOCKING_SEEN_WEAPON_THREAT	sixng,two-play-openrage	yes
+e4a66ed0	bandito_unique_gellhorn_patriot_preset1	neon-tide	
 e4a722fc	TimeBetweenChecksToLeaveCowering	two-play-openrage	yes
 e4a7d2f6	CScenarioConditionWorld	two-play-openrage	yes
 e4ab12c9	rewardData	two-play-openrage	yes
@@ -25135,6 +25385,7 @@ e52dac8f	planeGroundDisturbPtFxEnabled	two-play-openrage	yes
 e531d75e	ContentChangeSetGroup	two-play-openrage	yes
 e536e036	INPUT_GAME_MENU_CANCEL	sixng	yes
 e538f1d8	CS_Default	sixng	yes
+e53b3054	shamal_unique_reward_preset1	neon-tide	
 e53fc5b7	NoOutgoingLinks	two-play-openrage	yes
 e5409746	LowLodExtraHeadingAdjustmentRate	two-play-openrage	yes
 e540b265	CloseSpawningViewMultiplier	two-play-openrage	yes
@@ -25154,11 +25405,13 @@ e554c665	CPickupRewardArmour	two-play-openrage	yes
 e555dac1	AvoidanceProbeInterval	two-play-openrage	yes
 e557c30e	_fakedgrassnormal	two-play-openrage	yes
 e5594169	RouteInterceptionCheckDefaultMaxSideDistance	two-play-openrage	yes
+e55b138e	stallion_ambrosiaraces_preset3	neon-tide	
 e55b78d3	CPlayerCoverClipVariationHelper__Tunables	two-play-openrage	yes
 e55f7df3	FollowVehicle	sixng	yes
 e561ba6b	SP_STATS_UI_LIST_FILE	two-play-openrage	yes
 e561be7e	EXTRACONTENT_COMPAT_PACK	two-play-openrage	yes
 e5634f11	CWeaponTintSpecValues	two-play-openrage	yes
+e563923d	duster2_excon_researchoutpost_preset1	neon-tide	
 e56514fc	modelInfoHash	two-play-openrage	yes
 e569b1db	Replay	sixng	yes
 e56f1274	HighOpenDoorClipId	two-play-openrage	yes
@@ -25252,6 +25505,7 @@ e6259c0b	MustBeOnFoot	sixng,two-play-openrage	yes
 e625b680	bSavingVehilclesEnabled	two-play-openrage	yes
 e6263b4e	TrailFxUnderWater	two-play-openrage	yes
 e631d901	entity_set_mural_neon_option_06	two-play-openrage	yes
+e6347ed2	cliffhanger_excon_rarevehicles_preset1	neon-tide	
 e6378f08	ShotgunClose	sixng	yes
 e63f8f8d	Morning	sixng	yes
 e6426e8c	KEY_NUMLOCK	sixng,two-play-openrage	yes
@@ -25438,6 +25692,7 @@ e7ebe777	ExternalRequest_Radio	sixng
 e7ec6b84	MinVelThreshold	two-play-openrage	yes
 e7eecc28	ProximityRadius	sixng,two-play-openrage	yes
 e7ef5627	MinHealthForQuickGetup	two-play-openrage	yes
+e7ef6335	cheetah2_int_billionaireskygarage_preset2	neon-tide	
 e7f0f81c	topclouddetail	two-play-openrage	yes
 e7f12778	ValidTypes	sixng	yes
 e7f1360d	hub_lf	sixng,two-play-openrage	yes
@@ -25654,6 +25909,7 @@ e9e65e5f	wheelSkidmarkRearOnly	two-play-openrage	yes
 e9e73987	MENU_UNIQUE_ID_RACE_INFOLIST	two-play-openrage	yes
 e9e7e8dd	WEAPON_ANIMATIONS_FILE	two-play-openrage	yes
 e9ea2845	BreakIn	sixng	yes
+e9eca56f	manana_cmp_m7_junkyard_preset1	neon-tide	
 e9f3e685	EVENT_OBJECT_DROP	sixng	yes
 e9f5fcc9	UseAttackHeliBehaviours	sixng	
 e9f783c1	btrailerwymanShadows	sixng	
@@ -25749,6 +26005,7 @@ eabf0f56	Slope	sixng	yes
 eabfbca2	uniqueMales	two-play-openrage	yes
 eac02336	CTC_PedTypeName	sixng	
 eac06498	maxNumOfSameColor	two-play-openrage	yes
+eac1e2fc	comet7_excon_motel_salton_preset1	neon-tide	
 eaca6c83	MaxWatchTimeHurryAway	two-play-openrage	yes
 eaca87ae	INPUT_VEH_DRAFT_AIM	sixng	yes
 eacc67fd	equipped	sixng	yes
@@ -25819,6 +26076,7 @@ eb81339d	Support	sixng	yes
 eb816d81	MinOffset	sixng	yes
 eb85c3f0	PED_WEAPON_FBANIM_TYPE_AimOutroToHolster	sixng	
 eb86f34a	SitToStillClipId	two-play-openrage	yes
+eb876476	windsor2_cmp_san4san_rec_studio_preset1	neon-tide	
 eb897583	PCF_AllowMissionPedToUseInjuredMovement	sixng	yes
 eb8ada13	StrMin	sixng	yes
 eb8e3cf3	eFaction	two-play-openrage	yes
@@ -25905,6 +26163,7 @@ ec41bd9c	handlingId	tarekmania-confirmed,two-play-openrage	yes
 ec4299f2	KnockOffBikeUpMinComponent	two-play-openrage	yes
 ec439b72	AimOffsetMedFPSIdle	two-play-openrage	yes
 ec4e36de	BloodSpecIntensity	two-play-openrage	yes
+ec526709	windsor2_unique_blackandgold_preset1	neon-tide	
 ec56639e	HighJumpMaxVelScale	two-play-openrage	yes
 ec5bc00b	MinWaitTime	two-play-openrage	yes
 ec6c443e	ScenarioPoints	sixng,two-play-openrage	yes
@@ -25916,6 +26175,7 @@ ec727268	vfxvehicleinfo_motorbike_generic	two-play-openrage	yes
 ec7423ef	FollowOffset	two-play-openrage	yes
 ec77e9b4	PREF_MOUSE_DRIVE	two-play-openrage	yes
 ec7c1971	DeepWaterModDepth	two-play-openrage	yes
+ec7e898f	dorado_unique_ambrosia_election_preset1	neon-tide	
 ec802cb7	BaseModGang	sixng	yes
 ec81e766	WeaponSwapClipSetHash	two-play-openrage	yes
 ec833e97	LayerBlend	two-play-openrage	yes
@@ -25936,6 +26196,7 @@ eca57487	alignAxis	sixng
 eca6a565	INPUT_SCRIPT_PAD_LEFT	sixng,two-play-openrage	yes
 eca82af2	gmaxlife	two-play-openrage	yes
 ecacb34b	cBugstarName	two-play-openrage	yes
+ecb1223f	rebel_excon_hunting_preset1	neon-tide	
 ecb695dc	CTaskVehiclePullAlongside__Tunables	two-play-openrage	yes
 ecbb190b	camBaseCinematicTrackingCameraMetadata	two-play-openrage	yes
 ecbb2d92	eVehicleScenarioType	two-play-openrage	yes
@@ -26126,6 +26387,7 @@ ee795176	gdirectionalmult	two-play-openrage	yes
 ee7cb97d	zBias	two-play-openrage	yes
 ee7dc440	camCinematicFallFromHeliShotMetadata	two-play-openrage	yes
 ee7e5096	CTaskVehicleDeadDriver__HandBrakeControl	two-play-openrage	yes
+ee805833	alvinov1_unique_rialtoislands_polishedmetal_preset1	neon-tide	
 ee83eb52	Radio_Genre_Reggae	sixng	
 ee85bca2	VFXGROUP_CROP_HUSK	sixng	yes
 ee89b448	CDispatchHelperVolumes__Tunables__EnclosedSearchRegionFlags	two-play-openrage	yes
@@ -26193,6 +26455,7 @@ ef118b36	CTaskNMHighFall__Tunables	two-play-openrage	yes
 ef1764e1	FLAG_IS_DIGGER	two-play-openrage	yes
 ef196edd	ExtraHeightForGround	two-play-openrage	yes
 ef1c0789	spike_3ped_col	two-play-openrage	yes
+ef1d450a	double_unique_laperle_sound4sound_preset1	neon-tide	
 ef1f86cd	CAT_ON_FOOT	two-play-openrage	yes
 ef207611	linearwraptexture3	two-play-openrage	yes
 ef219f41	AttractionRadius	sixng	yes
@@ -26262,6 +26525,7 @@ efb55ba5	fSuspensionCompDamp	two-play-openrage	yes
 efb7e868	DD_FORWARD	two-play-openrage	yes
 efb8ed3b	SpringMountRef	two-play-openrage	yes
 efbbe845	Pass	sixng	yes
+efbcec69	yougaxl_excon_circlesofhell_preset1	neon-tide	
 efbe0001	DensityMultiplier	sixng	yes
 efbeec7c	BITFIELD	two-play-openrage	yes
 efc0e923	culledContainerHashes	two-play-openrage	yes
@@ -26313,6 +26577,7 @@ f01c4845	fMultiplayerParkedVehicleDensityMultiplier	two-play-openrage	yes
 f01cb7ee	ActionPreference	sixng	
 f022012e	MaxOpenRatioForOpenDoorInitialInside	two-play-openrage	yes
 f024819d	RBF_IMPACT_OBJECT	sixng,two-play-openrage	yes
+f024b91a	coquette2_keylento_houseparty_preset1	neon-tide	
 f0264665	Vfx	sixng,two-play-openrage	yes
 f0278b3a	Suffix	sixng	yes
 f02940a8	DamageElectric	sixng	yes
@@ -26376,6 +26641,7 @@ f0a09ef7	IOM_WHEEL_DOWN	sixng,two-play-openrage	yes
 f0a0a022	Resource	sixng,two-play-openrage	yes
 f0a1bd62	bRequiredForSync	two-play-openrage	yes
 f0a4a9ee	fBikeOnStandSteerAngle	two-play-openrage	yes
+f0a6d024	devanity_excon_farmhousegarage_preset1	neon-tide	
 f0a83a3d	GroupList	two-play-openrage	yes
 f0acf03a	imposterworldz	two-play-openrage	yes
 f0ad9c96	MinDistanceToFindVehicle	two-play-openrage	yes
@@ -26694,11 +26960,13 @@ f386e623	MaxDistanceFailureVelocityScalar	two-play-openrage	yes
 f3874c46	rage__SVehicleDetails	two-play-openrage	yes
 f387b9e0	solver	sixng	yes
 f3881250	PREF_ALTERNATE_HANDBRAKE	two-play-openrage	yes
+f388c1d5	youga2_amb_lovefist_preset1	neon-tide	
 f38a2b5f	BONETAG_SPINE_ROOT	two-play-openrage	yes
 f3928a70	bHasDrawblVariations	two-play-openrage	yes
 f393bab3	RelativeAttachSpringConstantEnvelopeRef	two-play-openrage	yes
 f3962846	ZoneName	sixng	yes
 f397d9c9	StaticLosTest2Offset	two-play-openrage	yes
+f39a8e8f	growler_unique_southbeach_midlyf_preset1	neon-tide	
 f39b7280	veh_petrol_leak_bike	two-play-openrage	yes
 f39bfa23	INPUT_GAME_MENU_TAB_LEFT_SECONDARY	sixng	yes
 f39d9498	DelayBetweenPavementFloodFillSearches	two-play-openrage	yes
@@ -26722,6 +26990,7 @@ f3b6f866	IS_COMBO_2	two-play-openrage	yes
 f3b8348a	texData	two-play-openrage	yes
 f3ba39ce	cash_set_18	two-play-openrage	yes
 f3baab66	Case9	sixng	yes
+f3bac7c7	fcr_unique_airport_goldenwheels_preset1	neon-tide	
 f3badcff	CDataFileMgr__ResourceReference	two-play-openrage	yes
 f3bc7ee1	AmmoMax	two-play-openrage	yes
 f3c162ca	PanicOutros	two-play-openrage	yes
@@ -27056,6 +27325,7 @@ f6ec6916	CT_PED_CHEST	two-play-openrage	yes
 f6ed2ab4	CoverMaxDistance	two-play-openrage	yes
 f6f42888	INPUT_LADDER_SLIDE	sixng	
 f6f587ef	splashLodPtFxName	two-play-openrage	yes
+f6f782c9	gauntlet5_excon_shippingcontainer_preset1	neon-tide	
 f6f994e2	CRouteInfo	sixng	yes
 f6faa4ba	MinDistanceToAdjust	two-play-openrage	yes
 f700575a	mTransitionInTimePercent	two-play-openrage	yes
@@ -27296,6 +27566,7 @@ f901fac0	FLAG_DROP_SUSPENSION_WHEN_STOPPED	two-play-openrage	yes
 f904503d	MovementToStrafeClipSet	two-play-openrage	yes
 f904c5dc	CHandlingObject	two-play-openrage	yes
 f90c3d7d	ScanNearbyMountsDistance	two-play-openrage	yes
+f916eb7d	rebel_ambrosiaraces_preset2	neon-tide	
 f918871f	outerConeAngle	two-play-openrage	yes
 f91c1a26	Custom1	sixng	yes
 f91cf184	grg_blendstartdistance	two-play-openrage	yes
@@ -27395,6 +27666,7 @@ f9e3435c	fireFlags	sixng	yes
 f9e551d8	specfresnelmax	two-play-openrage	yes
 f9e79205	adaptivedoffocusdistancedampingparams1	two-play-openrage	yes
 f9e7965f	set_int_02_decal_04	two-play-openrage	yes
+f9e846db	dibnah_unique_luxury_preset1	neon-tide	
 f9eb4112	HeadDistance	sixng	yes
 f9ebe7c6	OnMovingGround	two-play-openrage	yes
 f9ece705	FleeExitExtraRotationSpeed	two-play-openrage	yes
@@ -27423,6 +27695,7 @@ fa24868f	IOMS_MOUSE_SCALEDAXIS	two-play-openrage	yes
 fa25879e	INPUT_VEH_PASSENGER_AIM	sixng,two-play-openrage	yes
 fa28d394	RelativeAngle	sixng	yes
 fa2eb0eb	BlendDurationForEarlyOut	two-play-openrage	yes
+fa2f8c2f	shamal_amb_lovefist_preset1	neon-tide	
 fa313b4b	Info	sixng,two-play-openrage	yes
 fa31ef98	AllowWarningActivations	two-play-openrage	yes
 fa333c98	camFirstPersonShooterCameraMetadataOrientationSpring	two-play-openrage	yes
@@ -27578,6 +27851,7 @@ fb8c84af	MaskFlags	sixng
 fb900542	PREF_SIXAXIS_BOAT	two-play-openrage	yes
 fb90caa2	MinAngleFromMinRange	two-play-openrage	yes
 fb90eb83	ModelNames	two-play-openrage	yes
+fb94d563	mobilityscooter_unique_donk_preset1	neon-tide	
 fb9c0c99	fPercentSubmerged	two-play-openrage	yes
 fb9fb228	INPUT_INTERACT_LOCKON_NEG	sixng	yes
 fba610bb	MaxComponent	two-play-openrage	yes
@@ -27727,6 +28001,7 @@ fcd0cf53	sphereRadius	sixng	yes
 fcd3c845	streamedMusc	two-play-openrage	yes
 fcd60f4a	MaxEncumberedClimbHeight	two-play-openrage	yes
 fcda0b01	fMinDistanceSquaredToPlayerForAudio	two-play-openrage	yes
+fcdd35e0	devanity_unique_flamingo_house_preset1	neon-tide	
 fce2509e	fHeight	sixng,two-play-openrage	yes
 fce364ec	RESIDENT_TXD	sixng	yes
 fce395ee	ForceFullFireAnimation	two-play-openrage	yes
@@ -27753,6 +28028,7 @@ fd10d568	ClearVehicleTimeMS	two-play-openrage	yes
 fd15576a	CScenarioActionConditionNot	two-play-openrage	yes
 fd158203	ChancesToBeCasual	two-play-openrage	yes
 fd177547	Media	sixng	yes
+fd180fc3	rancher_mudclubraces_preset3	neon-tide	
 fd18d465	fRagdollScore	two-play-openrage	yes
 fd1cd9c5	OnCatchFallSuccess	two-play-openrage	yes
 fd1d637f	FirstPersonFireRightClipId	two-play-openrage	yes
@@ -27774,9 +28050,11 @@ fd33a573	sLevelData	two-play-openrage	yes
 fd356bc3	ReportType_TextChat_Annoying	two-play-openrage	yes
 fd3792ba	ValidOnlyIfSourceIsInvalid	two-play-openrage	yes
 fd39878b	CommonSets	two-play-openrage	yes
+fd3b19df	caddy_unique_offroad_preset1	neon-tide	
 fd3d3b10	VFXGROUP_LIQUID_SUGAR	sixng	yes
 fd3d498c	gscalerange	two-play-openrage	yes
 fd3ddac7	fadealphalod2distfar0	two-play-openrage	yes
+fd3e679d	verus_unique_donk_preset1	neon-tide	
 fd40c3df	fStretchThreshold	sixng	yes
 fd429037	upperbodyandik_filter	two-play-openrage	yes
 fd46702d	CatchFallRelaxHeight	two-play-openrage	yes
@@ -27840,6 +28118,7 @@ fdd1b00e	MinSpeedForVehicleToBeConsideredStillSqr	two-play-openrage	yes
 fdd3d99b	MaxSpeedForEarlyCombatExit	two-play-openrage	yes
 fdd3f37c	WANTED_LEVEL1	sixng,two-play-openrage	yes
 fdd4a47a	M7	sixng	
+fdd4b4ad	youga2_unique_watsonbay_campownervan_preset1	neon-tide	
 fdd5395e	areas	sixng,two-play-openrage	yes
 fdd5d667	CVehicleMetadataMgr	two-play-openrage	yes
 fdd60de9	BrakingDifferenceForLinearVZMax	two-play-openrage	yes
@@ -28096,4 +28375,5 @@ ffeb5312	glocallightsmultiplier	two-play-openrage	yes
 fff03efd	SelectionRouletteBias	two-play-openrage	yes
 fff32068	cRenderTargetName	two-play-openrage	yes
 fff4daeb	entity_set_weapons	two-play-openrage	yes
+fff5cf09	declasse500_excon_applefarm_preset1	neon-tide	
 fffab0dd	price	two-play-openrage	yes
