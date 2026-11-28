@@ -287,7 +287,7 @@ GNU General Public License v3.0.
 
 ## tarekmania/gta6-namehash (confirmed layer)
 
-Used in: data/community-gpl (tarekmania-confirmed), from commit 17f4511: confirmed.json, which it builds partly
+Used in: data/community-gpl (tarekmania-confirmed), from commit 92fae94: confirmed.json, which it builds partly
 from SixNG (GPL-3.0). Its dictionary.json stays in the MIT index as before (see above).
 
 ## NeonTideVI/neon-tide
