@@ -149,7 +149,7 @@ SOFTWARE.
 Used in: data/community (openrage), from commit ed23d52 (first merged from 33c0fcc): the GTA VI archive entry names in
 assets/gta6_names/vocabulary.txt; from commit 276a2c8 (first merged from 95131cf): the script field, method, program and type
 names and the script strings in assets/gta6_script_names (names-*.tsv; each row is checked against its hash); and from commits 1a37ec0, 2362bc1 and 9c955cc: the field names of the settings save
-(KNOWN_SETTINGS_FIELD_NAMES in crates/io/or-io/src/gta6/save.rs). And data/natives (openrage), from commit aab931e: assets/gta6_script_names/natives-gta6-merged.json.
+(KNOWN_SETTINGS_FIELD_NAMES in crates/io/or-io/src/gta6/save.rs). And data/natives (openrage), from commit 6af7546: assets/gta6_script_names/natives-gta6-merged.json.
 
 ```
 MIT License

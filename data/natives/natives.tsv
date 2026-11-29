@@ -55,7 +55,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x028F05B3DB4CB0FA	MAP	SET_BLIP_PRIORITY	onlymoisties,openrage	openrage:model-verified-medium	0x6D52730		Any
 0x029900C58121D059			onlymoisties,openrage		0x6CA6040		Any
 0x02A538AE86A73FC5			onlymoisties,openrage		0x6B9F3A0		Any
-0x02A77F5F1904E205			openrage				
+0x02A77F5F1904E205	PED	CLEAR_POP_CONTROL_SPHERE	openrage	openrage:exe-behaviour+list			
 0x02ABA24F57D5672D	SCRIPT	_TAG_GET_TAG_HASHES_OF_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CF86B0		Any
 0x02AFE25D3E7BD0BF	VEHICLE	SET_VEHICLE_INFLUENCES_WANTED_LEVEL	onlymoisties,openrage	openrage:listing	0x6DBEB60		Any
 0x02B214F5F961220E	PED	_SET_CURRENT_DEFENSE_AGAINST_PLAYERS_MODIFIER	onlymoisties,openrage	openrage:listing-guess	0x6C588E0		Any
@@ -64,7 +64,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x02F2A0E141F18198			onlymoisties,openrage		0x6CC1810		Any
 0x02FB2A5D701F2DB0	CAMERA	IS_GAMEPLAY_CAM_LOOKING_BEHIND	onlymoisties,openrage	openrage:listing	0x6B1D9A0		Any
 0x03029916C19AE4B1			onlymoisties,openrage		0x6DCE7E0		Any
-0x0307BB72CAD44418			onlymoisties,openrage		0x6BF3720		Any
+0x0307BB72CAD44418	ITEMDATABASE	ITEMDATABASE_FILLOUT_ACQUIRE_COST	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6BF3720		Any
 0x0309AB028BDB9FDC			onlymoisties,openrage		0x6C33E10		Any
 0x030D885829952274	SCRIPT	_GET_SCRIPT_TYPE_FROM_ID	onlymoisties,openrage	openrage:exe-behaviour-medium	0x8A3A9A0		Any
 0x030E16E5AB6D70F9			onlymoisties,openrage		0x6BC3890		Any
@@ -81,7 +81,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x0368842118780FA2	INVENTORY	_INVENTORY_GET_INVENTORY_ITEM_COUNT_WITH_ITEMID	onlymoisties,openrage	openrage:listing-guess	0x6BE8950		Any
 0x038E89DC55611D55	VOLUME	_DOES_ANY_VOLUME_CONTAIN_COORDS	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D76C00		Any
 0x03991EA667DB3007	TASK	GET_VEHICLE_WAYPOINT_PROGRESS	onlymoisties,openrage	openrage:listing	0x6DC9440		Any
-0x039B66B0C22181AA			onlymoisties,openrage		0x6DBE7A0		Any
+0x039B66B0C22181AA	VEHICLE	SET_VEHICLE_DOOR_OPEN_FOR_PATHFINDER	onlymoisties,openrage	openrage:exe-behaviour+list	0x6DBE7A0		Any
 0x03A0BBFA38903B3D			onlymoisties,openrage		0x6B8B570		Any
 0x03AC94F6EDA40B54	PATH	IS_POINT_ON_ROAD	onlymoisties,openrage	openrage:listing	0x6CD88B0		Any
 0x03D5C17AA6B5EFD7	TASK	GET_SCRIPTED_COVER_POINT_COORDS	onlymoisties,openrage	openrage:listing	0x6D3DD90		Any
@@ -171,7 +171,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x066BB7701A1F08A3			onlymoisties,openrage		0x6DC1EE0		Any
 0x066C9A3A33F10EBF	PED	DELETE_PED	onlymoisties,openrage	openrage:listing	0x6C33B20		Any
 0x067870A89C73FC4F	PED	SET_PED_CAN_BE_TARGETED_WHEN_INJURED	onlymoisties,openrage	openrage:listing	0x6C62EA0		Any
-0x067936C0C47A72C9			onlymoisties,openrage		0x6DC23A0		Any
+0x067936C0C47A72C9	VEHICLE	GET_RANDOM_VEHICLE_FRONT_BUMPER_IN_SPHERE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6DC23A0		Any
 0x0679B1B4C9972BAE			onlymoisties,openrage		0x6BBFE20		Any
 0x067B9E561DF371FB			onlymoisties,openrage		0x6CCD7F0		Any
 0x067CE418333A1B8A			onlymoisties,openrage		0x6BD2630		Any
@@ -371,7 +371,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x0D73985FAA33551B	VEHICLE	SET_VEHICLE_BODY_HEALTH	onlymoisties,openrage	openrage:listing	0x6DA1450		Any
 0x0D8086C86FDC8EFC	UIEVENTS	EVENTS_UI_PEEK_MESSAGE	onlymoisties,openrage	openrage:listing	0x6D56760		Any
 0x0D8AD85198086247			onlymoisties,openrage		0x6CD5FA0		Any
-0x0D96F281DFAF76C5			onlymoisties,openrage		0x6B505B0		Any
+0x0D96F281DFAF76C5	GRAPHICS	SET_PARTICLE_FX_LOOPED_EMITTER_SIZE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6B505B0		Any
 0x0DA33E45F301059F			onlymoisties,openrage		0x6CD7FC0		Any
 0x0DBE8AFEE93E1FA1	SYSTEM	SETTIMERA	onlymoisties,openrage	openrage:model-verified-medium	0x8A3AE20		Any
 0x0DD94444C5DCA0B1	GRAPHICS	_GET_GALLERY_PHOTO_TEXTURE_NAME	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B8A550		Any
@@ -772,7 +772,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x1BBAD5B14554E7F0	OBJECT	_GET_DRIVE_ARTICULATED_JOINT_SPEED_STRENGTH	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C90450		Any
 0x1BBE0783347BF462	NETWORK	NETWORK_HAVE_ONLINE_PRIVILEGES	onlymoisties,openrage	openrage:model-verified-medium	0x6C1FAE0		Any
 0x1BBEB270B8C1C77B			onlymoisties,openrage		0x6B4B830		Any
-0x1BBEF7CF5A536B85			onlymoisties,openrage		0x6D7E920		Any
+0x1BBEF7CF5A536B85	WEAPON	_IS_WEAPON_A_FISHING_ROD	onlymoisties,openrage	openrage:exe-behaviour	0x6D7E920		Any
 0x1BEBB141206D576B	PERSCHAR	_RESET_SPECIFIC_PERSCHAR_DIRT_ZONE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6BB2430		Any
 0x1C090F3BAF70AFAC	TASK	_IS_PED_LOOKING_AT_COORD	onlymoisties,openrage	openrage:listing-guess	0x6D2C620		Any
 0x1C176B256983924E			onlymoisties,openrage		0x6CE2480		Any
@@ -974,7 +974,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x23C6CA4EAF1F38F6			onlymoisties,openrage		0x6CB3730		Any
 0x23CEEE22A1E33D17	ENTITY	IS_ENTITY_WAITING_FOR_WORLD_COLLISION	onlymoisties,openrage	openrage:listing	0x6B74200		Any
 0x23E1FA79050558B9			onlymoisties,openrage		0x6C73860		Any
-0x23E46AC6F4B2895F			onlymoisties,openrage		0x6D780D0		Any
+0x23E46AC6F4B2895F	WEAPON	_IS_WEAPON_CAMERA	onlymoisties,openrage	openrage:exe-behaviour	0x6D780D0		Any
 0x23E82748BCEE97B8			onlymoisties,openrage		0x6DB02D0		Any
 0x23F90D5DC9C26249			onlymoisties,openrage		0x6CC2FB0		Any
 0x23FB56602FF3D27D	MISC	SET_WIND_SPEED	onlymoisties,openrage	openrage:listing	0x6BC4920		Any
@@ -1001,7 +1001,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x24F432657ED52B5A			onlymoisties,openrage		0x6CE2EB0		Any
 0x2500C6A2BC6DF401			onlymoisties,openrage		0x6D5CEE0		Any
 0x251E01C350C5B397	VEHICLE	SET_VEHICLE_INACTIVE_DURING_PLAYBACK	onlymoisties,openrage	openrage:model-verified-medium	0x6D9E570		Any
-0x2532048ECA2A8720	TASK	_TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D516A0		Any
+0x2532048ECA2A8720	TASK	_TASK_GO_TO_ENTITY_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD	onlymoisties,openrage	openrage:exe-behaviour	0x6D516A0		Any
 0x2538D1A96F333EA8			onlymoisties,openrage		0x6D5B3F0		Any
 0x25561F473062A7F5			onlymoisties,openrage		0x6C5E890		Any
 0x25568505BB137518			onlymoisties,openrage		0x6CE35E0		Any
@@ -1098,7 +1098,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x28F0B909D4C23165			onlymoisties,openrage		0x6D434A0		Any
 0x28F4896160DE2579			onlymoisties,openrage		0x6C71320		Any
 0x2901BF954B911492	PLAYER	_SET_PLAYER_STATE_ARRESTED	openrage	openrage:exe-behaviour			
-0x2914A92283CD0C67			onlymoisties,openrage		0x6C88D80		Any
+0x2914A92283CD0C67	PLAYER	GET_TIME_SINCE_LAST_NEAR_MISS	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6C88D80		Any
 0x292E82253C0F6216	STREAMING	IS_MODEL_A_PED	onlymoisties,openrage	openrage:listing	0x6CD2250		Any
 0x293DE5FCF74F740B	WEAPON	SET_PED_INFINITE_AMMO	onlymoisties,openrage	openrage:context+layout	0x6D8E980		Any
 0x2942C9D941FA1070			onlymoisties,openrage		0x6B227E0		Any
@@ -1356,7 +1356,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x32B9C4778D77BFAA			onlymoisties,openrage		0x6B773C0		Any
 0x32C7CD23EFE8A7D4	WEAPON	GET_CURRENT_PED_VEHICLE_WEAPON	onlymoisties,openrage	openrage:listing	0x6D8A090		Any
 0x32E3EBB80583BA39	TASK	_TASK_CLEAR_ITEM_INTERACTION	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D35C90		Any
-0x32EE013EC1515AEE			openrage				
+0x32EE013EC1515AEE	TASK	SET_COVER_TASK_TARGET	openrage	openrage:exe-behaviour+list-medium			
 0x32F80E5ECB9E97D7	PED	IS_PED_SHOOTING	onlymoisties,openrage	openrage:listing	0x6C392E0		Any
 0x32F9620FEFF5CD24			onlymoisties,openrage		0x6CC6040		Any
 0x3301ED661ADF9363			onlymoisties,openrage		0x6B79FA0		Any
@@ -1677,7 +1677,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x3F087225A764EE54			onlymoisties,openrage		0x6C71760		Any
 0x3F096D50335764C0			onlymoisties,openrage		0x6BE6570		Any
 0x3F1794613C2B48AB	PED	CHANGE_PED_STAMINA | SET_ENTITY_HEALTH	onlymoisties,openrage	onlymoisties:likely | openrage:exe-behaviour+list	0x6C3D550	Entity ped, float health	Any
-0x3F23BABC5DC9BDD9			onlymoisties,openrage		0x6ADDDE0		Any
+0x3F23BABC5DC9BDD9	AUDIO	REMOVE_PORTAL_SETTINGS_OVERRIDE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6ADDDE0		Any
 0x3F29A69C323DACAA	FIRE	_IS_ENTITY_CONSUMED_BY_FIRE	onlymoisties,openrage	openrage:listing-guess	0x6B559E0		Any
 0x3F29BC097139E9E0			onlymoisties,openrage		0x6CAE8E0		Any
 0x3F2BDF2ECE34FAD6			onlymoisties,openrage		0x6C4A990		Any
@@ -1974,7 +1974,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x4957A61D1C70F2DF	MISC	_EVALUATE_EASING_CURVE_MAP_RANGE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B1F5A0		Any
 0x496DE455D1CA1F5A			onlymoisties,openrage		0x6D5DAE0		Any
 0x4972AD4AA69BCBDB	PED	_IS_PED_CLIMBING_LADDER	onlymoisties,openrage	openrage:listing-guess	0x6C44D70		Any
-0x4983A0AA5394A213			onlymoisties,openrage		0x6C5A510		Any
+0x4983A0AA5394A213	PED	IS_PED_GESTURING	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6C5A510		Any
 0x4994306163ABFBE4	PED	IS_PED_USING_THIS_SCENARIO	onlymoisties,openrage	openrage:listing	0x6CC8910		Any
 0x49A52CDA1FAD0F2E			onlymoisties,openrage		0x6AE26D0		Any
 0x49BF8B0B044F142F			onlymoisties,openrage		0x6C6A900		Any
@@ -2159,7 +2159,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x516CCA3A3FB37DC3			onlymoisties,openrage		0x6D7A9A0		Any
 0x51891F834418971C	VOLUME	_CREATE_SPEED_VOLUME	onlymoisties,openrage	openrage:listing-guess	0x6D75B90		Any
 0x518C0B70EE4A192D	STATS	STAT_ID_GET_BOOL	onlymoisties,openrage	openrage:listing	0x6CBD040		Any
-0x518ED3FC144DF729			onlymoisties,openrage		0x6C62560		Any
+0x518ED3FC144DF729	PED	IS_PED_WANTING_TO_USE_ACTION_MODE	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6C62560		Any
 0x519147A7E5AB0182			onlymoisties,openrage		0x6C68C80		Any
 0x5192505EB68D5FDD	AICOVERPOINT	TASK_ENTER_COVER	onlymoisties,openrage	openrage:listing	0x6AE4590		Any
 0x5197855056DBAF4A	TASK	_GET_SCENARIO_POINT_TYPE	onlymoisties,openrage	openrage:listing-guess	0x6CCA270		Any
@@ -2322,7 +2322,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x578EFCBCA05A775E	PATH	GET_VEHICLE_NODE_PROPERTIES	onlymoisties,openrage	openrage:model-verified	0x6CDB7E0		Any
 0x57979A4864FDF531			onlymoisties,openrage		0x6B6C0B0		Any
 0x57A5A5F896D33466	CAMERA	_RESET_GAMEPLAY_CAM_PITCH	openrage	openrage:exe-behaviour			
-0x57AB07049545284F			onlymoisties,openrage		0x6D7B0D0		Any
+0x57AB07049545284F	WEAPON	_IS_WEAPON_NON_LETHAL	onlymoisties,openrage	openrage:exe-behaviour	0x6D7B0D0		Any
 0x57B35A271FB52BD2			onlymoisties,openrage		0x6C858B0		Any
 0x57C08508BA6108A5			onlymoisties,openrage		0x6C32A90		Any
 0x57C323B6CFB9608F	PERSCHAR	_TRY_TO_CLAIM_PERSCHAR_OWNERSHIP	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C715F0		Any
@@ -2500,7 +2500,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x5D4685E6C5EFEE4F			onlymoisties,openrage		0x6CAF9C0		Any
 0x5D51AD41BD033BA8			onlymoisties,openrage		0x6B1A6D0		Any
 0x5D521227FB0FD2B6			onlymoisties,openrage		0x6D34BC0		Any
-0x5D62B2105F6B4819			onlymoisties,openrage		0x6BEE090		Any
+0x5D62B2105F6B4819	INVENTORY	INVENTORY_IS_PLAYER_INVENTORY_MIRRORING_TRANSACTIONS	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6BEE090		Any
 0x5D642A687E7D4A9E	TASK	TASK_COMBAT_HATED_TARGETS	onlymoisties,openrage	openrage:listing	0x6D32350		Any
 0x5D6B73FD4A1FFE7F	PED	STOP_PED_WEAPON_FIRING_WHEN_DROPPED	onlymoisties,openrage	openrage:model-verified-medium	0x6C49EE0		Any
 0x5D6E3ED8190FB1A0	VEHICLE	ARE_PLANE_CONTROL_PANELS_INTACT	onlymoisties,openrage	openrage:model-verified	0x6DB2EB0		Any
@@ -2791,7 +2791,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x68BFF247DAC48441	PLAYER	_UNMARK_ENTITY_AS_PLAYER_TARGET	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C81F10		Any
 0x68DE53D66EC185BE			onlymoisties,openrage		0x6D99260		Any
 0x68E5597FDCEE0EA2	PED	GET_PED_GRAPPLE_STATE	onlymoisties,openrage	openrage:listing	0x6C42040		Any
-0x68E60CFD8037E898			onlymoisties,openrage		0x6B80320		Any
+0x68E60CFD8037E898	GRAPHICS	SET_BINK_MOVIE_TIME	onlymoisties,openrage	openrage:exe-behaviour+list	0x6B80320		Any
 0x68EF9B06B8871B09	WORLD		onlymoisties,openrage		0x6C69E70	float p0	void
 0x68F3A3FA45CE9514	NETWORK	NETWORK_IS_SIGNED_ONLINE	onlymoisties,openrage	openrage:model-verified-medium	0x6C253B0		Any
 0x68F53F867A8BBED0	WEAPON	HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE	onlymoisties,openrage	openrage:layout+scripthook-vi	0x6D81740		Any
@@ -2856,7 +2856,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x6B61356A2F44E035			onlymoisties,openrage		0x6C64810		Any
 0x6B68A1623F0CEE1E			onlymoisties,openrage		0x6B27B00		Any
 0x6B68FAC1EAB5C3AD	ENTITY	IS_ENTITY_ATTACHED_TO_ENTITY	onlymoisties,openrage	openrage:listing	0x6B6A550		Any
-0x6B750F9DB61BFB7C			onlymoisties,openrage		0x6D7C640		Any
+0x6B750F9DB61BFB7C	WEAPON	_IS_WEAPON_NON_VIOLENT	onlymoisties,openrage	openrage:exe-behaviour	0x6D7C640		Any
 0x6B7AB5B6B0A7B729			onlymoisties,openrage		0x6D81C30		Any
 0x6B8D5607011B5ABA	PED	SPAWNPOINTS_CANCEL_SEARCH	openrage	openrage:listing			
 0x6B9D823F6721FBB8	DECORATOR	_DECOR_GET_INT64	onlymoisties,openrage	openrage:exe-behaviour	0x6B22E20		Any
@@ -3031,7 +3031,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x71AFD7922C6D05A4			onlymoisties,openrage		0x6D03750		Any
 0x71BAF6DA5F71A88F			onlymoisties,openrage		0x6DC06D0		Any
 0x71BFC8A6314BF498	PERSCHAR	_GET_PERSCHAR_SCHEDULE	onlymoisties,openrage	openrage:exe-behaviour	0x6C736E0		Any
-0x71D00491649F6893			onlymoisties,openrage		0x6D24E20		Any
+0x71D00491649F6893	TASK	_TASK_USE_SCHEDULE	onlymoisties,openrage	openrage:exe-behaviour	0x6D24E20		Any
 0x71D163DA92244226	AUDIO	SKIP_RADIO_FORWARD	openrage	openrage:listing			
 0x71F7D7BC499601A7			onlymoisties,openrage		0x6CE8700		Any
 0x71F899B60AD82152	SCRIPT	_TAG_GET_WEAPON_PICKUP_DATA	onlymoisties,openrage	openrage:exe-behaviour	0x6CF0C40		Any
@@ -3243,7 +3243,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x7A04DDFF3F92707F	MISC	_HAS_BULLET_IMPACTED_IN_SCRIPT_AREA	onlymoisties,openrage	openrage:exe-behaviour	0x6BCF960		Any
 0x7A09D1B9D71BABC0			onlymoisties,openrage		0x6B35E20		Any
 0x7A0E80085CEDF5EC	VEHICLE	DELETE_ALL_TRAINS	openrage	openrage:listing			
-0x7A1B32DF74B52D9A			onlymoisties,openrage		0x6B1D820		Any
+0x7A1B32DF74B52D9A	CAMERA	IS_CINEMATIC_IDLE_CAM_RENDERING	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6B1D820		Any
 0x7A229EFFC2F1539C	MISC	NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME	onlymoisties,openrage	openrage:listing	0x6BD1140		Any
 0x7A22D9359FD97A42	CAMERA	GET_FINAL_RENDERED_CAM_ROT	onlymoisties,openrage	openrage:listing	0x6B1A600	int mode	Vector3
 0x7A276DB410A5C2DD	PED	_SET_STAMINA_DEPLETION_MULTIPLIER	onlymoisties,openrage	openrage:listing-guess	0x6C61400		Any
@@ -3264,7 +3264,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x7B0EB0FC814EBD45	PLAYER	GET_LOCAL_PLAYER_GAMEPAD_AIM_STATE	onlymoisties,openrage	openrage:model-verified-medium	0x6CA9FE0		Any
 0x7B1CA18912F391E0	TASK	_GET_LOOK_AT_STATE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D2F6F0		Any
 0x7B2271320C996713			onlymoisties,openrage		0x6B90890		Any
-0x7B3970ECBECF5106			onlymoisties,openrage		0x6B6B590		Any
+0x7B3970ECBECF5106	ENTITY	SET_ENTITY_INITIAL_VELOCITY	onlymoisties,openrage	openrage:exe-behaviour+list	0x6B6B590		Any
 0x7B4746AD264EF619	PED	_GET_PED_HEALTH_STATE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C406B0		Any
 0x7B4F18B61EF608EC			onlymoisties,openrage		0x6D9FBD0		Any
 0x7B50C4B17652077A			onlymoisties,openrage		0x6CCD690		Any
@@ -3279,7 +3279,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x7B979FB614C5499E			onlymoisties,openrage		0x6DA06C0		Any
 0x7B9BA9DBEBFE7717	ENTITY	IS_ENTITY_OCCLUDED	onlymoisties,openrage	openrage:listing	0x6B5F300		Any
 0x7BAA80094083D246			onlymoisties,openrage		0x6C85BB0		Any
-0x7BB997E1B75ED3F8			onlymoisties,openrage		0x6D2B2E0		Any
+0x7BB997E1B75ED3F8	TASK	_TASK_USE_SCHEDULE_SET	onlymoisties,openrage	openrage:exe-behaviour	0x6D2B2E0		Any
 0x7BBFF09D6FE42966			onlymoisties,openrage		0x6D41C60		Any
 0x7BC0BE6506CAE7AA			onlymoisties,openrage		0x6BA0930		Any
 0x7BC29BDDF6231CC4			onlymoisties,openrage		0x6AE7740		Any
@@ -3389,7 +3389,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x808588301E24E772			onlymoisties,openrage		0x6B24150		Any
 0x8087DCA1216118D5			onlymoisties,openrage		0x6D52B40		Any
 0x808D0C83BECE7ACE			onlymoisties,openrage		0x6D528A0		Any
-0x809AA2B646E54C41			onlymoisties,openrage		0x6C45110		Any
+0x809AA2B646E54C41	PED	IS_PED_LANDING	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6C45110		Any
 0x80A59E1951907606			onlymoisties,openrage		0x6B6E280		Any
 0x80B8CBB6ACCA7A53			onlymoisties,openrage		0x6C24020		Any
 0x80B98DC511564F4E			onlymoisties,openrage		0x6AF0EF0		Any
@@ -3480,7 +3480,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x83C662D6DF1CCF6C	TASK	WAYPOINT_PLAYBACK_START_AIMING_AT_PED	onlymoisties,openrage	openrage:listing	0x6DCA940		Any
 0x83CD1CF74C1DBDBA			onlymoisties,openrage		0x6B4C790		Any
 0x83D657BEBA443458	PED	KNOCK_PED_OFF_VEHICLE	onlymoisties,openrage	openrage:listing	0x6AEDF60		Any
-0x83EC5DAEB55542D8			onlymoisties,openrage		0x6DA0850		Any
+0x83EC5DAEB55542D8	VEHICLE	SET_CAN_RESPRAY_VEHICLE	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6DA0850		Any
 0x83F2E001054E1B01			onlymoisties,openrage		0x6C94A40		Any
 0x8414D42F14B206A7			onlymoisties,openrage		0x6B7B9E0		Any
 0x842F0FB46148CDC9	VOLUME	_GET_VOLUME_TYPE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D73EE0		Any
@@ -3563,7 +3563,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x86C2F731EA528E4D	LAW	_ABSOLVE_PED_CRIMES	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B95900		Any
 0x86D46EAE7127A875	AUDIO	SET_AMBIENT_VOICE_NAME	onlymoisties,openrage	openrage:context+layout	0x6AD26E0		Any
 0x86DCF03D57F755E2	PED	IS_PED_SITTING_IN_VEHICLE	onlymoisties,openrage	openrage:listing	0x6AEFCB0		Any
-0x86E1DE5EAF482B6F			onlymoisties,openrage		0x6D7E990		Any
+0x86E1DE5EAF482B6F	WEAPON	_IS_WEAPON_CONCEALABLE	onlymoisties,openrage	openrage:exe-behaviour	0x6D7E990		Any
 0x86E980AF00D63A34	POPULATION	_GET_COORDS_OF_AMBIENT_SPAWN_GROUP_ENTRY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C97020		Any
 0x86F40BC640AB7F07			onlymoisties,openrage		0x6CEF810		Any
 0x86F7B27E53A30C34			onlymoisties,openrage		0x6B8AF20		Any
@@ -3941,7 +3941,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x94EF6A4AA5CAC471	TASK	USE_WAYPOINT_RECORDING_AS_ASSISTED_MOVEMENT_ROUTE	onlymoisties,openrage	openrage:listing	0x6DCC4A0		Any
 0x9504A68AF6E55DAB			onlymoisties,openrage		0x6CDC650		Any
 0x9537FF710F2109A1	ANIMSCENE	_FIND_SCENE_FOR_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6AFAAE0		Any
-0x953D811632D7B1D0			onlymoisties,openrage		0x6B80110		Any
+0x953D811632D7B1D0	GRAPHICS	DISABLE_LODLIGHTS	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6B80110		Any
 0x953E3D745EBD5F97			openrage				
 0x954E99E9B5AD21EC			onlymoisties,openrage		0x6C150D0		Any
 0x9551F511A302F0F2	MISC	DELETE_INCIDENT	onlymoisties,openrage	openrage:listing	0x6BC4C80		Any
@@ -4084,7 +4084,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x9AA2150E664D5D1C	ANIMSCENE	_SET_BREAKOUT_ARCHETYPE	onlymoisties,openrage	openrage:listing-guess	0x6C48E20		Any
 0x9AAB62BB8D2F5ADE			onlymoisties,openrage		0x6ACFB70		Any
 0x9AB9EA8A6F0865EC			onlymoisties,openrage		0x6B96D70		Any
-0x9AC287AEF48E7994	WEAPON	SHOULD_WEAPON_BE_DISCARDED_WHEN_SWAPPED	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6D7A930		Any
+0x9AC287AEF48E7994			onlymoisties,openrage		0x6D7A930		Any
 0x9AC9E12458B86049			onlymoisties,openrage		0x6CCA930		Any
 0x9AD9ECF1F2C77EED	PERSCHAR	_DOES_THREAD_OWN_PERSCHAR	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C6F440		Any
 0x9ADBDF3A24DB6FDE	EVENT	REMOVE_SHOCKING_EVENT_SPAWN_BLOCKING_AREAS	openrage	openrage:listing			
@@ -4109,7 +4109,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x9BD7612F1564857B			onlymoisties,openrage		0x6BE3DA0		Any
 0x9BE7E061BA0276EC	CAMERA	SET_CAM_MOTION_BLUR_STRENGTH	onlymoisties,openrage	openrage:listing	0x6B1D580		Any
 0x9BF4C613E7ABDE83	PED	_SET_PED_DEFENSIVE_SPHERE_ATTACHED_TO_ENTITY	onlymoisties,openrage	openrage:listing-guess	0x6B33B60		Any
-0x9BF5426069120B2A			onlymoisties,openrage		0x6DAB360		Any
+0x9BF5426069120B2A	VEHICLE	GET_RANDOM_VEHICLE_IN_SPHERE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6DAB360		Any
 0x9BFDBBCCD9146AD2			onlymoisties,openrage		0x6B368F0		Any
 0x9C03F8DA7678F4D7			onlymoisties,openrage		0x6D5E2E0		Any
 0x9C072E35609D58C4			onlymoisties,openrage		0x6DA9E60		Any
@@ -4129,7 +4129,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x9C8B8128C3FA0054	SCRIPT	_TAG_REGISTER_PED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CE64B0		Any
 0x9C96C0E5219EB926			onlymoisties,openrage		0x6ADF5B0		Any
 0x9C98EADF5915924A			openrage				
-0x9CA33D4D301EDD13			onlymoisties,openrage		0x6D9B3E0		Any
+0x9CA33D4D301EDD13	VEHICLE	TRIGGER_TRAIN_WHISTLE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6D9B3E0		Any
 0x9CA6B8E35DD3B90E			onlymoisties,openrage		0x6BBDE70		Any
 0x9CC1940246AC4957	SCRIPT	_GET_NEAREST_ROBBERY_SITE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D04C90		Any
 0x9CC36EC490BF8052			onlymoisties,openrage		0x6CA81F0		Any
@@ -4270,7 +4270,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xA1EA197B49682366			onlymoisties,openrage		0x6D14BA0		Any
 0xA1ECCE88F4CC110F	SOCIALCLUB	_SC_INBOX_MESSAGE_GIVE_REWARD	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C20A50		Any
 0xA1F17A1773FC3294	ENTITY	SCRIPT_OVERRIDE_ENTITY_LOOT_TABLE_PERMANENT	onlymoisties,openrage	openrage:listing	0x6B79DF0		Any
-0xA1F1DEE0AEDBD5CF			onlymoisties,openrage		0x6D95360		Any
+0xA1F1DEE0AEDBD5CF	VEHICLE	SET_VEHICLE_BRAKE	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6D95360		Any
 0xA1F27C0D57E673AA	OBJECT	_CLOSE_DOOR	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B10140		Any
 0xA209FC5638E6AE66	ENTITY	SET_ENTITY_RECORDS_COLLISIONS	openrage	openrage:model-verified-medium			
 0xA2198AE3A7ABEE4B	STATS	_STAT_ID_GET_UINT64	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CBE260		Any
@@ -4723,7 +4723,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xB34477990F300C57			onlymoisties,openrage		0x6D62760		Any
 0xB3482A05B38622A2			onlymoisties,openrage		0x6CBF0A0		Any
 0xB349B42239365CDF			onlymoisties,openrage		0x6B840B0		Any
-0xB355AA74DF65D1B5			onlymoisties,openrage		0x6DB27B0		Any
+0xB355AA74DF65D1B5	VEHICLE	SET_VEHICLE_TURNS_TO_FACE_COORD	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6DB27B0		Any
 0xB35BDC5ED8786CF9			onlymoisties,openrage		0x6C33C50		Any
 0xB35C06B9018A1F95			onlymoisties,openrage		0x6D4DE90		Any
 0xB36896BA43D65676	INTERIOR	FORCE_ROOM_FOR_ENTITY	onlymoisties,openrage	openrage:listing	0x6BD7C70		Any
@@ -4741,7 +4741,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xB3D736E9E262BAFF	PED	SET_GROUP_FORMATION_SPACING	onlymoisties,openrage	openrage:listing	0x6C55660		Any
 0xB3E191FB51F0E95F			onlymoisties,openrage		0x6D9D3B0		Any
 0xB3F14DF572966FCA	MISC	_FORCE_MAP_STATE_CHANGES_THIS_FRAME	openrage	openrage:exe-behaviour-medium			
-0xB3F48E673F454605			onlymoisties,openrage		0x6C27740		Any
+0xB3F48E673F454605	MISC	_LOG_VEHICLE_MANAGEMENT	onlymoisties,openrage	openrage:exe-behaviour	0x6C27740		Any
 0xB3F7481910DAB0E5	ITEMDATABASE	_ITEMDATABASE_GET_PRIORITY_ACCESS_AWARD	onlymoisties,openrage	openrage:listing-guess	0x6BEEAE0		Any
 0xB3F771DE11164B26	ENTITY	_GET_ENTITY_COLLIDING_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B6EC70		Any
 0xB3FCDB35203E1B5B	CAMERA	ATTACH_CAM_TO_PED_BONE	onlymoisties,openrage	openrage:listing	0x6B1AB20		Any
@@ -4886,7 +4886,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xB8FF9C2BD602D457			openrage				
 0xB900CCD4D815908B	CLOCK	_GET_DIFFERENCE_BETWEEN_NOW_AND_TIMESTAMP	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B16C50		Any
 0xB9045DB19E7155F4			onlymoisties,openrage		0x6D57940		Any
-0xB91544EC9476D61C			onlymoisties,openrage		0x6C27600		Any
+0xB91544EC9476D61C	MISC	_LOG_PLAYER_PROGRESS	onlymoisties,openrage	openrage:exe-behaviour	0x6C27600		Any
 0xB916583434FD0762	PLAYER	SET_WANTED_LEVEL_DIFFICULTY	onlymoisties,openrage	openrage:model-verified-medium	0x6C83B70		Any
 0xB91B80B6976DC1F1	PED	_GET_PED_FALL_HEIGHT_THRESHOLD	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C4B090		Any
 0xB91E61D3008BA4FC	TASK	_REQUEST_CARRIABLE_CONFIG	onlymoisties,openrage	openrage:listing-guess	0x6D40770		Any
@@ -4935,7 +4935,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xBA779A3EF147D6B7			onlymoisties,openrage		0x6D5AE40		Any
 0xBA84388F35C64927			onlymoisties,openrage		0x6BDED60		Any
 0xBA8D5AFA8221D032	WEAPON	_GET_PED_INFINITE_AMMO_ALL_WEAPONS	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D7C2E0		Any
-0xBA8FE47081B718C3			onlymoisties,openrage		0x6C44C70		Any
+0xBA8FE47081B718C3	PED	GIVE_PED_PICKUP_OBJECT	onlymoisties,openrage	openrage:exe-behaviour+list	0x6C44C70		Any
 0xBAA8C2B9A8A70C35			onlymoisties,openrage		0x6ADD860		Any
 0xBABEDDB8459C2601	PED	IS_PED_DEFENSIVE_AREA_ACTIVE	onlymoisties,openrage	openrage:listing	0x6B30360		Any
 0xBAC7810A17F0FD26	WEAPON	_RELOAD_PED_WEAPON_BY_GUID	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D79D50		Any
@@ -5125,7 +5125,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xC0AA44A215CB8933			onlymoisties,openrage		0x6CA6BA0		Any
 0xC0B8505228BC3BD6			onlymoisties,openrage		0x6C5A6A0		Any
 0xC0BACCE30B51C3D2	GRAPHICS	_SET_LIGHT_DIRECTION	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6C93950		Any
-0xC0BFA362BBC41735			onlymoisties,openrage		0x6D77940		Any
+0xC0BFA362BBC41735	WEAPON	_IS_WEAPON_HEAVY	onlymoisties,openrage	openrage:exe-behaviour	0x6D77940		Any
 0xC0D6F978EF6166C8	PATH	UPDATE_NAVMESH_BLOCKING_OBJECT	onlymoisties,openrage	openrage:listing	0x6C6E3B0		Any
 0xC0D92276715AAD62			onlymoisties,openrage		0x46F9D60		Any
 0xC0DFB7B3685F237B			onlymoisties,openrage		0x6D2BEC0		Any
@@ -5393,7 +5393,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xCAC43A3DF62352DD	VEHICLE	_HAS_NITROUS	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D99B20		Any
 0xCAC66A344CAC8F2A	TASK	_SET_ITEM_INTERACTION_STATE	onlymoisties,openrage	openrage:listing-guess	0x6D351F0		Any
 0xCAC8B3FE410DB19E			onlymoisties,openrage		0x6D886A0		Any
-0xCAC92F6C14265773			onlymoisties,openrage		0x6DC1680		Any
+0xCAC92F6C14265773	VEHICLE	GET_RANDOM_VEHICLE_BACK_BUMPER_IN_SPHERE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6DC1680		Any
 0xCACA84DF879BF2D4	CAM	GET_CAM_SPLINE_NODE_PHASE	onlymoisties,openrage	openrage:model-verified-medium	0x6B801B0		Any
 0xCAD100DE1C1D6C98			onlymoisties,openrage		0x6B90C70		Any
 0xCAD84A37FF790367			onlymoisties,openrage		0x6CA9140		Any
@@ -5547,7 +5547,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xD02B687D871EB9E6			onlymoisties,openrage		0x6B53810		Any
 0xD03378EF82AED379			onlymoisties,openrage		0x6B6C400		Any
 0xD0373A9A68626CC8	TASK	TASK_ANIMAL_ALERTED	onlymoisties,openrage	openrage:listing	0x6D1C5F0		Any
-0xD043456D3733248E			onlymoisties,openrage		0x6B67D40		Any
+0xD043456D3733248E	PED	IS_TRACKED_PED_VISIBLE	onlymoisties,openrage	openrage:exe-behaviour+list	0x6B67D40		Any
 0xD047F9AF7A963C72	TASK	_IS_SCENARIO_POINT_FLAG_SET	onlymoisties,openrage	openrage:listing-guess	0x6CC8BF0		Any
 0xD0487A38CFFAC0C9			onlymoisties,openrage		0x6B88240		Any
 0xD050042F598F4C99	NETWORK	NETWORK_REQUEST_CONTROL_OF_NETWORK_ID	openrage	openrage:listing			
@@ -5717,7 +5717,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xD648B8B1C7FFB862			onlymoisties,openrage		0x6C17410		Any
 0xD6634C05C27530A1			onlymoisties,openrage		0x6D11DE0		Any
 0xD66CDDD3B29DCF00			onlymoisties,openrage		0x6D02D80		Any
-0xD675188DF7556A17	TASK	TASK_SHOOT_WITH_WEAPON	onlymoisties,openrage	openrage:listing	0x6D1F920		Any
+0xD675188DF7556A17	TASK	_TASK_USE_WEAPON	onlymoisties,openrage	openrage:exe-behaviour	0x6D1F920		Any
 0xD682BA28A7788719	WEAPON	_GET_HAS_PED_GOT_WEAPON	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6D81F60		Any
 0xD68498E65D4DEE16			onlymoisties,openrage		0x6BCE7B0		Any
 0xD694CD2B5ED980B4	PED	IS_PED_DUCKING	onlymoisties,openrage	openrage:model-verified-medium	0x6C44E40		Any
@@ -6316,7 +6316,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xED16F67F17EC96DA	BUILTIN	_GET_TYPE_HANDLE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x8A3AD30		Any
 0xED1BC94D87027417	CLOCK	_GET_SECONDS_SINCE_BASE_YEAR	onlymoisties,openrage	openrage:listing-guess	0x6B163E0		Any
 0xED257DEECF183E94	WEAPON	_IS_WEAPON_THROWABLE	onlymoisties,openrage	openrage:listing-guess	0x6D82E80		Any
-0xED2A9000E44053EB			onlymoisties,openrage		0x6DBB940		Any
+0xED2A9000E44053EB	VEHICLE	GET_NUM_BREAKABLE_VEHICLE_LOCK_OBJECTS	onlymoisties,openrage	openrage:exe-behaviour+list	0x6DBB940		Any
 0xED2B2554E328B4B2	SCRIPT	_TAG_IS_REGISTERED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CE8140		Any
 0xED5232186B69FB6C			onlymoisties,openrage		0x6C16360		Any
 0xED60569A15B2AFAD	STATS	_STAT_CLEAR_ELAPSED_TIME_START	openrage	openrage:exe-behaviour-medium			
@@ -6702,7 +6702,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xFB33AC25CE400982			onlymoisties,openrage		0x6CDE900		Any
 0xFB43FED3F2BB8213			onlymoisties,openrage		0x6B8AD60		Any
 0xFB52909D66F4178B			onlymoisties,openrage		0x6B8BFD0		Any
-0xFB5814D79144F589			openrage				
+0xFB5814D79144F589	STATS	STAT_SET_CHEAT_IS_ACTIVE	openrage	openrage:exe-behaviour+list			
 0xFB6559CAAF4BB56B			onlymoisties,openrage		0x6B120F0		Any
 0xFB6FD02E5B5417ED			onlymoisties,openrage		0x6C883F0		Any
 0xFB7667553B540AC9	CAMERA	GET_GAMEPLAY_CAM_RELATIVE_HEADING	onlymoisties,openrage	openrage:listing	0x6B1E460		Any
@@ -6713,7 +6713,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xFB9613A8A15AECAF			onlymoisties,openrage		0x6C88200		Any
 0xFB9CDD3093F62E7C			onlymoisties,openrage		0x6B70A80		Any
 0xFBA93D8672D24441			onlymoisties,openrage		0x6C94250		Any
-0xFBAD8EC050374802			openrage				
+0xFBAD8EC050374802	GRAPHICS	END_SKIDMARK_DECALS	openrage	openrage:exe-behaviour+list			
 0xFBAEC2554BC03245			onlymoisties,openrage		0x6C8AC80		Any
 0xFBAFC777947C9E81	FIRE	START_SCRIPT_FIRE	onlymoisties,openrage	openrage:listing	0x6B54520		Any
 0xFBAFD3343AD46B39	ENTITY	_PLACE_ENTITY_ON_GROUND_PROPERLY_DEFERRED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B17CA0		Any
@@ -6818,7 +6818,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xFF803F19DF75E777	WEAPON	SET_PED_DROPS_INVENTORY_WEAPON	onlymoisties,openrage	openrage:listing	0x6D84990		Any
 0xFF836F94EC5E4F9E	PED	_GET_GROUP_FORMATION	onlymoisties,openrage	openrage:listing-guess	0x6C4B000		Any
 0xFF89AC1327885E72			onlymoisties,openrage		0x6B782A0		Any
-0xFF8B3ED722711A96			onlymoisties,openrage		0x6B25580		Any
+0xFF8B3ED722711A96	STATS	CHAL_ADD_GOAL_PROGRESS_INT_BY_SCORE_ID	onlymoisties,openrage	openrage:exe-behaviour+list-medium	0x6B25580		Any
 0xFF8FFA4D56ABFA09	STATS	_CHAL_DISABLE_ALL_GOALS	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B251F0		Any
 0xFF97598CE5A3A2CA	EVENT	_EVENT_FLUSH_TRACKER_FOR_PED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B567A0		Any
 0xFFA7F63EF8C094CD			onlymoisties,openrage		0x6D5CF50		Any
