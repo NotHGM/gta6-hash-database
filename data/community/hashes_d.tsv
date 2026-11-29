@@ -434,6 +434,7 @@ d00b3c0f	DLC_MP_SMUG_M_SPECIAL_4_2	tarekmania
 d00b40b9	ext_nm_17_structure2_carpark	openrage,openvi-ce,viceviewervi
 d00b4488	am_tables_metadata	ahmed605,viceviewervi
 d00b48a4	iconEnum	tarekmania
+d00b48b7	antique_chase_remove_clutter_navmesh[233][288]	rpfpacklib
 d00b48f0	s01_w13_016_hd.#dr	viceviewervi
 d00b584e	MeshBlendDxt1Target	tarekmania
 d00b5c4d	mtl_drive_wh_law_fallback	viceviewervi
@@ -623,6 +624,7 @@ d0104da8	FCFT_CYAA	tarekmania
 d0104e1b	s13_w13_placement_instances_med_30	openrage,openvi-ce,viceviewervi
 d010592b	PCF_DontBlipCop	asm512
 d0105e18	Near_Miss_Counter	tarekmania
+d0105f35	gellhornraceway_shortloop_coverregion[203][274]	rpfpacklib
 d01061e2	cin@ban_final_mcs11_false_hope_p1_t02-11.#ad	viceviewervi
 d01062f0	n01_w03_placement_instances_med_60	openrage,openvi-ce,viceviewervi
 d0106ac6	n03_e02_placement_instances_med_31	openrage,openvi-ce,viceviewervi
@@ -1310,6 +1312,7 @@ d0225b8e	n09_w06_placement_instances_long_24	openrage,openvi-ce,viceviewervi
 d0225ddf	MCH3_DJAB	tarekmania
 d0226719	rebel_tb_acc_offr_02a_light_spot_mnt_x4_mid	ahmed605,openvi-ce
 d0227036	nb43_hsp_1_lobby_cable_01.#dr	viceviewervi
+d022736a	booneraceway_figure8race_coverregion[231][230]	rpfpacklib
 d02278cf	lo_rtrk_01_24	ahmed605,openrage,openvi-ce,viceviewervi
 d0227e2e	ambient@iteminteraction@smoke@cigarette@lefthand@male@betweenfingers@sitting@chair.#cd	viceviewervi
 d0227f40	fUpdateCoverPositionStartHeight	openrage
@@ -1594,6 +1597,7 @@ d02aae63	int_toi_1_gfa_skirting_pvc	ahmed605,durtyfree,openvi-ce,viceviewervi
 d02aaf41	paremeter	tarekmania
 d02abb30	sn31_law_1_e1_b_room_elevator_shaft_0_lp.#dr	viceviewervi
 d02abbb2	prop_cs_mouse_01	tarekmania
+d02abdba	vr_session_key_lento_int_hse_5_navmesh[240][213]	rpfpacklib
 d02abfb9	CONV_PIMP_STATE_A	tarekmania
 d02ac024	n01_w08_22_waterveg	ahmed605,durtyfree,openvi-ce,viceviewervi
 d02ac0e3	s02_w11_placement_instances_long_0.#map	viceviewervi
@@ -1968,6 +1972,7 @@ d0344fff	gameplay@locomotion@female_generic@cover@standing@run_entry@stance_left
 d034570e	bil_fun_mcs10_hotel_pool_jump.#as	viceviewervi
 d0345746	n03_w18_009_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d0345af7	n07_e03_3	ahmed605,openrage,openvi-ce,viceviewervi
+d03460ab	9feb19cf-6ce9a6d8_navmesh[204][274]	rpfpacklib
 d0346d1c	ambient@scenarios@carry@pickup@dumbbell@botharms@rack@male_a@average@base@lod	ahmed605,durtyfree,openvi-ce,viceviewervi
 d0347404	sn42_apt1b_apt_1_rubble_01.#dr	viceviewervi
 d0349cad	n11_w03_035_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -2099,6 +2104,7 @@ d037f295	s07_w02_2	ahmed605,openrage,openvi-ce,viceviewervi
 d037f5a3	gameplay@ai_combat@cop_m@longarm@cover@low_right@injured@stance_lw@oneshot@v01@rh_2h	ahmed605,durtyfree,openvi-ce,viceviewervi
 d037fc2a	hairafropuff_fr1_000_curly_l06_non_sb_n_bun	openrage,openvi-ce
 d0380ddd	ap_04_slod_children42	openrage,openvi-ce,viceviewervi
+d0381070	minigame_bang4yourbuck_01_navmesh[182][232]	rpfpacklib
 d03810e7	ma_sqr_07_conveyorbelt_29_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 d03813f2	StickOnly	asm512
 d0381923	int_toi_1_gfa_abd_f.#dr	viceviewervi
@@ -2384,6 +2390,7 @@ d03f95b7	minimap_s03e01_3d01_reflections0	openvi-ce,viceviewervi
 d03f9d5c	cin@clb_tower_mcs1_deal_p2_t06-24.#ad	viceviewervi
 d03faaac	gameplay@locomotion@male_generic@combat@suppressive@active@standing@walk@ta@stance_left_wide	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d03fabed	vi_06_instances_med_lod_4	ahmed605,openrage,openvi-ce,viceviewervi
+d03fb338	mudclubraceway_raceactive_variation_1_coverregion[224][290]	rpfpacklib
 d03fb36f	navmesh[201][288]	ahmed605,openrage
 d03fb9de	n06_w04_54.#bn	viceviewervi
 d03fbfa7	navmesh[237][196]	ahmed605,openrage
@@ -2489,6 +2496,7 @@ d04245bf	ietgt_massageparlor.#mt	viceviewervi
 d0424975	ambient@scenarios@lying@sofa@onright@rside@cellphone@male_a@average@stand_enter_withprop	ahmed605,durtyfree,openvi-ce,viceviewervi
 d0424d46	ma_sps_04_6.#bn	viceviewervi
 d0425161	navmesh[283][317]	ahmed605,openrage
+d0425f19	ss_09_guardiaboatyard_active_navmesh[244][257]	rpfpacklib
 d0426071	x0E21069D	tarekmania
 d0426374	walton_bumr_offr_03_dangle_mount_01_mid.#ft	viceviewervi
 d0426861	REMOVE_AIR_DEFENCE_SPHERE	tarekmania
@@ -3270,7 +3278,7 @@ d057a943	kL_	tarekmania
 d057acab	po_02_po_01_canopy_t_04	ahmed605,durtyfree,openvi-ce,viceviewervi
 d057c26e	IE_ATSS_V1_IG3_REACT_JUMP1.awc	openvi-ce
 d057c5a8	nb_lel_02c_0	ahmed605,openrage,openvi-ce,viceviewervi
-d057c7dd	IE_VRBOW_V2_ATKCR1_3_L.awc	openvi-ce
+d057c7dd	IE_VRBOW_V2_ATKCR1_3_L.awc | delightsgentsnight_coverregion[205][283]	openvi-ce,rpfpacklib
 d057d491	tw7_27_house_13	ahmed605,durtyfree,openvi-ce,viceviewervi
 d057dfeb	hairdreadlocks_fr1_031_curly_l03_non_sf_n_full	ahmed605,durtyfree,openvi-ce,viceviewervi
 d057e5a5	clb_evi_tiger01.#mt	viceviewervi
@@ -3644,6 +3652,7 @@ d0615394	n05_w08_placement_instances_9.#map	viceviewervi
 d0616ed3	uQ5	tarekmania
 d061728c	look_around_right_01_gr_prop_gr_speeddrill_01a	tarekmania
 d06179fa	ambient@scenarios@sit@ledge@smoke@drunk@male_a@average@stand_enter_withprop.#cd	viceviewervi
+d0617e3e	gellhornraceway_alternateloop_navmesh[202][274]	rpfpacklib
 d061813d	lo_int1_03_warehousec_str.#dr	viceviewervi
 d06189ff	nb_15b_interior_nb15b_hot_1_e1_bespoke_milo_.#map	viceviewervi
 d0618fb1	LeaveLocation	asm512,openrage
@@ -3752,6 +3761,7 @@ d064a283	lo_lkl_cable_lo_lkl_occl_cables_01_45	ahmed605,durtyfree,openvi-ce,vice
 d064a9dd	physicsData	asm512,openrage
 d064afc6	bil_fun_mcs9_hotel_partying_rs1_p3_t04	ahmed605,openrage,openvi-ce,viceviewervi
 d064bd04	scenario@megascenarios@beachchair_noarms@sit@center@left@male@transanimscene@a_al_br_trans_cower_beachchair_low_a_al_br	openvi-ce,viceviewervi
+d064c24f	gellhornraceway_alternateloop_navmesh[204][274]	rpfpacklib
 d064c955	gameplay@locomotion@male_character@jason@tense@standing@idle@stance_neutral | sea_city_01_g_cargo_ship_m_slod_children29	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d064cece	s05_w15_049_lod	durtyfree
 d064d221	n03_w03_005_slod_children1	openrage,openvi-ce,viceviewervi
@@ -3827,6 +3837,7 @@ d0668bd2	dn20_off_1_rt1_corridor_1_shl.#dr	viceviewervi
 d0669bbe	n13_w06_012_slod_children0	openrage,openvi-ce,viceviewervi
 d066a0e3	ma_sqr_cable_tension_cable_6	ahmed605,durtyfree,openvi-ce,viceviewervi
 d066b74a	IS_THIS_MODEL_A_BICYCLE	tarekmania
+d066ce53	mudclubraceway_raceactive_variation_3_coverregion[223][290]	rpfpacklib
 d066cfa8	s09_w18_placement_instances_2.#bn	viceviewervi
 d066d0f8	vipluxuryringtones	tarekmania
 d066dcf0	PLAYER_CARD_STAT_EVENT	tarekmania
@@ -3989,6 +4000,7 @@ d06b221f	s01_w04_015_slod_children2	openrage,openvi-ce,viceviewervi
 d06b242e	n03_w13_001_slod_children0.#bdr	viceviewervi
 d06b25c9	scripted@story@air_final@ig38_subdue_inside_man@ig38_subdue_inside_man_for_jason.#as	viceviewervi
 d06b2a78	s16_w06_008_slod_children3.#bdr	viceviewervi
+d06b2c62	minigame_bang4yourbuck_03_navmesh[171][236]	rpfpacklib
 d06b35c7	cin@ant_chase_ext_p1_t04-5	ahmed605,openvi-ce,viceviewervi
 d06b3796	s09_w03_014_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d06b4335	clothsim_tw4_19_bandstand_01_cloth004	openrage,openvi-ce
@@ -4104,6 +4116,7 @@ d06e6592	hi@sb_38_4.#bn	viceviewervi
 d06e7204	MRS3_BEAA	tarekmania
 d06e7b50	n06_w13_004_hd	ahmed605,openvi-ce,viceviewervi
 d06e7c24	DLC_MP_HEIST_M_JBIB_6_0	tarekmania
+d06e7d60	gellhornraceway_fullloop_navmesh[201][271]	rpfpacklib
 d06e8838	w_rv_hawklittle_02_frame_01_hi.#ft	viceviewervi
 d06e8b89	player_story000_00_hairponytail_fr1_000_wavy_l08_non_sb_n_hairline_lod3	openvi-ce
 d06e9af7	CWeaponCockingData	asm512,openrage
@@ -4980,6 +4993,7 @@ d08570f4	ky_27_slod1_16_628_928.#map	viceviewervi
 d0857f62	hi@fh_shl_05_14.#bn	viceviewervi
 d085809a	s11_w17_placement_instances_med_19	openrage,openvi-ce,viceviewervi
 d085875d	sn_22_interior_sn22_str_1_gf_milo_.#map	viceviewervi
+d08587a1	minigame_bang4yourbuck_02_navmesh[183][233]	rpfpacklib
 d0858821	waterfogatlas-1553.#td	viceviewervi
 d0858a83	tw10_03_lod_13_173_251	openvi-ce,viceviewervi
 d0858d2a	lo_lkl_01_11	ahmed605,openrage,openvi-ce,viceviewervi
@@ -5006,6 +5020,7 @@ d0862cd4	rim_donk_008_hi.#dr	viceviewervi
 d086389a	tw2_08_interior_tw2_08_ffd_1_gf_milo__lodlights.#map	viceviewervi
 d086396b	gameplay@locomotion@male_type@gang@kingfisher@emotion@agitated@unarmed@reposition@stance_neutral@right@very_small	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d0864029	n01_e04_placement_instances_med_8.#map	viceviewervi
+d0864413	cti_deal_crrl_burnt_navmesh[246][263]	rpfpacklib
 d0864678	n16_w06_placement_instances_long_11	openrage,openvi-ce,viceviewervi
 d0864a45	tw4_09_slod_children21.#bdr	viceviewervi
 d0865492	ambient@iteminteraction@cellphone@rh@portrait@generic@zoom@male	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -5257,6 +5272,7 @@ d08cdc9f	AUGFxEditTextCharacterDef	tarekmania
 d08cde5b	vk_04_instances_long_hd_4.#map	viceviewervi
 d08cdf46	SP_F_HEAD_13_2	tarekmania
 d08ce3e5	AVBuyContrabandMission	tarekmania
+d08cee5d	gellhornraceway_alternateloop_navmesh[199][266]	rpfpacklib
 d08cf120	lo_orc_02_14.#bn	viceviewervi
 d08cfcb3	PLAYERINIT	tarekmania
 d08d0430	CBRAD_DPAB	tarekmania
@@ -5629,6 +5645,7 @@ d097be63	s13_w08_007_slod_children2	openrage,openvi-ce,viceviewervi
 d097bf62	TVSHO_DRE1P2_1_94	gta6-text-lang
 d097c3e7	w_smg_wortham_01_stock_02_hi	ahmed605,openvi-ce,viceviewervi
 d097c6f3	minmaxheight/tile_22_23	openvi-ce
+d097cfad	ad38c213-263c75b7_coverregion[254][268]	rpfpacklib
 d097eee1	tw3_06_am_e_trailer10_i_cloth_cln	ahmed605,durtyfree,openvi-ce,viceviewervi
 d097fb7b	CrGr	tarekmania
 d097fd15	n02_e05_009_slod_children.#dd	viceviewervi
@@ -5795,6 +5812,7 @@ d09cbf7b	scripted@explorable_content@collectibles@collewpc@ig1_first_vehicle@ig1
 d09cc1f3	s10_w06_placement_instances_long_14	openrage,openvi-ce,viceviewervi
 d09cc942	DLC_MP_LUXE2_M_TEETH_6_1	tarekmania
 d09cd992	po_02d_cargo_ship_ropes_04.#dr	viceviewervi
+d09cddb7	vi_13_cartheftring_active_coverregion[256][259]	rpfpacklib
 d09ce0a7	americasstory000/airportheist_prep_drone_nudist_pop/all.#mt	viceviewervi
 d09ce5d8	REHH2_BTAA	tarekmania
 d09ce898	nb_45_instances_long_2	ahmed605,openrage,openvi-ce,viceviewervi
@@ -6181,6 +6199,7 @@ d0a7e6e9	rim_lowrider_038_mid.#dr	viceviewervi
 d0a7ed70	dn_09_slod1b_children14.#bdr	viceviewervi
 d0a7f587	ss_18_instances_med_lod_2	ahmed605,openrage,openvi-ce,viceviewervi
 d0a7fef3	ambient@scenarios@sit@sofa@middle@drink@male_a@average@idles@idle_med	ahmed605,durtyfree,openvi-ce,viceviewervi
+d0a80068	nm05b_car_work_navmesh[253][268]	rpfpacklib
 d0a80e5d	DefaultActionMTHFlags	asm512
 d0a81329	n09_w15_035_hd.#dr	viceviewervi
 d0a81398	MCH1_AIAA	tarekmania
@@ -6469,6 +6488,7 @@ d0af2b66	n07_w16_placement_instances_long_6.#map	viceviewervi
 d0af33ad	cin@com_kbos_radr_ext_p2_t04_x1-2	ahmed605,openvi-ce,viceviewervi
 d0af3f4b	n15_w12_27	ahmed605,openrage,openvi-ce,viceviewervi
 d0af44d3	CRW_NOINVITES	tarekmania
+d0af4516	a6f0aa3a-b2829d7b_navmesh[223][291]	rpfpacklib
 d0af6054	gameplay@vehicles@boat@in_seat@swamp_boat@default@front_right@normal@reactions@shunt@large_from_right	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d0af6fe6	s06_w06_placement_hd_0_70_70.#map	viceviewervi
 d0af6ff4	n01_w02_slod2_children10	openrage,openvi-ce,viceviewervi
@@ -6539,6 +6559,7 @@ d0b15279	story000_12658	ahmed605,openrage,openvi-ce
 d0b15664	s02_w05_23	ahmed605,openrage,openvi-ce,viceviewervi
 d0b15678	gameplay@locomotion@male_generic@downed@mortally_injured@torso@back.#cd	viceviewervi
 d0b159a2	n04_w10_placement_instances_long_12	openrage,openvi-ce,viceviewervi
+d0b1626c	minigame_bang4yourbuck_01_navmesh[173][240]	rpfpacklib
 d0b168ad	SP_F_JBIB_1_5	tarekmania
 d0b16975	MP_Arrow	tarekmania
 d0b174ca	female_pos_c_trans_p1_weed_to_p2	tarekmania
@@ -7767,6 +7788,7 @@ d0d2588e	crm_mouse_house_m_00_fur_body_medium_00_whiskers	openvi-ce
 d0d259be	ss_68_lod_11_154_230.#map	viceviewervi
 d0d26b0b	n03_w15_014_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d0d27024	crm_dog_poodlestandard_f_00_head_00.#lfc	viceviewervi
+d0d27fb9	gellhornraceway_longloop_coverregion[203][270]	rpfpacklib
 d0d280e1	FakeGesture4	tarekmania
 d0d28650	s06_w13_placement_instances_med_29.#map	viceviewervi
 d0d286da	ambient@scenarios@sit@bench@attable@male_b@average@trans.#cd	viceviewervi
@@ -8203,6 +8225,7 @@ d0de1f80	nodes2713	ahmed605,openrage,openvi-ce,viceviewervi
 d0de2779	tw5_05_interior_int_grg_4_gfa_bespoke_milo__distlodlights	openvi-ce,viceviewervi
 d0de332f	PBAM_ABAA	tarekmania
 d0de3d40	gameplay@vehicles@car@exit@riot@default@ext_left_1@normal@no_door@stand	ahmed605,durtyfree,openvi-ce,viceviewervi
+d0de3e0f	590ef916-454ab122_navmesh[233][289]	rpfpacklib
 d0de4240	female_deck_deal_p03_facial	tarekmania
 d0de42e7	AVCAnimScenePlayAnimEvent	tarekmania
 d0de43e0	FindPanel	tarekmania
@@ -9436,6 +9459,7 @@ d0fff4f9	n14_w06_005_slod_children2	openrage,openvi-ce,viceviewervi
 d0fff5d8	s11_w04_003_slod_children3.#bdr	viceviewervi
 d0fffef4	IE_CPDWN_V1_COPS_LEAVE.awc	openvi-ce
 d100077c	n19_w07_001_slod_children2.#bdr	viceviewervi
+d1000f44	minigame_bang4yourbuck_02_navmesh[190][232]	rpfpacklib
 d1001497	DLC_MP_BIKER_F_PEYES_1_0	tarekmania
 d1001a3e	s02_e05_placement_instances_med_7	openrage,openvi-ce,viceviewervi
 d1001e99	css_skymr.rpf	viceviewervi
@@ -9575,6 +9599,7 @@ d103d04c	ForwardVec	tarekmania
 d103d6b4	n02_e01_010_slod_children2.#bdr	viceviewervi
 d103d976	prop_am_gate_res_05a_batchlod.#dr	viceviewervi
 d103df54	cin@ban_final_ext_p3m4_t06.#cd	viceviewervi
+d103e497	penthousegarageentercar_navmesh[254][248]	rpfpacklib
 d103e6e7	n02_w12_placement_instances_med_67	openrage,openvi-ce,viceviewervi
 d103e8a0	s02_w13_057_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d103efc1	n03_w07_25_waterveg.#dr	viceviewervi
@@ -9646,6 +9671,7 @@ d1062034	s12_w04_placement_instances_med_19.#map	viceviewervi
 d106253c	nb_tpk_03_b_slod_children0	openrage,openvi-ce,viceviewervi
 d10626cd	mi_09_v1_female_heel	tarekmania
 d1062f10	AVCTaskMotionOnBicycle	tarekmania
+d106321f	d3598850-2fe30e53_coverregion[202][273]	rpfpacklib
 d10633f0	cin@air_final_mcs10_van_regroup_p0_t10-1	ahmed605,openvi-ce,viceviewervi
 d1063d83	hairbuzzcut_mr1_007_wavy_l01_f01_non_n_full.#dr	viceviewervi
 d1064943	ss_53_slod_children6.#bdr	viceviewervi
@@ -10020,6 +10046,7 @@ d10f572c	piercingsmulti_fr1_006_combo_c_ws00_full+lo	openrage
 d10f614e	fh_shl01_gas_1_gfa_bespoke_vec	ahmed605,durtyfree,openvi-ce,viceviewervi
 d10f64a3	cin@clb_deal_mcs2_meet_dealer_p2_t03-1	ahmed605,openvi-ce,viceviewervi
 d10f709c	n06_w02_004_hd.#dr	viceviewervi
+d10f7a94	minigame_bang4yourbuck_01_navmesh[183][229]	rpfpacklib
 d10f8dfc	GFxMovieRoot::InvokeAliasArgs	tarekmania
 d10f98c4	nb_15b_slod1_children28	openrage,openvi-ce,viceviewervi
 d10f9dcf	oSome	tarekmania
@@ -10285,6 +10312,7 @@ d1173632	infernus2_roof_att_retro_xsml_03	ahmed605,durtyfree,openvi-ce,viceviewe
 d1173829	InnerText	tarekmania
 d11739df	ma_cnw_lod_01_02_03_05b_slod2_children1.#bdr	viceviewervi
 d11742fc	straight_idle_no_armour	tarekmania
+d11747b5	minigame_bang4yourbuck_02_navmesh[186][237]	rpfpacklib
 d1174cd1	xC6796A8FFA375E53	tarekmania
 d1175345	vhash	tarekmania
 d1175899	prop_am_fence_wood_log_03b	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -10556,6 +10584,7 @@ d11ea96c	NETWORK_AM_I_MUTED_BY_PLAYER	tarekmania
 d11eaa22	n11_w05_058_hd.#dr	viceviewervi
 d11eacd5	nb_46_instances_med_hd_13.#map	viceviewervi
 d11ead67	s05_e04_46.#bn	viceviewervi
+d11eb329	delightsgentsnight_coverregion[206][283]	rpfpacklib
 d11eb7aa	PCF_DisablePedAvoidance	asm512
 d11ec54a	rim_race_037_hi	ahmed605,openvi-ce,viceviewervi
 d11ece9d	FrictionMultiplier	asm512,lynxnathan,tarekmania
@@ -10683,6 +10712,7 @@ d121fef6	STH_YHOTEL_CR_RTRN_BDY.awc | sth_yhotel_cr_rtrn_bdy.awc	openvi-ce,vicev
 d121ffea	dixn_idle_cntr_lng_c_glass	tarekmania
 d12201f9	n05_w14_005_slod_children.#dd	viceviewervi
 d1220402	dn28_apt_1_rt1_corridor_lp.#dr	viceviewervi
+d122048f	a6f0aa3a-66f78666_coverregion[223][291]	rpfpacklib
 d1220616	vk_cable_n14_w05_02	ahmed605,durtyfree,openvi-ce,viceviewervi
 d1221245	tr_abi_02_interior_mapint_tr_abi_02_shed_001_milo_	openvi-ce,viceviewervi
 d12213c3	Attach_Cargo	tarekmania
@@ -11317,6 +11347,7 @@ d132cace	s09_w07_033_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d132cd17	gameplay@locomotion@male_generic@searching@standing@low_energy@indirect@idle	ahmed605,durtyfree,openvi-ce,viceviewervi
 d132d091	AVMetricOrderBossVehicle	tarekmania
 d132d57f	s08_w15_37.#bn	viceviewervi
+d132d8cd	6d45ec18-664c9be9_navmesh[215][284]	rpfpacklib
 d132de89	s06_w12_005_slod_children1.#bdr	viceviewervi
 d132e9f1	n07_w07_017_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d132eb71	lo_pen/lo_pen_occl	ahmed605
@@ -11481,6 +11512,7 @@ d137a105	s11_w02_11.#bn	viceviewervi
 d137aab3	int_grg_6_gfa_bespoke_h7	ahmed605,openrage,openvi-ce
 d137aed4	nm_06c_slod1_16_292_433	openvi-ce,viceviewervi
 d137b04b	core_9033	ahmed605,openrage,openvi-ce,viceviewervi
+d137b1fd	coastguard_bridge_postmission_coverregion[253][260]	rpfpacklib
 d137b3db	AVcamCinematicOnFootFirstPersonIdleShot	tarekmania
 d137b59b	s17_w07_013_slod_children1.#bdr	viceviewervi
 d137bda9	tr_mari_04_am_e_tower_lattice_01a_cln.#dr	viceviewervi
@@ -11892,6 +11924,7 @@ d143be6a	CI_UP_PRWOR_CBVV_POS_ENC_J.awc	openvi-ce
 d143c084	s07_w09_7	ahmed605,openrage,openvi-ce,viceviewervi
 d143c843	walton_dmg_bumper_f_01_mid.#ft	viceviewervi
 d143c983	po_01_b_slod1_children11.#bdr	viceviewervi
+d143d526	minigame_bang4yourbuck_01_navmesh[174][240]	rpfpacklib
 d143dafd	s09_w11_004_slod_children3	openrage,openvi-ce,viceviewervi
 d143e9d6	cin@clb_video_int_p1_jasona1_t03_x1-14.#ad	viceviewervi
 d143ed81	story000_961	ahmed605,openrage,openvi-ce
@@ -12918,6 +12951,7 @@ d15f3184	scripted@non_interactive_events@drugs@duo_cocaine_bump	ahmed605,durtyfr
 d15f3209	n14_w11_002_slod_children2.#bdr	viceviewervi
 d15f3588	n03_w13_006_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d15f41a8	s15_w04_placement_instances_long_lod_5	openrage,openvi-ce,viceviewervi
+d15f4348	penthousemissile1_navmesh[256][249]	rpfpacklib
 d15f47c8	n10_w16_055_hd	ahmed605,openvi-ce,viceviewervi
 d15f4dd0	ambient@scenarios@stand@drink@gangvibe@male_b@average@base	ahmed605,durtyfree,openvi-ce,viceviewervi
 d15f5189	DLC_MP_TUNER_M_JBIB_12_19	tarekmania
@@ -13016,6 +13050,7 @@ d1618db6	n04_w10_004_slod_children.#dd	viceviewervi
 d16191b4	SubmergedBlendOutThreshold	lynxnathan,tarekmania
 d161946d	n06_e06_45	ahmed605,openrage,openvi-ce,viceviewervi
 d1619939	vi_15_hotel_details	ahmed605,durtyfree,openvi-ce,viceviewervi
+d1619a1d	minigame_bang4yourbuck_02_navmesh[177][242]	rpfpacklib
 d161a2a0	ky41_fen1b_banners_03	ahmed605,durtyfree,openvi-ce,viceviewervi
 d161ad4d	gameplay@traversal@generic@climb_over@grab@normal@stand@flip_a@200_275@land	ahmed605,durtyfree,openvi-ce,viceviewervi
 d161b44d	head_fr1_lat_034_m_eyes_full.#dr	viceviewervi
@@ -13044,6 +13079,7 @@ d1624e30	n02_w19_016_slod_children3.#bdr	viceviewervi
 d1624f37	s03_w15_0	ahmed605,openrage,openvi-ce,viceviewervi
 d162528b	sopt	tarekmania
 d1625a5b	clothsim_int_trl1b_lroom_kitchen_01_cloth002	openrage,openvi-ce
+d1625a91	beach_party_sml_03_navmesh[203][285]	rpfpacklib
 d1626042	po_01c_slod1_children10	openrage,openvi-ce,viceviewervi
 d16277a2	vk_05_lod_51_939_1192.#map	viceviewervi
 d1627a7a	n15_w03_020_hd.#dr	viceviewervi
@@ -13460,6 +13496,7 @@ d16e67f3	a_td_block5_01_int_01_lod	ahmed605,openvi-ce,viceviewervi
 d16e6be0	ma_cfm_04_hollow_earth_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 d16e6e39	ASTB_RESERVED_6	asm512
 d16e7e06	lo_rtrk_02_barrier_02_j.#dr	viceviewervi
+d16e8150	ca0f01bb-7e6d63b3_navmesh[236][210]	rpfpacklib
 d16e81e0	n07_w04_045_lod	durtyfree
 d16e835c	navmesh[180][268]	ahmed605,openrage
 d16e8954	ma_ssf_03_instances_long_hd_11.#map	viceviewervi
@@ -13670,6 +13707,7 @@ d174860b	Chiliad	tarekmania
 d1748a76	DB.awc | db.awc	ahmed605,openrage,openvi-ce,viceviewervi
 d174a60d	lo_rtrk_02_42	ahmed605,openrage,openvi-ce,viceviewervi
 d174a8d4	s04_w05_57.#bn	viceviewervi
+d174aab4	vr_session_north_ambrosia_int_hse_8_navmesh[235][290]	rpfpacklib
 d174b04b	hairbob_fr1_011_straight_l06_non_sm_n_full	ahmed605,durtyfree,openvi-ce,viceviewervi
 d174bf84	VMT_WHEELS_REAR_OR_HYDRAULICS	lynxnathan,tarekmania
 d174c364	n16_w05_placement_instances_med_2.#map	viceviewervi
@@ -14419,6 +14457,7 @@ d188a378	mpSum_Tee_030_F	tarekmania
 d188a453	s02_w14_34	ahmed605,openrage,openvi-ce,viceviewervi
 d188a9b2	SUBWAY_TRAIN_HORNS_AIR_HORN	tarekmania
 d188aab2	headersize	tarekmania
+d188ae68	minigame_bang4yourbuck_01_navmesh[189][239]	rpfpacklib
 d188b4e5	HitPlane	asm512,lynxnathan,tarekmania
 d188bb90	REDITOR	tarekmania
 d188c2f7	ss_fw_04_block_l_slod	durtyfree
@@ -14867,6 +14906,7 @@ d194dc79	SHOW_BYB_GATE | show_byb_gate	ahmed605,openvi-ce,viceviewervi
 d194e02b	DLC_MP_H3_M_BERD_9_22	tarekmania
 d194e864	hi@dn_30_2.#bn	viceviewervi
 d194eb13	mp_player_intincarair_synthstd	tarekmania
+d194eb83	penthousesemidamaged_coverregion[255][249]	rpfpacklib
 d194fbab	IE_HHAC_V1_RPG_REACT_1.awc	openvi-ce
 d194fda6	dn02b_clb1b_dfl_padded_wall	ahmed605,durtyfree,openvi-ce,viceviewervi
 d19501aa	minimap_s06w04_3d01_terrain_std0	openvi-ce,viceviewervi
@@ -15121,6 +15161,7 @@ d19b1949	n01_w16_placement_instances_med_12	openrage,openvi-ce,viceviewervi
 d19b1cd6	CarParkTags	asm512,openrage
 d19b312c	NETWORK_AM_I_BLOCKED_BY_GAMER	tarekmania
 d19b4368	csc_eco_frack_mcs1_twin_flame_p1_t02_x1	openvi-ce,viceviewervi
+d19b4719	mudclubraceway_raceactive_variation_5_coverregion[223][291]	rpfpacklib
 d19b484f	RBH2A_MMAD	tarekmania
 d19b4ab1	lo_rtrk_02_prk_details.#dr	viceviewervi
 d19b4cbd	burrito_dmg_windscreen_hi.#ft	viceviewervi
@@ -15666,6 +15707,7 @@ d1a840f5	reclaimer_aerial_offr_mnt_06_x2.#ft	viceviewervi
 d1a84215	sb31_bnk_1_override	ahmed605,openrage,openvi-ce,viceviewervi
 d1a842ed	UVScale | uvScale	lynxnathan,openrage,tarekmania
 d1a85a8c	n12_w02_placement_instances_29.#map	viceviewervi
+d1a863b3	minigame_bang4yourbuck_01_navmesh[178][240]	rpfpacklib
 d1a86c77	navmesh[184][319]	ahmed605,openrage
 d1a87346	vi_08_instances_med_hd_7.#map	viceviewervi
 d1a874c8	n16_w12_104.#bn	viceviewervi
@@ -15864,6 +15906,7 @@ d1adf11a	ss_47_build_02_03_cloth.#dr	viceviewervi
 d1adf27d	TVSHO_RTWNGE2_1_38	gta6-text-lang
 d1adfada	AH3B_JLAA	tarekmania
 d1ae0319	com_sfh_mvfn_mcs1_timelapse_p7_t03	openrage,openvi-ce,viceviewervi
+d1ae083e	gellhornraceway_intermediateloop_coverregion[200][274]	rpfpacklib
 d1ae0f21	seeThroughColorVisibleHot	tarekmania
 d1ae1356	nb_47_7.#bn	viceviewervi
 d1ae2681	IS_PROJECTILE_TYPE_IN_ANGLED_AREA	tarekmania
@@ -16073,6 +16116,7 @@ d1b3b1b5	ky_51_bar_lorelei_hut.#dr	viceviewervi
 d1b3ba2b	sb_04_hd_9_110_160	openvi-ce,viceviewervi
 d1b3baef	n09_e01_placement_instances_med_4	openrage,openvi-ce,viceviewervi
 d1b3d29c	ie_nkdjn_v1_car_ilo1_neg_l	viceviewervi
+d1b3d557	minigame_bang4yourbuck_01_navmesh[190][242]	rpfpacklib
 d1b3d676	s02_e01_009_slod_children0.#bdr	viceviewervi
 d1b3dc1e	fh_shl_03_ec_meteor_shower_campsite	openvi-ce,viceviewervi
 d1b3e291	prop_ecg_01	tarekmania
@@ -16886,6 +16930,7 @@ d1ca2ff3	m24_1_legacyfixes	tarekmania
 d1ca33a4	gameplay@interaction_prop@pickup@sml_item_generic@default@stand@rh@hold_rh_mid@mid.#cd	viceviewervi
 d1ca38b5	gameplay@melee@loco@female_character@lucia@strafe@normal@unarmed@stop@stance_left_wide.#cd	viceviewervi
 d1ca410f	ds_02_slod_children50.#bdr	viceviewervi
+d1ca42c7	cti_deal_ltcc_burnt_coverregion[247][256]	rpfpacklib
 d1ca5088	core_11111	ahmed605,openrage,openvi-ce,viceviewervi
 d1ca54c6	DLC_MP_X22_M_FEET_8_0	tarekmania
 d1ca5cd5	ambient@scenarios@swim@atedgeofpool@shallowend@facedown@male_b@average@stand_enter	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -17309,6 +17354,7 @@ d1d61da4	n12_e03_013_slod_children.#dd	viceviewervi
 d1d62138	navmesh[178][254]	ahmed605,openrage
 d1d621c7	DLC_MP_ARENA_F_JBIB_6_17	tarekmania
 d1d621dc	H_1bux	tarekmania
+d1d63074	raulshouseboat_01_coverregion[249][240]	rpfpacklib
 d1d631cd	FCFT_DOAA	tarekmania
 d1d64a4b	s01_w05_placement_instances_med_42.#map	viceviewervi
 d1d66edc	ss_21_interior_int_brm_3_gfa_bespoke_milo__distlodlights	openvi-ce,viceviewervi
@@ -18115,6 +18161,7 @@ d1ed65bc	ss_47_hd_12_103_150.#map	viceviewervi
 d1ed65dc	po_02d_cargo_ship_m_slod_children41.#bdr	viceviewervi
 d1ed70ce	int_trl_5_gfa_bespoke_f1	ahmed605,openrage,openvi-ce,viceviewervi
 d1ed756f	n06_w03_14.#bn	viceviewervi
+d1ed7a90	hollowearth_05_sinkhole_after_coverregion[218][274]	rpfpacklib
 d1ed7edb	fh_shl_01_fh_shl_01_ie_swatraid_aftermath_lod.#map	viceviewervi
 d1ed8085	scenario@sit@officechair@atdesk@computer@female@average@coreanimscene.#as	viceviewervi
 d1ed978c	Pickup_Spawn	tarekmania
@@ -18513,6 +18560,7 @@ d1f80bf3	player_story000_01_hairspiky_mr1_000_straight_l03_non_non_p_full	ahmed6
 d1f82f3f	x73001E34F85137F8	tarekmania
 d1f8336d	n02_e06_011_slod_children1	openrage,openvi-ce,viceviewervi
 d1f833a1	n05_e01_n08_e04_slod4_children0.#bdr	viceviewervi
+d1f83633	minigame_survivor_navmesh[274][206]	rpfpacklib
 d1f83e6d	tTASK_GENERAL_SWEEP	tarekmania
 d1f848cc	n01_w05_003_slod_children1.#bdr	viceviewervi
 d1f84b9f	cin@rob_veh_mcs2_chase_starts_p2_t09-1	ahmed605,openvi-ce,viceviewervi
@@ -18620,6 +18668,7 @@ d1fb1142	n07_w07_placement_instances_med_33	openrage,openvi-ce,viceviewervi
 d1fb124f	s04_w13_placement_instances_med_19	openrage,openvi-ce,viceviewervi
 d1fb225f	scripted@businesses@strip_club@joh@solicit_private_dance@jason@p1.#cd	viceviewervi
 d1fb257a	sea_city_02_slod1_6_374_532.#map	viceviewervi
+d1fb25e0	gellhornraceway_longloop_navmesh[199][270]	rpfpacklib
 d1fb3008	dn_05_slod_children64	openrage,openvi-ce,viceviewervi
 d1fb4449	FM_Tat_F_033	tarekmania
 d1fb4cc9	ds13_bnk1b_2nd_edgeblend.#dr	viceviewervi
@@ -18672,6 +18721,7 @@ d1fc9c5a	n10_w07_placement_slod_med_1	openrage,openvi-ce,viceviewervi
 d1fc9cde	dn_32c_instances_med_2	ahmed605,openrage,openvi-ce,viceviewervi
 d1fc9d92	n19_w09_hd_0_171_216.#map	viceviewervi
 d1fc9e4e	FCFT_DNAA	tarekmania
+d1fca42c	penthouseopen_navmesh[255][249]	rpfpacklib
 d1fca481	ambient@scenarios@stand@dance@hiphop@smoke@male_a@average@idles@idle_prop.#cd	viceviewervi
 d1fca946	s08_w11_placement_instances_long_0.#map	viceviewervi
 d1fca9ac	lo_rcy_01_main_ext_dtl.#dr	viceviewervi
@@ -19121,6 +19171,7 @@ d20810af	bison1800_int_pol_dashcam_01_mount_hi	ahmed605,openvi-ce
 d2081326	tw5_13b_tennis_fence_02_cloth.#dr	viceviewervi
 d208150b	cin@ie_fmhe_mcs1_help_hang_p1_t05_x2-3	ahmed605,openvi-ce,viceviewervi
 d208320d	T1M1_GPAA	tarekmania
+d20835a1	coastguard_cargo_ship_coverregion[291][227]	rpfpacklib
 d2083a05	lsa_airport	lynxnathan,tarekmania
 d208463a	STREET_73_NAME	gta6-text-lang
 d2084ca1	hi@id_21_4	openrage,openvi-ce,viceviewervi
@@ -19533,6 +19584,7 @@ d2134168	Argmax	openrage
 d2135396	ss_68_lod_12_231_332	openvi-ce,viceviewervi
 d213546a	scenario@characters@buddy@lean@counter@onright@drink@female@average@coreanimscene.#as	viceviewervi
 d213550c	rewrite	tarekmania
+d21371f5	minigame_bang4yourbuck_03_navmesh[183][242]	rpfpacklib
 d2137bab	tw4_07_12.#bn	viceviewervi
 d213809b	PRS_EPAF	tarekmania
 d213915a	cin@ban_final_ext_p1_pr1_t04_x3	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -20155,6 +20207,7 @@ d2243fd3	FM_Hip_F_Tshirt_022	tarekmania
 d22445b9	recordings@scripted@contact_missions@com_pil_rd@airboatchase@airboatchase@sec_main@section_4.#cd	viceviewervi
 d22455af	LAYOUT_BIKE_SPORT_BATI	tarekmania
 d2246726	gameplay@vehicles@car@align@classic@default@front_right@normal@narrow_door	ahmed605,durtyfree,openvi-ce,viceviewervi
+d224692f	penthousebase_navmesh[255][247]	rpfpacklib
 d22472b4	s05_w05_s08_w08/s08_w05	ahmed605
 d2247434	waterfogatlas-1272.#td	viceviewervi
 d2248036	navmesh[214][280]	ahmed605,openrage
@@ -21469,6 +21522,7 @@ d247bd9c	n18_w07_044_hd.#dr	viceviewervi
 d247be6a	nb_47_plots2_slod_children1.#bdr	viceviewervi
 d247c3bc	n13_w04_010_slod_children2	openrage,openvi-ce,viceviewervi
 d247c543	lo_dhl_03_69.#bn	viceviewervi
+d247c8cf	minigame_twinstick_01_navmesh[271][208]	rpfpacklib
 d247cc89	DA_REQUIRE_NO_TARGET	asm512,lynxnathan,tarekmania
 d247d6a5	spr_dn_05b.#mt	viceviewervi
 d247eb2c	core_5083	ahmed605,openrage,openvi-ce,viceviewervi
@@ -21786,6 +21840,7 @@ d2501517	ambient@scenarios@sit@armchair@fishing@male_a@average@stand_enter	ahmed
 d2501fca	pop_sea_tr_03	viceviewervi
 d2502a24	n03_w07_32_waterveg.#dr	viceviewervi
 d2503101	navmesh[284][297]	ahmed605,openrage
+d250378d	fh_dawson_res_water_mid_navmesh[234][307]	rpfpacklib
 d2503c94	friends_and_strangers	viceviewervi
 d2504249	n15_w12_placement_instances_med_4.#map	viceviewervi
 d2504c74	rubble_dmg_fuel_tank_r_03_mid	ahmed605,openvi-ce,viceviewervi
@@ -22413,6 +22468,7 @@ d261e5c1	gameplay@vehicles@driveby@car@pickup@default@flatbed_right@handgun@rh@f
 d261e5d1	navmesh[210][222]	ahmed605,openrage
 d261eace	nm05b_pln1b_windows1	ahmed605,durtyfree,openvi-ce,viceviewervi
 d261ec63	AP_03_Fuel_Tank_010 | ap_03_fuel_tank_010	ahmed605,durtyfree,openvi-ce,viceviewervi
+d261f86d	booneraceway_ovalrace_navmesh[232][230]	rpfpacklib
 d261fe29	s02_w14_80.#bn	viceviewervi
 d2620aa0	ci_up_hotwdgy_ilo1_f_tnt_l	viceviewervi
 d26214a2	ambient@scenarios@stand@cellphone@female_b@average@stand_enter_withprop.#cd	viceviewervi
@@ -22459,6 +22515,7 @@ d262cae6	cruise_lifeboat_mid_fakedoors_02.#dr	viceviewervi
 d262cbef	s08_w08_021_hd.#dr	viceviewervi
 d262ce22	tr_abi_18_building_31_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 d262d07a	dn_28_instances_med_hd_1.#map	viceviewervi
+d262d98d	gellhornraceway_intermediateloop_navmesh[203][273]	rpfpacklib
 d262e267	EXT1_CRAN	tarekmania
 d262e716	PresetType	openrage
 d262eff5	MPCT_JBAA	tarekmania
@@ -22503,6 +22560,7 @@ d26421d5	nb_48_instances_med_lod_4.#map	viceviewervi
 d2642321	css_farmcd_flyfa	viceviewervi
 d26436ff	dive_surfacing	tarekmania
 d26438f0	lombike_base_spec	save-garage
+d264491f	8c2946b6-8d1ecda_navmesh[253][268]	rpfpacklib
 d26449b3	s04_w11_placement_instances_med_11.#map	viceviewervi
 d26450a7	air_cater_mcs1_deliver_truck_p1_0m1a1_t03.#as	viceviewervi
 d26458e4	gLightArtificialIntAmbient0	tarekmania
@@ -23356,6 +23414,7 @@ d27b1970	DLC_MP_H4_F_JBIB_2_8	tarekmania
 d27b1ba0	story000_4763	ahmed605,openrage,openvi-ce
 d27b1ccb	coverregion[227][279]	ahmed605,openrage
 d27b1f74	CSS_SURCRD_SPEAKER_TALK_J.awc	openvi-ce
+d27b206c	9a0e74e8-2fe30e53_navmesh[203][273]	rpfpacklib
 d27b269d	mint_lockers_prison_01a	ahmed605,openvi-ce,viceviewervi
 d27b2a43	fh_shl_03_instances_long_hd_25.#map	viceviewervi
 d27b2cb4	s06_e05_061_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -23545,6 +23604,7 @@ d28026ea	U_F_Y_Taylor	tarekmania
 d28030aa	ss_lod_ss_rail_04_slod2_children2	openrage,openvi-ce,viceviewervi
 d28033c7	scripted@story@ban_final@ig20_crew_enter_lobby_combat@ig20_crew_enter_lobby_combat_police.#as	viceviewervi
 d2803de6	blista2_exhaust_histr_11	ahmed605,durtyfree,openvi-ce,viceviewervi
+d28042f7	minigame_bang4yourbuck_01_coverregion[177][237]	rpfpacklib
 d2804343	sugoi_bumf_canards_r_histr_18.#ft	viceviewervi
 d280487b	prop_am_sign_hanging_elevator_01a.#ft	viceviewervi
 d280527b	vi08_man1_room_basement_surveillance_lp	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -23629,6 +23689,7 @@ d2820d0f	s16_w13_22	ahmed605,openrage,openvi-ce,viceviewervi
 d2820d23	n03_w08_012_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d2820d3d	lowline_bumr_offr_02_hi	ahmed605,openvi-ce,viceviewervi
 d2820fa3	n08_w05_placement_instances_4	openrage,openvi-ce,viceviewervi
+d2820fdf	minigame_bang4yourbuck_03_navmesh[182][244]	rpfpacklib
 d2821295	int_shp_2	ahmed605,openrage,openvi-ce,viceviewervi
 d282138f	ANIML_GPAA	tarekmania
 d2821407	cin@clb_party_mcs9_security_remove_rapper_p1_t03-1.#ad	viceviewervi
@@ -23841,6 +23902,7 @@ d2879c2d	REPAP_ECAA	tarekmania
 d287ccfe	s14_w01_059_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d287cd7e	ma_cfm021b_livingroom_photo_frame_01.#dr	viceviewervi
 d287cfed	scripted@explorable_content@drug_trip@dtchdt@ig4_intro_02@dtchdt_ig4_intro_02.#as	viceviewervi
+d287dbcb	booneraceway_figure8race_coverregion[232][228]	rpfpacklib
 d287df2b	s05_e06_slod2_children12.#bdr	viceviewervi
 d287e528	DLC_MP_SMUG_F_PHEAD_8_16	tarekmania
 d287e579	n06_w11_placement_instances_long_18.#map	viceviewervi
@@ -24130,6 +24192,7 @@ d28f5586	clothsim_bk_04_int_ph_shell_curtains_01_001	openrage,openvi-ce
 d28f57e7	story000_13955	ahmed605,openrage,openvi-ce,viceviewervi
 d28f58f1	COMPONENT_EMPLAUNCHER_CLIP_01	tarekmania
 d28f62cc	sb_28b_structure_1_a.#dr	viceviewervi
+d28f681d	minigame_bang4yourbuck_02_navmesh[186][240]	rpfpacklib
 d28f8043	ie_lgtow_manny_ai_main_ac.awc	openvi-ce,viceviewervi
 d28f80a7	PBZB_AEAE	tarekmania
 d28f87fd	mat_tide_region_1_1_v0.#mt	viceviewervi
@@ -24424,6 +24487,7 @@ d2977d7f	sn_06_house01_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 d2977dae	DLC_MP_BH_F_JBIB_19_2	tarekmania
 d2977f5e	impaler6_induction_hrmu_base_a.#ft	viceviewervi
 d29787ec	DLC_MP_X22_M_TORSO_8_12	tarekmania
+d2978a6b	gellhornraceway_rallycrossanticlockwise_navmesh[201][270]	rpfpacklib
 d297948e	americascommon/vaultclubrestrictions_allowmelee/all	openvi-ce
 d297bb72	nb_lod_s2_16_children0.#bdr	viceviewervi
 d297bc52	lo_int101_mot_1_gff_bespoke_b0	ahmed605,openrage,openvi-ce,viceviewervi
@@ -25612,6 +25676,7 @@ d2b7d30d	ACRSR_HUB_LC_ILO_NEG_J.awc	openvi-ce
 d2b7dd48	s02_w12_041_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d2b7ddd0	ss49_apt1b_room_elevator_2_lp.#dr	viceviewervi
 d2b7f1db	bk04_sky1b_garage_column_17	ahmed605,durtyfree,openvi-ce,viceviewervi
+d2b7f3c0	gellhornraceway_fullloop_navmesh[200][268]	rpfpacklib
 d2b7f4a6	permissible	tarekmania
 d2b807de	lo_lkl_cable_lo_lkl_occl_cables_01_17	ahmed605,durtyfree,openvi-ce,viceviewervi
 d2b80de6	lo_int1_02_instances_14.#map	viceviewervi
@@ -25955,6 +26020,7 @@ d2c154ea	nm_26_instances_med_hd_2	ahmed605,openrage,openvi-ce,viceviewervi
 d2c15560	hi@vi_14_23.#bn	viceviewervi
 d2c159ec	AllowJogging	asm512
 d2c15d3b	ag_sur_end_epic_run1	viceviewervi
+d2c172d6	9feb19cf-2fe30e53_navmesh[202][274]	rpfpacklib
 d2c17ba7	TotalTimeMS | totalTimeMs	tarekmania
 d2c17beb	PREF_LOOK_AROUND_SENSITIVITY	lynxnathan,tarekmania
 d2c187a5	tw4_04d_20	ahmed605,openrage,openvi-ce,viceviewervi
@@ -26197,6 +26263,7 @@ d2c7b31e	n02_w02_002_slod_children3.#bdr	viceviewervi
 d2c7b497	ds_37_17.#bn	viceviewervi
 d2c7c364	INT_PRISO_A2_LINGER3.awc	openvi-ce
 d2c7c5d6	gameplay@locomotion@male_generic@cover@standing@steps@to_crouch@aiming@stance_left_wide.#cd	viceviewervi
+d2c7d28a	minigame_bang4yourbuck_01_navmesh[174][241]	rpfpacklib
 d2c7d7dc	VCEventNetworkClanLeft	tarekmania
 d2c7e897	lo_int1_01_motel_slod_children49.#bdr	viceviewervi
 d2c7f633	n04_e02_long_0	ahmed605,openrage,openvi-ce,viceviewervi
@@ -26231,6 +26298,7 @@ d2c8dcd5	n03_w01_012_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d2c8ddb3	imp_prop_impexp_rack_01a	tarekmania
 d2c8ec73	n14_w04_placement_instances_long_15	openrage,openvi-ce,viceviewervi
 d2c8f4c0	s08_w03_placement_instances_long_hd_7.#map	viceviewervi
+d2c8ff52	raulshouseboat_removed_coverregion[260][284]	rpfpacklib
 d2c9084f	nm_10_slod1_15_667_985.#map	viceviewervi
 d2c90bfd	sn_12_instances_long_hd_3.#map	viceviewervi
 d2c91084	sb_05_pool_water_04	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -26312,6 +26380,7 @@ d2cb64e6	s16_w04_051_hd.#dr	viceviewervi
 d2cb66e0	hi@n06_w12_0	openrage,openvi-ce,viceviewervi
 d2cb6858	ma_cfm_05_portacabin_01.#dr	viceviewervi
 d2cb6bad	n06_e01_058_hd.#dr	viceviewervi
+d2cb6c10	151e2e54-f42e8e23_navmesh[213][310]	rpfpacklib
 d2cb6e42	int_prolo_mcs4_interview_p4_t00_d.#as	viceviewervi
 d2cb7308	n03_w18_placement_instances_long_hd_1.#map	viceviewervi
 d2cb7661	cin@ban_final_ext2_rs1_p1_t05_x1-11.#ad	viceviewervi
@@ -26401,6 +26470,7 @@ d2cdcefe	m25_2_prop_m52_rug_round_01b	tarekmania
 d2cdd067	sungrazer_dmg_mod_wing_rf_003_mid	ahmed605,openvi-ce,viceviewervi
 d2cddbb8	ma_mar_03_73.#bn	viceviewervi
 d2cddd52	props/roadside/am_fencetech_wire_metadata	ahmed605
+d2cde870	minigame_bang4yourbuck_01_navmesh[190][233]	rpfpacklib
 d2cdfafe	ext_sea_city_01_cargo_ship_m_override19	openrage,openvi-ce,viceviewervi
 d2ce0986	sn_40_slod_children2.#bdr	viceviewervi
 d2ce0e11	int_lok_1_gfa_bespoke_e11.#bdr	viceviewervi
@@ -27081,6 +27151,7 @@ d2e03bd4	xA135AC892A58FC07	tarekmania
 d2e03e3f	edgeIndex3	tarekmania
 d2e03ee2	nie_tw10_01	viceviewervi
 d2e044ed	prop_am_bin_04d	ahmed605,durtyfree,openvi-ce,viceviewervi
+d2e0500f	151e2e54-2dc8276b_navmesh[212][311]	rpfpacklib
 d2e051ea	nb_lel_02_minigolf_slod_children66.#bdr	viceviewervi
 d2e05713	cmn_pol_antenna_01_hi	ahmed605,openvi-ce,viceviewervi
 d2e05d07	s09_w01_053_hd	ahmed605,openvi-ce,viceviewervi
@@ -28546,6 +28617,7 @@ d30939aa	MPMST_AJAB	tarekmania
 d3093a29	n04_w13_046_lod	durtyfree
 d309406b	sb_14_sb14_b2_a_structure_fakeint_00	ahmed605,durtyfree,openvi-ce,viceviewervi
 d309497c	s06_w01_placement_slod_far_0.#map	viceviewervi
+d3096684	minigame_twinstick_01_navmesh[268][204]	rpfpacklib
 d3096d88	lowlands/perschars/vehicles/industrial/waste_transfer_services/forklift_wts_lo_rcy_01_route2c.#mt	viceviewervi
 d30970a6	head_fr1_afr_045_m_full_lod2.#fid	viceviewervi
 d309786c	levels/americas/map/terrain/s01_w05_s04_w08/s04_w05.rpf	viceviewervi
@@ -28811,6 +28883,7 @@ d3110c7d	ds_14_instances_med_lod_1	ahmed605,openrage,openvi-ce,viceviewervi
 d3110d2c	stanierg2_sign_mesh_taxi_bonnet_mid	ahmed605,openvi-ce,viceviewervi
 d31110ec	ProjectItemChanged	tarekmania
 d31112e4	ma_sqr_08_factory_bld_04	ahmed605,durtyfree,openvi-ce,viceviewervi
+d3111827	minigame_bang4yourbuck_03_navmesh[189][233]	rpfpacklib
 d3111982	id_24_instances_long_hd_4.#map	viceviewervi
 d3112157	mint_widget_inv_f_outfit_full.#dr	viceviewervi
 d31127bd	FLAG_EXPOSED_EDGES	tarekmania
@@ -29221,6 +29294,7 @@ d31bec1e	n05_w06_31	ahmed605,openrage,openvi-ce,viceviewervi
 d31bf097	core_9707	ahmed605,openrage,openvi-ce
 d31bf0c4	n15_w05_placement_instances_long_hd_12.#map	viceviewervi
 d31bf9f0	vi11_grg_1	ahmed605,openrage,openvi-ce,viceviewervi
+d31bfb20	c32f1439-e96ce27_coverregion[240][213]	rpfpacklib
 d31bfe96	scriptlayout/mechanicstealfirstcar	openvi-ce
 d31c0408	s17_w07_slod2_children6	openrage,openvi-ce,viceviewervi
 d31c05ca	ss_rail_metroa_metbox_05.#dr	viceviewervi
@@ -29722,6 +29796,7 @@ d3297b87	cin@bil_wheel_mcs7_ambulance_escape_p0a2_t00-4	ahmed605,openvi-ce,vicev
 d3298314	idle_cardgames_var_06_facial	tarekmania
 d3299fa3	core_6997	ahmed605,openrage,openvi-ce
 d329a351	story000_15865	ahmed605,openrage,openvi-ce
+d329a3e2	keys_boss_shepherd_navmesh[236][210]	rpfpacklib
 d329a55e	CWitnessPersonality	lynxnathan,tarekmania
 d329be2d	n05_w07_placement_instances_med_20	openrage,openvi-ce,viceviewervi
 d329c016	action_1_grenade_and_unarmed_grenade	tarekmania
@@ -30083,6 +30158,7 @@ d333837a	n19_w03_036_hd.#dr	viceviewervi
 d33389be	n11_w15_7	ahmed605,openrage,openvi-ce,viceviewervi
 d3338b89	sb_50_lod_13_117_174	openvi-ce,viceviewervi
 d3338c1b	m4kR	tarekmania
+d3338fc8	ky35_playerhouse_flatpackfurniture_coverregion[237][212]	rpfpacklib
 d33390c0	n07_w16_placement_instances_long_0	openrage,openvi-ce,viceviewervi
 d3339600	int_prolo_bank_exit	viceviewervi
 d3339c4f	n18_w06_placement_instances_long_lod_15.#map	viceviewervi
@@ -30140,6 +30216,7 @@ d3353acf	tw2_01_structure_slod1_b_children28	openrage,openvi-ce,viceviewervi
 d335466b	int_con_1_gfa_ua12	ahmed605,openrage,openvi-ce
 d335525c	gameplay@traversal@generic@climb_up@wall@normal@stand@high_a@enter@walk@325.#cd	viceviewervi
 d3355ca9	nm19_gas_1_gf_to_mdnlx_01	ahmed605,durtyfree,openvi-ce,viceviewervi
+d3356354	5f3195cc-217e7293_navmesh[257][260]	rpfpacklib
 d3356631	adam_unq_sync2_f_50_tumbler	tarekmania
 d3356d36	VCPickup	tarekmania
 d3356dc3	s02_w04_014_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -30414,6 +30491,7 @@ d33ce088	core_6205	ahmed605,openrage,openvi-ce
 d33ce32b	crm_dog_pinscherdoberman_f_00_fur_body_short_01.#dr	viceviewervi
 d33ce861	x86AB8DBB	tarekmania
 d33cea1c	ds_39_plot_10.#dr	viceviewervi
+d33ced6b	a6f0aa3a-5e6793db-d04058f6_coverregion[224][293]	rpfpacklib
 d33ced7a	n11_w12_slod2_children1.#bdr	viceviewervi
 d33cf1d5	lo_fts_06_cargo_ship_s_slod_children16.#bdr	viceviewervi
 d33cfa08	n09_w12_009_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
@@ -30516,6 +30594,7 @@ d33fdb5c	x5CB36A04	tarekmania
 d33fdbc7	IE_SMGRB_ROBBERS_VAN_EXIT.awc	openvi-ce
 d33fe135	CAR_2_CAR_ENTERS_GARAGE	tarekmania
 d33fe259	hi@tw2_13_1	openrage,openvi-ce,viceviewervi
+d33fe854	minigame_bang4yourbuck_03_navmesh[189][242]	rpfpacklib
 d33ff533	cin@int_priso_mcs12_pool_interrupted_leadin_p1_t03_x2-9	ahmed605,openvi-ce,viceviewervi
 d3400ff9	nb_tpk_07_instances_med_38.#map	viceviewervi
 d34011b4	prop_am_gaspump_ron_01a_batchlod.#dr	viceviewervi
@@ -31364,6 +31443,7 @@ d3575ff0	ambient@scenarios@characters@jason@vehicle@interior@bus@sit@male_a@base
 d357606d	s06_w20_tl_main_placement_instances_med_2	openvi-ce,viceviewervi
 d3576fe7	s01_w01_s04_w04_spline_placement_placement_lod_20_152_222.#map	viceviewervi
 d35795b4	veh_ps_voyager_grime_light02	openvi-ce,viceviewervi
+d3579d4f	8c2946b6-36c2d8ec_navmesh[253][270]	rpfpacklib
 d357a20e	mpHeist3_Tee_001_F	tarekmania
 d357b22f	int_shd_1_hooks	ahmed605,durtyfree,openvi-ce,viceviewervi
 d357b576	HoldLegOutVelocity	lynxnathan,tarekmania
@@ -33225,6 +33305,7 @@ d38a1d96	ds_32_instances_med_lod_5.#map	viceviewervi
 d38a2a09	mega_gameplay@combat@weapon@autorifle@bullpup@reload@partial@rh.#cd	viceviewervi
 d38a2b95	gameplay@locomotion@female_type@hotel_population@sugarbaby@var_02@normal@walk@stance_neutral	ahmed605,durtyfree,openvi-ce,viceviewervi
 d38a305b	MinMediumReactionCollisionImpulse	asm512
+d38a42d3	minigame_bang4yourbuck_01_navmesh[179][240]	rpfpacklib
 d38a4e8b	prefab_am_gantry_mono02a_r_.#dr	viceviewervi
 d38a4f5e	n13_w09_placement_instances_long_15.#map	viceviewervi
 d38a5d76	n10_w08_060_hd.#dr	viceviewervi
@@ -34169,6 +34250,7 @@ d3a3f210	s01_e06_placement_instances_long_5	openrage,openvi-ce,viceviewervi
 d3a40a4e	DLC_MP_X22_F_SPECIAL_0_19	tarekmania
 d3a40b57	ci_up_gholrec_phone	viceviewervi
 d3a40d8e	n11_e01_004_slod_children.#dd	viceviewervi
+d3a4127c	fh_dawson_res_water_low_navmesh[232][308]	rpfpacklib
 d3a416bc	tw3_08_slod1_b_children8.#bdr	viceviewervi
 d3a41f66	AVBaseSocialClubMenu	tarekmania
 d3a41fb8	n02_w05_placement_instances_med_48	openrage,openvi-ce,viceviewervi
@@ -34675,6 +34757,7 @@ d3b1279c	head_mr1_afr_078_m_eyes_full+hi	openrage
 d3b1306b	ds_38_instances_med_3	ahmed605,openrage,openvi-ce,viceviewervi
 d3b130ea	JHF_BYAB	tarekmania
 d3b13100	hi@ma_sqr_06_35.#bn	viceviewervi
+d3b13305	minigame_bang4yourbuck_01_navmesh[184][229]	rpfpacklib
 d3b134cc	n02_w01_placement_instances_med_43	openrage,openvi-ce,viceviewervi
 d3b1362c	haircornrows_mr1_012_braided_l04_f01_non_n_braid_base_lod2	openvi-ce
 d3b13651	x821418C727FCACD7	tarekmania
@@ -34978,6 +35061,7 @@ d3b9a4e4	s11_w18_placement_instances_long_11	openrage,openvi-ce,viceviewervi
 d3b9a9e4	ap_metadata_slod4_3_21406_21406	openvi-ce,viceviewervi
 d3b9abf7	cin@mtl_mont_int_p0_pr1a1_t01-2.#ad	viceviewervi
 d3b9b00a	s03_w18_6.#bn	viceviewervi
+d3b9b915	penthouseofficewrecked_coverregion[254][248]	rpfpacklib
 d3b9bb08	vfx_broken_wire_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d3b9becc	kUIPromptIcon_KEYBOARD_KEY_F11	asm512
 d3b9cdfd	cin@int_priso_mcs5_contact_converse_p2_t04-3	ahmed605,openvi-ce,viceviewervi
@@ -35140,6 +35224,7 @@ d3bdf462	impound_fh_shl_06_sg105438	openrage,openvi-ce,viceviewervi
 d3bdf572	male_pos_b_trans_p2_weed_to_p1	tarekmania
 d3bdf781	n07_w15_76.#bn	viceviewervi
 d3bdf909	sn_23_slod_children23	openrage,openvi-ce,viceviewervi
+d3be095e	gellhornraceway_alternateloop_coverregion[206][271]	rpfpacklib
 d3be0ad3	n07_w11_placement_instances_0.#bn	viceviewervi
 d3be0de1	n12_w13_slod2_children2.#bdr	viceviewervi
 d3be1089	ds_36_plot_t_03_fakeint_01.#dr	viceviewervi
@@ -36391,6 +36476,7 @@ d3e07a1e	hi@dn_31_15.#bn	viceviewervi
 d3e08139	hairtopknot_fr1_004_straight_l05_non_sf_n_base_lod3	openrage,openvi-ce
 d3e0839d	IgnoreHitReactions	asm512
 d3e08775	sr_prop_sr_start_line_02	tarekmania
+d3e0884d	nm05b_ready_to_receive_safe_coverregion[253][269]	rpfpacklib
 d3e093b4	ky32b_cha1b_clothing_decals_02	ahmed605,durtyfree,openvi-ce,viceviewervi
 d3e0a068	FM_Hip_M_Tat_001	tarekmania
 d3e0b28f	prop_am_gate_fencewood_04a_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -36773,6 +36859,7 @@ d3eb19e3	tw10_01_mod1b_roomshell_1_cloth.#dr	viceviewervi
 d3eb1b4f	s01_w06_015_lod	durtyfree
 d3eb2068	ambient@scenarios@stand@read@magazine@male_a@average@stand_enter_withprop	ahmed605,durtyfree,openvi-ce,viceviewervi
 d3eb2435	ss_40_instances_long_lod_1	ahmed605,openrage,openvi-ce,viceviewervi
+d3eb273e	392b835f-2781e008_navmesh[264][208]	rpfpacklib
 d3eb2913	ma_ssf_02_am_e_water_scum_algae_gen_c_30_lod_cln	ahmed605,durtyfree,openvi-ce,viceviewervi
 d3eb2d3f	prop_am_clutter_medicine_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 d3eb3289	scripted@interactive_events@ie_dtft@ig1_parking@ig1_parking.#as	viceviewervi
@@ -38552,6 +38639,7 @@ d41aa9d4	DLC_MP_IE_F_JBIB_17_15	tarekmania
 d41aafc9	xD095F811	tarekmania
 d41ab302	iz_vw_dlc_casino_main_rm_gamingfloor_01	tarekmania
 d41abfb1	n04_w13_placement_instances_med_51.#map	viceviewervi
+d41ac3ad	gellhornraceway_rallycrossclockwise_coverregion[199][269]	rpfpacklib
 d41aca19	s16_w10_placement_instances_med_hd_34	openrage,openvi-ce,viceviewervi
 d41acbc6	hi@n16_w05_6	openrage,openvi-ce,viceviewervi
 d41acd00	head_fr1_cau_057_y_eyes_full+hi	openrage
@@ -39330,6 +39418,7 @@ d4312c87	ImpulseBalStabMult | impulseBalStabMult	openrage,tarekmania
 d4312f61	compute_schemes	ahmed605,viceviewervi
 d43138ee	s10_w17_placement_instances_med_28.#map	viceviewervi
 d431420c	s13_w03_010_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
+d4314712	a6f0aa3a-7a960cc2_coverregion[225][293]	rpfpacklib
 d4314c60	ma_sqr_03_office_05	ahmed605,openvi-ce,viceviewervi
 d431512d	cin@rob_boat_mcs5_climb_into_boat_p0_t00-1	ahmed605,openvi-ce,viceviewervi
 d43152d5	navmesh[286][268]	ahmed605,openrage
@@ -39823,6 +39912,7 @@ d43e6c76	RAGDOLL_DAMAGE_MULTIPLIER_HEAD_RUN_OVER_HEAVY_VEHICLE	openrage
 d43e7636	ambient@scenarios@stand@generic@female_c@average@trans.#cd	viceviewervi
 d43e786f	clothsim_ma_sqr_08_cannabis_frame_02_03_cloth003.#sm	viceviewervi
 d43e7be4	forehand	tarekmania
+d43e8861	mudclubraceway_figure8eventactive_mission_navmesh[223][292]	rpfpacklib
 d43e8bb8	vi_06_slod1_19_1091_1582.#map	viceviewervi
 d43e9030	VR_GR_BETTER_BEHIND_RPLY_J.awc | vr_gr_better_behind_rply_j.awc	openvi-ce,viceviewervi
 d43ea3d5	s04_e02_004_hd	ahmed605,openvi-ce,viceviewervi
@@ -40012,6 +40102,7 @@ d443d3d1	LockedForSpecialEdition	lynxnathan,tarekmania
 d443d8cd	le_screen_ifruit_16x9_02a.clip	viceviewervi
 d443dabc	InteractionGroupId	asm512
 d443e195	n10_e03_8.#bn	viceviewervi
+d443fad8	minigame_bang4yourbuck_01_navmesh[177][235]	rpfpacklib
 d443fbea	n20_w05_012_slod_children0	openrage,openvi-ce,viceviewervi
 d44407c9	n14_w01_placement_instances_long_hd_4	openrage,openvi-ce,viceviewervi
 d4440a86	nm32_str1b_storeroom_1_shl_edgeblend001	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -40156,6 +40247,7 @@ d447ef79	ganado_exhaust_mu_04_lr_mid	ahmed605,openvi-ce,viceviewervi
 d447f3a9	SP_F_EYES_0_9	tarekmania
 d448051c	props/interiors/am_mirrors_metadata	ahmed605
 d4480fec	ie_bjj_convlist.#mt	viceviewervi
+d44811c3	gun_nut_house_key_lento_south_navmesh[234][205]	rpfpacklib
 d4481977	n12_w04_015_slod_children3.#bdr	viceviewervi
 d4481cf4	n11_w02_placement_instances_39	openrage,openvi-ce,viceviewervi
 d4481edc	navmesh[165][214]	ahmed605,openrage
@@ -41136,6 +41228,7 @@ d4622176	tw2_01_structure_slod1_b_children8	openrage,openvi-ce,viceviewervi
 d46226d7	fh_shl_07_ufo_seeker_moreau_aftermath	openvi-ce,viceviewervi
 d4622d52	SP_F_LOWR_6_5	tarekmania
 d4622d5d	phantom3_dmg_foot_step_r_03_mid.#ft	viceviewervi
+d462367c	fh_shl_01_house4_intact_coverregion[212][309]	rpfpacklib
 d4623cc4	fadeAlphaLOD1Dist | fadealphalod1dist	lynxnathan,tarekmania
 d4624510	n07_w08_placement_instances_long_17.#map	viceviewervi
 d46248b6	csc_stu_party_f_00.#kit	viceviewervi
@@ -41772,6 +41865,7 @@ d47452c6	s15_w07_006_slod_children2.#bdr	viceviewervi
 d4746008	gameplay@vehicles@driveby@flyers@heli@valkyrie@default@rear_left_1@long_gun@lh@outro	ahmed605,durtyfree,openvi-ce,viceviewervi
 d47461cc	x3AAD8B2FCA1E289F	tarekmania
 d474663a	iz_ba_dlc_int_01_ba_int_01_main_area	tarekmania
+d4746ec2	minigame_twinstick_01_navmesh[264][205]	rpfpacklib
 d4747090	ex02_heli_switch_chop_run_chop	tarekmania
 d4747d63	cin@com_cbo_cbint_mcs1_meet_p1_t02_x1-5	ahmed605,openvi-ce,viceviewervi
 d474830d	s09_w05_015_slod_children0	openrage,openvi-ce,viceviewervi
@@ -41973,6 +42067,7 @@ d47a2b4a	s05_w04_020_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d47a2bda	CLB_PARTY_SEE_DRE_BJ.awc	openvi-ce
 d47a2e0b	cmn_spoiler_blade_comp_02_narrow.#ft	viceviewervi
 d47a2ec3	s14_w07_placement_instances_med_5	openrage,openvi-ce,viceviewervi
+d47a456c	1ad26a8d-6ce9a6d8_navmesh[202][273]	rpfpacklib
 d47a5130	CAIMemoryFactFilterTimeInRange	asm512
 d47a527a	int_con_3b_bed2_dressing_squatter_1.#dr	viceviewervi
 d47a62dc	x48BD57D0DD17786A	tarekmania
@@ -42457,6 +42552,7 @@ d4872334	cin@bil_fun_mcs18_club_montage_p7_t02-2.#ad	viceviewervi
 d4872468	rancher_tb_acc_offr_06_spot_mnt_x5	ahmed605,durtyfree,openvi-ce
 d4872674	SHW_DST_DS_P1_1_10	gta6-text-lang
 d48726e4	fh_shl01_trl1b_inhabited_kitchen_01	ahmed605,durtyfree,openvi-ce,viceviewervi
+d4874433	mudclubraceway_raceactive_variation_6_coverregion[222][292]	rpfpacklib
 d4874ad9	n06_e03_009_slod_children0	openrage,openvi-ce,viceviewervi
 d4874cbc	pan_lgcliff_001_vfx_proxy_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4875071	n04_e01_placement_instances_11.#map	viceviewervi
@@ -42481,6 +42577,7 @@ d487a43f	s15_w12_placement_instances_long_lod_9.#map	viceviewervi
 d487b149	MTL_DRIVE_IG3_SPOT_FAKE.awc | mtl_drive_ig3_spot_fake.awc	openvi-ce,viceviewervi
 d487b1b8	DLC_MP_X17_M_FEET_6_13	tarekmania
 d487b3e5	nm_29_policebuilding_dtl.#dr	viceviewervi
+d487bd93	gellhornraceway_rallycrossanticlockwise_navmesh[200][272]	rpfpacklib
 d487cd0e	lo_spl_05_hd_12_60_62.#map	viceviewervi
 d487d51c	Intensity2	tarekmania
 d487d77c	sn_25_instances_med_1	ahmed605,openrage,openvi-ce,viceviewervi
@@ -42798,6 +42895,7 @@ d48f6c14	DISABLE_TIDYING_UP_IN_GARAGE	tarekmania
 d48f7fc5	story000_11089	ahmed605,openrage,openvi-ce
 d48f803c	s09_w03_003_slod_children3.#bdr	viceviewervi
 d48f8151	MNY_ESCRT_IG33_RESTROOM4.awc | mny_escrt_ig33_restroom4.awc	openvi-ce,viceviewervi
+d48f8eba	310fdbd8-739116f1_coverregion[203][256]	rpfpacklib
 d48f9146	DLC_MP_H3_F_PHEAD_5_17	tarekmania
 d48f9211	SP_M_ACCS_13_0	tarekmania
 d48f9a54	n16_w08_007_slod_children2.#bdr	viceviewervi
@@ -43238,6 +43336,7 @@ d49b492a	IE_TARGP_AIM_PHONE.awc	openvi-ce
 d49b496d	s13_w08_035_hd.#dr	viceviewervi
 d49b4dbe	TASK_BOAT_MISSION	tarekmania
 d49b5b69	n07_w11_placement_instances_med_44.#map	viceviewervi
+d49b5e6d	id_23c_night_coverregion[234][260]	rpfpacklib
 d49b6b35	dominator9_towbar_offr_mnt_03_hi.#ft	viceviewervi
 d49b70f1	AVptxShaderVarVector	tarekmania
 d49b785d	DLC_MP_FIXER_M_SPECIAL_3_2	tarekmania
@@ -43932,6 +44031,7 @@ d4ad9170	VK04_STR_1_GFA | vk04_str_1_gfa	ahmed605,openvi-ce,viceviewervi
 d4ad9743	gameplay@vehicles@car@in_seat@van@shifter@rear_right@normal@idle_variations	durtyfree,openvi-ce,viceviewervi
 d4ad9b7e	n05_e01_003_slod_children0	openrage,openvi-ce,viceviewervi
 d4ad9dec	nb_cable_nboccl_nb_twist_28.#dr	viceviewervi
+d4ad9eea	a2a90ba7-2fe30e53_navmesh[203][273]	rpfpacklib
 d4ada4db	s06_w04_placement_instances_long_lod_14.#map	viceviewervi
 d4ada641	gameplay@locomotion@female_type@personality@aggro@angry@idle@stance_left.#cd	viceviewervi
 d4adae3b	int_ufo_1_room03_detail	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -44155,6 +44255,7 @@ d4b332cd	n13_w09_059_lod	durtyfree
 d4b33557	n11_w05_67.#bn	viceviewervi
 d4b33981	tw2_24	ahmed605,openvi-ce,viceviewervi
 d4b33e4f	hatcapcasual_fr1_000_regular_ws01_full	ahmed605,durtyfree,openvi-ce,viceviewervi
+d4b34180	treasure_ship_sunk_navmesh[204][221]	rpfpacklib
 d4b3474a	char_bipedbounds_male_tshirtpolo_mr1_000_slim_cc_un_roll_full	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4b35d55	xE823FB48	tarekmania
 d4b35f51	cin@bil_pent_mcs3_heli_jump_p1a1_t04-1.#ad	viceviewervi
@@ -44316,6 +44417,7 @@ d4b80cfc	scriptlayout/airportheistgangintegrationintro.#mt	viceviewervi
 d4b80f93	prop_am_streetlight_37a_batch_slod.#dr	viceviewervi
 d4b810e1	fi_03_structure_slod1b_children8	openrage,openvi-ce,viceviewervi
 d4b818c0	ambient@scenarios@stand@cellphone@camera@selfie@female_a@average@stand_exit.#cd	viceviewervi
+d4b822d2	minigame_bang4yourbuck_03_navmesh[180][243]	rpfpacklib
 d4b82378	clb_tower_heli_flee	viceviewervi
 d4b8257a	intruder_lights_roof_offr_bar_sml_mnt_x1_mid	ahmed605,openvi-ce,viceviewervi
 d4b826da	n02_e01_003_slod_children3	openrage,openvi-ce,viceviewervi
@@ -45080,10 +45182,12 @@ d4cc99c7	TimeslicingIntensity	openrage
 d4cca14d	vproc2	tarekmania
 d4cca4b2	navmesh[191][348]	ahmed605,openrage
 d4ccb2c5	TrackGet	tarekmania
+d4ccbadf	minigame_bang4yourbuck_02_navmesh[180][241]	rpfpacklib
 d4ccc280	PROG_COLLECT_CHAR_CARD_SOCCER_T1_C9	gta6-text-lang
 d4ccd3a2	dn_13_structure_01_bannisterx5_cln.#dr	viceviewervi
 d4ccd4c9	prop_am_escalator_10m_a_batch_slod	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4ccd6c2	gameplay@vehicles@car@exit@pickup@default@flatbed_left@normal@common.#cd	viceviewervi
+d4ccd956	tr_psb_02_ie_watercraft_dog_01_navmesh[246][220]	rpfpacklib
 d4ccdb64	IE_HAUWH_RITUAL_START_J.awc	openvi-ce
 d4ccdbc3	ds_34_slod_children0.#bdr	viceviewervi
 d4ccdddd	s03_w04_placement_instances_med_44	openrage,openvi-ce,viceviewervi
@@ -45116,6 +45220,7 @@ d4cd82e4	n17_w04_slod2_children5.#bdr	viceviewervi
 d4cd8b9d	gameplay@combat@generic@normal@stand@loco@normal@neutral@item_small_1h@club@lh@run	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4cd8fab	cin@coa_raid_ext1_p2m1_t02-14.#ad	viceviewervi
 d4cd948c	americascommon/tw10_04_strip_club_delights_aftermath/all.#mt	viceviewervi
+d4cd9565	head_mr8_cau_198_m_full+lo	rpfpacklib
 d4cd95c1	prop_am_ld_grates_coa_helis_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4cd9da3	n15_w08_placement_instances_med_52.#map	viceviewervi
 d4cd9da8	PREF_GFX_SHADOW_SOFTNESS	lynxnathan,tarekmania
@@ -45480,6 +45585,7 @@ d4d78877	tCPED_CONFIG_FLAG_SteersAroundObjects	tarekmania
 d4d78fd7	ma_mar_cable_ma_mar_occl_spline_6.#dr	viceviewervi
 d4d792ee	s08_w14_015_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d4d7965b	bil_red_ext_p2_0f0a1_t02	ahmed605,openrage,openvi-ce,viceviewervi
+d4d79815	290e62bd-7cf39b82_navmesh[266][256]	rpfpacklib
 d4d7b10c	nb20_jwl1b_room_vault_lp	ahmed605,durtyfree,openvi-ce,viceviewervi
 d4d7bd5f	nb_tpk_06_instances_long_hd_23	ahmed605,openrage,openvi-ce,viceviewervi
 d4d7d2a0	CTaskNMFlinch	tarekmania
@@ -45611,6 +45717,7 @@ d4db777e	s13_w08_4	ahmed605,openrage,openvi-ce,viceviewervi
 d4db79da	n11_e02_placement_instances_med_hd_1.#map	viceviewervi
 d4db7e61	ss_rail_metror_ss_track08_slod_children8.#bdr	viceviewervi
 d4db9242	gameplay@locomotion@male_type@gang@s4s@ready@var_01@idle@fidgets@stance_left_wide	ahmed605,durtyfree,openvi-ce,viceviewervi
+d4db9300	minigame_bang4yourbuck_01_navmesh[179][238]	rpfpacklib
 d4db9536	ma_sqr_05_instances_long_lod_12.#map	viceviewervi
 d4db96c1	ma_cnw_01_instances_long_2	ahmed605,openrage,openvi-ce,viceviewervi
 d4db9965	n13_w13	ahmed605,openvi-ce,viceviewervi
@@ -46381,6 +46488,7 @@ d4f021aa	MaxAssaults	asm512
 d4f0280e	n13_w01_002_slod_children1	openrage,openvi-ce,viceviewervi
 d4f02afe	n08_e04_025_hd	ahmed605,openvi-ce,viceviewervi
 d4f03dbb	gameplay@vehicles@motorbike@in_seat@dirt_bike@default@front@normal@interactions@finger@intro	ahmed605,durtyfree,openvi-ce,viceviewervi
+d4f04249	a6f0aa3a-5e6793db-7a960cc2_navmesh[223][293]	rpfpacklib
 d4f05bc7	lo_int1_02_instances_med_16.#map	viceviewervi
 d4f06026	n11_w14_33	ahmed605,openrage,openvi-ce,viceviewervi
 d4f061b8	prop_am_sofa_37a_3s_batchlod.#dr	viceviewervi
@@ -46471,6 +46579,7 @@ d4f2eb17	PRS_RDAA	tarekmania
 d4f2f285	s15_w08_022_lod	durtyfree
 d4f2f460	VMediaBufferBlobInterfaceWin	tarekmania
 d4f2fa50	nb_lel_rails_01c_slod_children.#dd	viceviewervi
+d4f2fe53	fh_lkv_06_ie_murder_island_coverregion[234][324]	rpfpacklib
 d4f2ff2e	ambient@scenarios@stand@cellphone@camera@selfie@female_a@average@stand_enter.#cd	viceviewervi
 d4f3066f	tw4_03_slod_children15	openrage,openvi-ce,viceviewervi
 d4f30811	IE_NKDJN_V1_SPOT_GANG2_S.awc	openvi-ce
@@ -46886,6 +46995,7 @@ d4fea7fe	prop_am_tl_puzzlepiece_02.#dr	viceviewervi
 d4febfeb	s01_w14_65.#bn	viceviewervi
 d4fed0cf	CI_UP_ADDTRAI_GRF_SHOOT.awc	openvi-ce
 d4fee050	BoundRadius	tarekmania
+d4fee2e0	tied_up_in_bed_capri3_navmesh[203][256]	rpfpacklib
 d4fee372	ds_15b_8.#bn	viceviewervi
 d4fee69f	int_grg_6_gfa_bespoke_c12	ahmed605,openrage,openvi-ce
 d4fee96d	n10_w02_placement_instances_med_49.#map	viceviewervi
@@ -47262,6 +47372,7 @@ d509501f	s16_w10_002_slod_children3	openrage,openvi-ce,viceviewervi
 d50951ca	ss_72_mm_bld07_str_01.#dr	viceviewervi
 d5095703	TRAILERSMALL	tarekmania
 d5095ad7	FH2A_FIGHT_PRE	tarekmania
+d5096686	lo_slv_01_dodo_pavilion_coverregion[222][275]	rpfpacklib
 d5096aff	sb_44_base_02.#dr	viceviewervi
 d509714d	hash_d509714d_dnugxma_collision	tarekmania
 d50980b5	gameplay@combat@generic@normal@crouch@loco@normal@left_wide@item_small_1h@1h_shldr_lo@rh@peek@up	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -47887,6 +47998,7 @@ d51b0cbc	CI_UP_GHOLREC_CONSUMABLE.awc | ci_up_gholrec_consumable.awc	openrage,op
 d51b1381	hc_cs_mike_jimenez_head_mr1_lat_000_m_lod3.#fid	viceviewervi
 d51b177b	OpenCarry	openrage
 d51b1bcd	s04_w16_002_slod_children1.#bdr	viceviewervi
+d51b1dd7	hollowearth_04_sinkhole_coverregion[218][274]	rpfpacklib
 d51b20be	lo_rtrk_02_antenna_detail.#dr	viceviewervi
 d51b253e	s08_w06_029_hd.#dr	viceviewervi
 d51b27eb	ambient@iteminteraction@drink@can@lefthand@female@storyped@xhigh.#cd	viceviewervi
@@ -48035,6 +48147,7 @@ d51e8cf9	n13_w02_49.#bn	viceviewervi
 d51e8de1	OCSP_NOVERIFY	openrage
 d51e90a6	s12_w01_slod2_children13	openrage,openvi-ce,viceviewervi
 d51e9444	COA_HELIS_VEH_SPOT.awc | coa_helis_veh_spot.awc	openrage,openvi-ce
+d51e9710	minigame_bang4yourbuck_03_navmesh[180][237]	rpfpacklib
 d51e9d7a	VertexTypePNCTT	tarekmania
 d51ea3a9	nm_06c_instances_med_2	ahmed605,openrage,openvi-ce,viceviewervi
 d51eaccf	n07_w08_placement_instances_med_54	openrage,openvi-ce,viceviewervi
@@ -48876,6 +48989,7 @@ d53541ac	n01_e04_slod2_children15.#bdr	viceviewervi
 d535460d	lo_shc_cable_n09_w11_01.#dr	viceviewervi
 d5354c2d	scripted@respawns@establishers@watsonbay@establishers_watsonbay_13	openvi-ce,viceviewervi
 d5354e0e	IE_DUIT_START_SPREADING.awc	openvi-ce
+d5354eb0	minigame_twinstick_02_coverregion[266][206]	rpfpacklib
 d5354f7f	n06_e03_006_slod_children3.#bdr	viceviewervi
 d535540c	cin@ban_safe_int_p2_t03-4	ahmed605,openvi-ce,viceviewervi
 d5355f94	n09_w04_17	ahmed605,openrage,openvi-ce,viceviewervi
@@ -49737,6 +49851,7 @@ d54be956	n06_w08_placement_instances_med_16	openrage,openvi-ce,viceviewervi
 d54beb7f	s17_w08_slod2_children14	openrage,openvi-ce,viceviewervi
 d54bf8e9	mp_player_intincardockstd	tarekmania
 d54bfdfb	n02_w11_009_slod_children1.#bdr	viceviewervi
+d54c022c	gellhornraceway_fullloop_coverregion[203][274]	rpfpacklib
 d54c0df1	n14_w01_003_slod_children3.#bdr	viceviewervi
 d54c0f63	h4_prop_screen_btm_offline	tarekmania
 d54c1227	n12_e01_placement_instances_long_hd_1	openrage,openvi-ce,viceviewervi
@@ -50649,6 +50764,7 @@ d5651413	s04_e02_slod2_children3.#bdr	viceviewervi
 d56516d0	dn_11_1	ahmed605,openrage,openvi-ce,viceviewervi
 d5651c2d	TAB_ITEMS_DATA	asm512
 d565203f	ma_cnw_road_metb_02b_slod_children0	openrage,openvi-ce,viceviewervi
+d56533aa	billionaire_pickup_aftermath_navmesh[235][218]	rpfpacklib
 d565372f	gameplay@locomotion@male_type@hotel_population@young_sexy@var_02@normal@walk_slow@stance_neutral.#cd	viceviewervi
 d56546ab	MP_Arcade_Tunnel	tarekmania
 d56547d3	wGZAf8BAAH	tarekmania
@@ -51762,6 +51878,7 @@ d5839d51	n07_w19_002_slod_children3.#bdr	viceviewervi
 d583a025	n05_w01_placement_instances_7	openrage,openvi-ce,viceviewervi
 d583a185	sandkingxt_aerial_offr_mnt_03	ahmed605,durtyfree,openvi-ce
 d583a287	IE_TUBED_S_CONT_ILO_PVK_L.awc	openvi-ce
+d583a705	minigame_bang4yourbuck_02_navmesh[189][237]	rpfpacklib
 d583a803	weed_spraybottle_stand_spraying_02_inspector	tarekmania
 d583b0a1	sn02_stub_roomshell_4	ahmed605,durtyfree,openvi-ce,viceviewervi
 d583b5a2	ambient@scenarios@characters@lucia@lean@railing@front@female_a@average@react_look@active_look.#cd	viceviewervi
@@ -52088,6 +52205,7 @@ d58c5a4f	story000_5549	ahmed605,openrage,openvi-ce,viceviewervi
 d58c63b6	s09_w11_041_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d58c69f5	dn10_law1b_roomshell_1.#dr	viceviewervi
 d58c7018	n14_w09_016_slod_children0.#bdr	viceviewervi
+d58c7641	minigame_bang4yourbuck_03_navmesh[182][238]	rpfpacklib
 d58c79f1	hi@sea_city_01_sea_city_01_cship_med_16	openvi-ce,viceviewervi
 d58c7dff	story000_13746	ahmed605,openrage,openvi-ce
 d58c829e	dcl_input	tarekmania
@@ -52775,6 +52893,7 @@ d59f4055	animus_towing_histr_06	ahmed605,durtyfree,openvi-ce,viceviewervi
 d59f430c	gameplay@combat@generic@normal@stand@loco@cover@right_wide@long_gun@1h_mid_bottom_angled_down@rh@walk.#cd	viceviewervi
 d59f469b	TR2_AIAC	tarekmania
 d59f4b96	nb_01d_hd_8_47_63	openrage,openvi-ce,viceviewervi
+d59f533e	ie_sraig_soaplab_watson_active_coverregion[218][230]	rpfpacklib
 d59f573a	onfoot/rpg/player/default/aimscope/standing	openvi-ce
 d59f57e1	tw3_13_slod_children26	openrage,openvi-ce,viceviewervi
 d59f5838	data/effects/projdecalpackscast	openrage,openvi-ce,viceviewervi
@@ -53122,6 +53241,7 @@ d5a8bf62	fArtefactDistanceFadeFactor	lynxnathan,tarekmania
 d5a8bffd	DLC_MP_X17_F_BERD_2_5	tarekmania
 d5a8c23a	xEE09ECEDBABE47FC	tarekmania
 d5a8cadc	n13_w14_80	ahmed605,openrage,openvi-ce,viceviewervi
+d5a8ce3f	gellhornraceway_shortloop_navmesh[199][273]	rpfpacklib
 d5a8d724	COVFLAG_NAVMESH_EDGE	asm512,openrage
 d5a8de29	nb_57	ahmed605,openvi-ce,viceviewervi
 d5a8e800	ma_mar_05_lod_s2_children5.#bdr	viceviewervi
@@ -53255,6 +53375,7 @@ d5ac0315	adam_mixdance_idle_d_27	tarekmania
 d5ac0ca2	ky_37_instances_long_0.#map	viceviewervi
 d5ac1182	ma_sqr_01_50.#bn	viceviewervi
 d5ac15eb	RURS1_CNAT	tarekmania
+d5ac1c2f	penthousepostmissiles_coverregion[256][248]	rpfpacklib
 d5ac21cc	sn_05_pool_water_02.#dr	viceviewervi
 d5ac2328	weapon_sports_volleyball	durtyfree
 d5ac2588	angleKFP	asm512,openrage
@@ -53414,6 +53535,7 @@ d5b021f3	n17_w01_010_slod_children.#dd	viceviewervi
 d5b02576	fh_shl_03_instances_long_lod_37	ahmed605,openrage,openvi-ce,viceviewervi
 d5b02c7a	story000_15477	ahmed605,openrage,openvi-ce
 d5b03706	des_kth_dp_cargo_con_place_container_01	ahmed605,durtyfree,openvi-ce,viceviewervi
+d5b03b86	minigame_bang4yourbuck_02_navmesh[180][242]	rpfpacklib
 d5b048b5	prop_am_trafficlight_11a	ahmed605,durtyfree,openvi-ce,viceviewervi
 d5b05af1	ss_cable_north_spline_22	ahmed605,durtyfree,openvi-ce,viceviewervi
 d5b05b93	americascommon/lightning_distant_strikes	ahmed605,openvi-ce,viceviewervi
@@ -53667,6 +53789,7 @@ d5b7e9ec	story000_1193	ahmed605,openrage,openvi-ce,viceviewervi
 d5b7ec2f	tw2_16_racespeedwall_01_b.#dr	viceviewervi
 d5b7eff8	TriangleDeleteButton_Click	tarekmania
 d5b7f5b7	n10_w05_52_waterveg.#dr	viceviewervi
+d5b8018f	minigame_bang4yourbuck_01_navmesh[183][231]	rpfpacklib
 d5b80553	gameplay@traversal@generic@climb_up@wall@normal@stand@high_l_a@drop.#cd	viceviewervi
 d5b810cc	timecycle/tc_mods_area_ds.xml	ahmed605
 d5b8222a	n02_w09_045_hd.#dr	viceviewervi
@@ -54010,6 +54133,7 @@ d5c1400e	ma_cnw_04_hd_2_50_71.#map	viceviewervi
 d5c14453	SET_PED_INTO_VEHICLE	tarekmania
 d5c159c9	veh_ps_shared_pickup_branding_c_cleaning02.#mt	viceviewervi
 d5c15d1b	n02_w10_15.#bn	viceviewervi
+d5c16246	c0bb2724-469a5bdb_coverregion[252][253]	rpfpacklib
 d5c1631b	s01_w09_004_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d5c16912	inflatabletowring/vehicleinfostr.#mt	viceviewervi
 d5c16be3	REPAP_DQAA	tarekmania
@@ -54310,6 +54434,7 @@ d5c9a531	DDSPF_R5G6B5	tarekmania
 d5c9a67e	mediumrange	save-garage
 d5c9aa1b	LastBreakout	asm512
 d5c9ad0e	n14_w01_018_lod	durtyfree
+d5c9aff5	minigame_twinstick_01_navmesh[266][204]	rpfpacklib
 d5c9c563	g_fVolumetricLightRayIntensityMult	tarekmania
 d5c9c70b	mtl_ambul_addictf1_scared	viceviewervi
 d5c9d3c0	DLC_MP_FIXER_F_PHEAD_4_4	tarekmania
@@ -54532,6 +54657,7 @@ d5cffbfa	ma_mar_03_instances_long_hd_20	ahmed605,openrage,openvi-ce,viceviewervi
 d5cffde7	hatnovelty_mr1_008_large_ws00_full_base	ahmed605,openrage,openvi-ce,viceviewervi
 d5d004b6	s01_w10_42.#bn	viceviewervi
 d5d00541	hi@lo_pri_01_0	openrage,openvi-ce,viceviewervi
+d5d00a8b	gellhornraceway_fullloop_coverregion[202][272]	rpfpacklib
 d5d01468	DRIVE_TYPE_REGION	lynxnathan,tarekmania
 d5d016f5	n12_w03_placement_instances_long_9.#map	viceviewervi
 d5d01b21	sb30_apt_1_rt2_cd_rsfhx_02	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -54623,6 +54749,7 @@ d5d263b6	n09_w09_placement_instances_long_24	openrage,openvi-ce,viceviewervi
 d5d26a97	gScatterG_GSquared_PhaseMult_Scale	tarekmania
 d5d27df7	s06_w06_placement_instances_med_47	openrage,openvi-ce,viceviewervi
 d5d285d3	idle_03_joint1	tarekmania
+d5d29099	penthousemissile4_coverregion[255][248]	rpfpacklib
 d5d291cd	sn_22_hd_13_45_60.#map	viceviewervi
 d5d29537	navmesh[163][292]	ahmed605,openrage
 d5d29c6c	n02_w08_001_slod_children1.#bdr	viceviewervi
@@ -55022,6 +55149,7 @@ d5de1631	n11_w14_placement_instances_long_lod_9	openrage,openvi-ce,viceviewervi
 d5de29ea	mny_hotel_walk02_wrgw_bj	viceviewervi
 d5de3148	BlurBetweenCascades	tarekmania
 d5de3550	2690234576.#mt	viceviewervi
+d5de3ea4	9a0e74e8-2fe30e53_coverregion[202][274]	rpfpacklib
 d5de4e57	GTS	tarekmania
 d5de5534	coastguard_1_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
 d5de6031	s05_w10_placement_instances_long_hd_22	openrage,openvi-ce,viceviewervi
@@ -55078,6 +55206,7 @@ d5df719f	crm_fox_legendary_m_00_teeth_00+hi	openrage
 d5df7233	x98F3FA18	tarekmania
 d5df7760	fi_06_hd_6_54_60.#map	viceviewervi
 d5df7a25	sb43_apt2b_Curtain_Shower | sb43_apt2b_curtain_shower	ahmed605,durtyfree,openvi-ce,viceviewervi
+d5df8388	cti_deal_ltcc_intact_navmesh[248][256]	rpfpacklib
 d5df97e1	n01_w01_26	ahmed605,openrage,openvi-ce,viceviewervi
 d5dfa146	occ_regions_0_295.#mt	viceviewervi
 d5dfab2c	s06_w02_31.#bn	viceviewervi
@@ -56021,6 +56150,7 @@ d5f8bccd	gameplay@locomotion@female_generic@spectator@repositions@stance_neutral
 d5f8d14f	moverdeepsurfacetype/tile_16_16.#msk	viceviewervi
 d5f8d330	prop_am_sign_noentry_tw3_24_tw3_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 d5f8d51b	AGENCY_H_1_JANITORS_CAR	tarekmania
+d5f8e322	minigame_bang4yourbuck_02_navmesh[192][235]	rpfpacklib
 d5f8fb16	nb_lel_02d_instances_long_lod_5	ahmed605,openrage,openvi-ce,viceviewervi
 d5f8fcc6	n09_w14_24	ahmed605,openrage,openvi-ce,viceviewervi
 d5f900aa	HARD_CLIP_BUFFER_SCALAR	tarekmania
@@ -57000,6 +57130,7 @@ d6136d2b	cin@air_beach_ext_p3_t06-23	ahmed605,openvi-ce,viceviewervi
 d613726f	prefab_am_sign_reca_06a	ahmed605,durtyfree,openvi-ce,viceviewervi
 d61379bb	EXPRESSED | expressed	tarekmania
 d6137dde	ds_22_storefront.#dr	viceviewervi
+d61381e0	8b024a42-2fe30e53_navmesh[203][272]	rpfpacklib
 d6138301	cin@clb_party_mcs2_to_club_management_p0f_t00-3	ahmed605,openvi-ce,viceviewervi
 d6138d7e	spr_nm_19_jack_of_hearts_high.#mt	viceviewervi
 d6138f1c	spiral_smoke_01	tarekmania
@@ -57605,6 +57736,7 @@ d624278a	s03_w07_19.#bn	viceviewervi
 d6242bac	GET_APPROX_HEIGHT_FOR_AREA	tarekmania
 d624330f	navmesh[203][297]	ahmed605,openrage
 d624347c	n10_w03_placement_instances_long_lod_3	openrage,openvi-ce,viceviewervi
+d6243f0f	mudclubraceway_figure8eventactive_navmesh[226][294]	rpfpacklib
 d6243f3b	roadside/am_barriers	ahmed605
 d6243fb9	IE_CJCAT_STRUG_3_J.awc | ie_cjcat_strug_3_j.awc	openrage,openvi-ce
 d624409d	nb_21_instances_long_lod_0	ahmed605,openrage,openvi-ce,viceviewervi
@@ -57632,7 +57764,9 @@ d624d63e	RAGDOLL_DAMAGE_RUN_OVER_SLOW	openrage
 d624df14	n17_w09_60	ahmed605,openrage,openvi-ce,viceviewervi
 d624f487	lo_fts_07_slod2_c_children4.#bdr	viceviewervi
 d624f7e3	w0078_ai_main_ac	viceviewervi
+d6250218	5f3195cc-3c223cfb_coverregion[257][260]	rpfpacklib
 d6250552	ambient@scenarios@sit@ground@backonwall@drunk@female_a@average@react_look@active_look	ahmed605,durtyfree,openvi-ce,viceviewervi
+d625072e	ec_cargo_container_on_shore_001_navmesh[195][281]	rpfpacklib
 d62507c4	tw5_08_slod1_children26	openrage,openvi-ce,viceviewervi
 d62522f5	ma_sfm_11_am_e_irrigationsystem_smallpipes_cln	ahmed605,durtyfree,openvi-ce,viceviewervi
 d6252b1f	n10_w05_013_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
@@ -58265,6 +58399,7 @@ d635b361	They | they	tarekmania
 d635b92f	navmesh[195][333]	ahmed605,openrage
 d635bcff	gameplay@vehicles@construction@in_seat@digger@default@front@normal@reactions@shunt@small_from_right	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d635bd5c	s05_w09_s08_w12_spline_placement_placement_lod_6_320_361.#map	viceviewervi
+d635d2c0	id_23c_night_navmesh[234][260]	rpfpacklib
 d635dbbd	n07_w03_008_slod_children2.#bdr	viceviewervi
 d635e34e	s15_w10_012_slod_children2	openrage,openvi-ce,viceviewervi
 d635e9a1	CST7_DNAG	tarekmania
@@ -59345,6 +59480,7 @@ d650e3f6	ma_ssf_04_airboat_events_03_cloth.#dr	viceviewervi
 d650e40e	ma_sps_04_instances_4.#map	viceviewervi
 d650e965	recordings@scripted@complex_character_strands@csc_drt_mall@ig_escapedrive@sec_main@section_6	ahmed605,durtyfree,openvi-ce,viceviewervi
 d650f14e	n08_w17_42.#bn	viceviewervi
+d650f6d6	furry_garage_2_navmesh[258][276]	rpfpacklib
 d6511b1f	GET_OUT_OF_HERE	tarekmania
 d6512653	n02_w18_031_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d6512f71	s12_w12_placement_instances_4.#map	viceviewervi
@@ -59451,6 +59587,7 @@ d65388d2	ky_39_ground_jetty.#dr	viceviewervi
 d6538a8c	_Kd	tarekmania
 d653907b	ambient@scenarios@lying@beachchair@cellphone@female_a@average@base.#cd	viceviewervi
 d6539a76	Panel2	tarekmania
+d653a877	minigame_bang4yourbuck_01_navmesh[180][238]	rpfpacklib
 d653bc0b	hi@n11_w10_19.#bn	viceviewervi
 d653ca26	BAN_CARTE_MESS_LIL_TO_CF1.awc	openvi-ce
 d653cb97	clothsim_id23d_gun_1_gf_shop_floor_02_cloth002.#sm	viceviewervi
@@ -60611,6 +60748,7 @@ d6735a2b	hi@sb44_rfa_2_rta_bespoke	openrage,openvi-ce,viceviewervi
 d6735c3a	s03_w13_placement_instances_long_hd_12.#map	viceviewervi
 d6735f67	tw4_25_lod_13_357_521	openvi-ce,viceviewervi
 d6736252	prop_am_trolley_cage_01e_batchlod.#dr	viceviewervi
+d673629f	d3598850-2fe30e53_navmesh[203][272]	rpfpacklib
 d6737597	s04_e03_059a_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d673825f	gameplay@melee@grapple_loco@female_character@lucia@vic@idle	ahmed605,durtyfree,openvi-ce,viceviewervi
 d6738260	gameplay@locomotion@male_generic@combat@suppressive@active@standing@run_stop@pa@stance_left_wide	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -62013,6 +62151,7 @@ d69bbd62	s11_e01_024_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d69bc423	n11_w07_placement_instances_med_31.#map	viceviewervi
 d69bc440	n16_w08_039_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d69bcd4c	convo_michael_let_me_ask_you_somthing_1	tarekmania
+d69bce22	minigame_indiepuzzlegame_navmesh[174][231]	rpfpacklib
 d69bd0e0	acr_sr_benicio_banda_ai_main_mo.awc	openvi-ce,viceviewervi
 d69bd231	head_mr1_cau_093_m_eyes_full+hi	openrage
 d69be26b	id_23c_structure_026_closed.#dr	viceviewervi
@@ -62417,6 +62556,7 @@ d6a68566	IgnorePending	asm512,openrage
 d6a68770	TRV1_PUSH_TRAILER_RT	tarekmania
 d6a68ca0	CBF_DoNotSuspend	openrage
 d6a6953f	ANSPH_BUAA	tarekmania
+d6a696b8	minigame_bang4yourbuck_03_navmesh[180][232]	rpfpacklib
 d6a6972f	n01_w13_placement_instances_44	openrage,openvi-ce,viceviewervi
 d6a6a47f	n17_w10_006_slod_children3	openrage,openvi-ce,viceviewervi
 d6a6ab28	ma_mar_03_shedtrailer_slod_children0.#bdr	viceviewervi
@@ -62542,6 +62682,7 @@ d6a9a6bf	female_deck_idle	tarekmania
 d6a9ad11	vi_05_4	ahmed605,openrage,openvi-ce,viceviewervi
 d6a9b789	n07_w17_placement_instances_med_25.#map	viceviewervi
 d6a9bd83	x14000000	tarekmania
+d6a9be4d	fi_01_ferry_active_coverregion[269][249]	rpfpacklib
 d6a9c657	s07_w13_028_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d6a9dea6	reclaimerclassic_dmg_mod_pickup_bumper_r_003_hi	ahmed605,openvi-ce,viceviewervi
 d6a9df2c	scenario@sit@barstool@withback@atbar@interested@left@female@average@coreanimscene	openvi-ce,viceviewervi
@@ -64077,6 +64218,7 @@ d6d307be	xD6	tarekmania
 d6d3113b	IE_NKDJN_DROPOFF_L.awc | ie_nkdjn_dropoff_l.awc	openrage,openvi-ce
 d6d317eb	n02_w01_013_slod_children.#dd	viceviewervi
 d6d31d28	s08_w02_035_hd.#dr	viceviewervi
+d6d328a5	ad38c213-36c2d8ec_coverregion[253][269]	rpfpacklib
 d6d33310	nb_47_instances_med_lod_1	ahmed605,openrage,openvi-ce,viceviewervi
 d6d3357c	x71DC455F5CD1C2B1	tarekmania
 d6d33701	DH1_CUAA	tarekmania
@@ -66252,6 +66394,7 @@ d70cc067	story000_12560	ahmed605,openrage,openvi-ce,viceviewervi
 d70cd99a	s04_e04_47	ahmed605,openrage,openvi-ce,viceviewervi
 d70ce79a	n04_w07_30_waterveg.#dr	viceviewervi
 d70d0090	clothsim_lo_dhl_02_farmshop_03_cloth001	openrage,openvi-ce
+d70d01f3	minigame_bang4yourbuck_02_navmesh[185][240]	rpfpacklib
 d70d0a52	scattering	asm512
 d70d103d	n06_w05_placement_instances_med_13.#map	viceviewervi
 d70d3104	SKEL_R_Finger00 | skel_r_finger00	lynxnathan,openrage,tarekmania
@@ -67136,6 +67279,7 @@ d7267d1b	ruiner_aerial_lr_mnt_03.#ft	viceviewervi
 d7267f61	createGradientBox	tarekmania
 d7268641	n12_w11_terrain_occluders.#map	viceviewervi
 d7268671	nm05b_mod1b_roomshell_2	ahmed605,durtyfree,openvi-ce,viceviewervi
+d7268f1b	minigame_bang4yourbuck_02_navmesh[191][235]	rpfpacklib
 d726931a	sb_52_instances_14.#map	viceviewervi
 d7269464	sea_cargo_02_a_sscr_fire_esc_02_cln	ahmed605,durtyfree,openvi-ce,viceviewervi
 d7269639	ma_mar_04_rcrunway_08.#dr	viceviewervi
@@ -68600,6 +68744,7 @@ d74ce6fc	gameplay@locomotion@male_generic@downed@semiconscious@head@back@fidgets
 d74cf07a	head_fr1_sas_035_y_full_lod	ahmed605,openrage,openvi-ce,viceviewervi
 d74cfa35	fh_shl_04_mesh_water_01_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 d74cfada	DLC_MP_IE_M_PHEAD_6_1	tarekmania
+d74cfe14	cti_deal_sltl_intact_coverregion[243][256]	rpfpacklib
 d74d0076	s07_e03_047_hd.#dr	viceviewervi
 d74d0402	sb_21_slod1_children18.#bdr	viceviewervi
 d74d0831	highcashier_quickshop	viceviewervi
@@ -70164,6 +70309,7 @@ d776b7a8	GET_PLAYER_RESERVE_PARACHUTE_MODEL_OVERRIDE	tarekmania
 d776c46e	id16_whs_1_gf_cd_rsflx_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d776c7fc	ds_stunt_promoter_launch_party_ramp_built_lodlights_small.#map	viceviewervi
 d776caea	n12_w09_placement_instances_med_13	openrage,openvi-ce,viceviewervi
+d776cf02	minigame_indiepuzzlegame_navmesh[175][234]	rpfpacklib
 d776d7cc	collision_tw10_11c_fishyard_14_02_01_cloth	openrage,openvi-ce
 d776e73d	tw7_02_str_slod_children52	openrage,openvi-ce,viceviewervi
 d776eb0c	_PLAYSTATS_GHOSTING_TO_PLAYER	tarekmania
@@ -71648,6 +71794,7 @@ d79d5e14	DH1_BXAE	tarekmania
 d79d5ef9	occ_regions_4_106	openvi-ce,viceviewervi
 d79d67fe	sanchez/vehicleinfostr	openvi-ce
 d79d7458	ch1_09b_vinegrapes_82	tarekmania
+d79d836e	minigame_bang4yourbuck_01_navmesh[175][239]	rpfpacklib
 d79d8ff2	displacementtexture	tarekmania
 d79d9194	AUAutoIdDesc__	tarekmania
 d79d974c	nm14_con_1_pillar.#dr	viceviewervi
@@ -72582,6 +72729,7 @@ d7b5e7ee	s11_w13_placement_instances_6	openrage,openvi-ce,viceviewervi
 d7b5fe10	take_off_mask_rps	tarekmania
 d7b5ff0a	nm_01b_slod_children93.#bdr	viceviewervi
 d7b605a4	ss_11b_hd_8_110_150.#map	viceviewervi
+d7b6085e	9a0e74e8-6ce9a6d8_navmesh[203][273]	rpfpacklib
 d7b608ad	EXL3_FHAB	tarekmania
 d7b612ee	n03_w07_placement_slod_near_0.#map	viceviewervi
 d7b61e24	rim_uni_steel_005_mid	ahmed605,openvi-ce,viceviewervi
@@ -73490,6 +73638,7 @@ d7cdfb20	AIR_FINAL_BUZZ_ALONE_L.awc	openvi-ce
 d7cdfc0b	n17_w07_002_hd	ahmed605,openvi-ce,viceviewervi
 d7ce01e3	ds_16_generic.#typ	viceviewervi
 d7ce0430	prop_am_door_garageswitch_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
+d7ce07af	minigame_bang4yourbuck_03_navmesh[181][241]	rpfpacklib
 d7ce131f	tw7_27_buildb_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d7ce1733	s06_e04_013_slod_children3.#bdr	viceviewervi
 d7ce17bf	cin@clb_deal_mcs1_managers_office_p1b_t03-3	ahmed605,openvi-ce,viceviewervi
@@ -73517,6 +73666,7 @@ d7cee477	ap06_ter_1_override1.#bdr	viceviewervi
 d7cef83d	crb_crane_whooping_m_00_feather_00+lo	openrage
 d7cefd5e	DLC_MP_TUNER_F_SPECIAL_1_10	tarekmania
 d7cf0a79	tulip_dmg_mod_wing_rf_001_hi.#ft	viceviewervi
+d7cf0b62	raulshouseboat_02_coverregion[266][256]	rpfpacklib
 d7cf0bb4	core_10262	ahmed605,openrage,openvi-ce
 d7cf0e04	cin@mtl_drive_mcs0_club_owner_p2_t04-9	ahmed605,openvi-ce,viceviewervi
 d7cf12f9	hairafro_mr1_006_braided_l07_non_non_p_shave_lod3	openvi-ce
@@ -73606,6 +73756,7 @@ d7d109f2	tw2_01_structure_slod1_c_children5	openrage,openvi-ce,viceviewervi
 d7d10a47	n07_w20_terrain_occluders.#map	viceviewervi
 d7d10c7b	ss_18_build2_restaurant2_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 d7d10f24	n15_e02_hd_0_171_173	openvi-ce,viceviewervi
+d7d11c05	d61d5b71-f9715a5d_navmesh[251][264]	rpfpacklib
 d7d11f4f	n05_w08_placement_instances_med_13.#map	viceviewervi
 d7d1212a	s16_w06_placement_instances_long_hd_12	openrage,openvi-ce,viceviewervi
 d7d1249f	DLC_MP_JAN_F_HAND_4_6	tarekmania
@@ -76054,6 +76205,7 @@ d81255a1	sn_10_instances_8.#map	viceviewervi
 d8126748	levels/americas/map/terrain/n01_e05_n04_e08/n02_e05_bvh	ahmed605,openrage,openvi-ce
 d8127338	x5B4FDC16	tarekmania
 d812754b	cin@csc_eco_whale_ext_p1_0f0a1_t01-19	ahmed605,openvi-ce,viceviewervi
+d8127fd3	d3598850-6ce9a6d8_navmesh[203][273]	rpfpacklib
 d812827c	s02_w07_013_slod_children1	openrage,openvi-ce,viceviewervi
 d8129a1a	CHOP_ADAA	tarekmania
 d812a449	cmn_boat_aerial_01b_hi	ahmed605,openvi-ce,viceviewervi
@@ -77466,6 +77618,7 @@ d8398aff	s06_w15_placement_instances_med_hd_1.#map	viceviewervi
 d83994f0	sea_tr_05_instances_med_hd_14.#map	viceviewervi
 d8399949	PROP_MK_TRANSFORM_THRUSTER	tarekmania
 d8399bd9	bk_04_int_skyg_shell_props.#dr	viceviewervi
+d839a48c	delightsgentsnight_navmesh[205][283]	rpfpacklib
 d839b684	sn_36_interior_int_con_1_gfa_milo__2	openvi-ce,viceviewervi
 d839c252	dominatorbuggy_dmg_mod_bumper_f_001_mid.#ft	viceviewervi
 d839c39e	ds_11_instances_long_lod_0	ahmed605,openrage,openvi-ce,viceviewervi
@@ -77797,6 +77950,7 @@ d842fcf4	prop_am_atm_generic_01a_batchlod	ahmed605,durtyfree,openvi-ce,viceviewe
 d842fd5e	DLC_MP_IE_M_JBIB_5_18	tarekmania
 d8430fa0	CenterTextBox	tarekmania
 d8431541	pose_b_idle_f_water_bottle	tarekmania
+d843297f	minigame_bang4yourbuck_01_navmesh[192][244]	rpfpacklib
 d8432d9b	hi@tr_psb_01_5.#bn	viceviewervi
 d8433f71	head_fr1_lat_076_m_full_lod3	openrage,openvi-ce,viceviewervi
 d8434325	prop_am_bench_27a_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -78012,6 +78166,7 @@ d848b737	sb47_elc_1_gfa_vec.#dr	viceviewervi
 d848bec0	ss_02_instances_med_6	ahmed605,openrage,openvi-ce,viceviewervi
 d848c235	Dat151AnimalVocalAnimTrigger	tarekmania
 d848c783	s02_e05_1	ahmed605,openrage,openvi-ce,viceviewervi
+d848c973	nm05b_car_tidy_coverregion[253][268]	rpfpacklib
 d848ca14	hi@n17_w05_7.#bn	viceviewervi
 d848db2a	PV_RECOVERY_MECH_ACCEPT.awc | pv_recovery_mech_accept.awc	openvi-ce,viceviewervi
 d848e063	crm_dog_bulldogfrench_m_00_fur_head_harness_00.#dr	viceviewervi
@@ -78146,6 +78301,7 @@ d84c9ff0	n14_w08_placement_slod_med_0.#map	viceviewervi
 d84ca1de	elegy_towing_histr_06_hi.#ft	viceviewervi
 d84ca3f5	n09_w13_placement_instances_med_29	openrage,openvi-ce,viceviewervi
 d84ca9a3	s13_w08.rpf	viceviewervi
+d84caadd	minigame_bang4yourbuck_01_navmesh[180][239]	rpfpacklib
 d84cb7d8	CollectibleType	asm512
 d84cb90f	PedPropsData	tarekmania
 d84cc473	bkr_prop_coke_powderedmilk_o	tarekmania
@@ -79592,6 +79748,7 @@ d87217c1	INT_PRISO_DO_ILO_TALK1.awc	openvi-ce
 d8721a1d	slod_fish_medium_gruperblack_default	durtyfree
 d8721b9f	ss_28_hd_0_35_50.#map	viceviewervi
 d8722181	InformationFlags	lynxnathan,tarekmania
+d87223c3	gellhornraceway_rallycrossanticlockwise_coverregion[199][271]	rpfpacklib
 d87225fb	s05_w07_placement_instances_long_24.#map	viceviewervi
 d8722a0a	AIR_CATER_IG1_LOAD_BAGS3.awc	openvi-ce
 d8723072	sn_32_instances_2.#map	viceviewervi
@@ -79680,6 +79837,7 @@ d8748778	s13_w02_17	ahmed605,openrage,openvi-ce,viceviewervi
 d874894b	ma_sfm_02_road_lock_rails_04.#dr	viceviewervi
 d8748971	ds_09_structure_2b.#dr	viceviewervi
 d8748b46	nodes2892.#mt	viceviewervi
+d8748f8e	b07b2d25-4b25429c-2dc8276b_coverregion[213][310]	rpfpacklib
 d87493ff	vk05_man1b_westroom_steps.#dr	viceviewervi
 d8749d8e	n09_w04_37.#bn	viceviewervi
 d874b728	s09_w02_012_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
@@ -80359,6 +80517,7 @@ d886c0f9	n17_w04_012_hd.#dr	viceviewervi
 d886cc98	x1DD45F9ECFDB1BC9	tarekmania
 d886d2f8	s05_w11_placement_instances_med_hd_2	openrage,openvi-ce,viceviewervi
 d886e58f	adam_unq_chat2_a_33_hp_table	tarekmania
+d886ed97	minigame_twinstick_01_navmesh[272][207]	rpfpacklib
 d886f73c	clothsim_lo_lr4_01_viewingplat_01_visdev_01_cloth_004	openrage,openvi-ce,viceviewervi
 d886fc36	IS_GLASS	asm512,openrage
 d887045a	n10_e03_slod2_children15.#bdr	viceviewervi
@@ -81799,6 +81958,7 @@ d8ae1edd	ds_14_structure_01_dtl_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d8ae2098	FMM_DTAB	tarekmania
 d8ae2b25	n16_w03_008_slod_children0.#bdr	viceviewervi
 d8ae34e0	n06_e01_placement_instances_long_lod_2.#map	viceviewervi
+d8ae35ce	5e6793db-7a960cc2_navmesh[224][293]	rpfpacklib
 d8ae3917	n12_w15_66	ahmed605,openrage,openvi-ce,viceviewervi
 d8ae3b5b	crb_pelican_whiteamerican_m_00_body_00+lo	openrage
 d8ae4aae	cin@air_truck_ext_p2_t03-13	ahmed605,openvi-ce,viceviewervi
@@ -83426,6 +83586,7 @@ d8da2ef4	n02_w10_13	ahmed605,openrage,openvi-ce,viceviewervi
 d8da2ef5	movspd	tarekmania
 d8da4870	s01_w06_placement_instances_med_13.#map	viceviewervi
 d8da4a12	hatvisor_fr1_002_regular_ws00_full	ahmed605,durtyfree,openvi-ce,viceviewervi
+d8da4a58	gellhornraceway_rallycrossclockwise_navmesh[199][271]	rpfpacklib
 d8da5dd7	label27	tarekmania
 d8da69d3	caddy2_interior_bounds	ahmed605,openrage,openvi-ce,viceviewervi
 d8da7342	navmesh[277][229]	ahmed605,openrage
@@ -84169,6 +84330,7 @@ d8ee8934	cti_deal/cti_deal_dcrl_gang.#mt	viceviewervi
 d8ee8954	lo_cnl_01_water_fh_rsr_01m	ahmed605,durtyfree,openvi-ce,viceviewervi
 d8ee8a56	male_pos_b_trans_p2_weed_to_p2_lighter	tarekmania
 d8ee91f9	lo_dhl_01_provsehl_01.#dr	viceviewervi
+d8ee9482	coastguard_bridge_destroyed_coverregion[256][259]	rpfpacklib
 d8ee9508	DLC_MP_LOW_F_TEETH_1_1	tarekmania
 d8ee9676	ie_bprfd_jacksonstrap_ai_main_yz	viceviewervi
 d8ee97ca	s05_w09_s08_w12/s06_w12	ahmed605
@@ -84596,6 +84758,7 @@ d8f9f399	n12_w18_slod2_children0.#bdr	viceviewervi
 d8fa025a	n05_e04_058_hd.#dr	viceviewervi
 d8fa0469	cometretro_bumr_offr_02_dangle_mount_01_hi	ahmed605,openvi-ce,viceviewervi
 d8fa193f	IE_MURDER_COUNT_3.awc | ie_murder_count_3.awc	openrage,openvi-ce
+d8fa2a7f	treasure_ship_sunk_navmesh[205][221]	rpfpacklib
 d8fa360d	bk_bk_04_fin_heli_ph_balca_destroyed_lodlights_small.#map	viceviewervi
 d8fa4247	s11_w12_047_hd.#dr	viceviewervi
 d8fa460a	updateBaseTask	tarekmania
@@ -84904,6 +85067,7 @@ d9029320	AVcamCinematicGroupCameraMetadata	tarekmania
 d902a5cb	vk_04_9	ahmed605,openrage,openvi-ce,viceviewervi
 d902a7b9	s05_w01_placement_instances_14.#map	viceviewervi
 d902a875	nb_nrb_01_shop_02a_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
+d902afde	minigame_bang4yourbuck_02_navmesh[180][230]	rpfpacklib
 d902b36c	n05_w03_66	ahmed605,openrage,openvi-ce,viceviewervi
 d902b89a	HHYY	tarekmania
 d902c824	s08_w03_019_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -84924,6 +85088,7 @@ d9037acb	n02_w14_005_slod_children3.#bdr	viceviewervi
 d9038416	CheckedScene	asm512
 d90388ca	lo_rvr_04_water_fh_rvr_02b_001	ahmed605,durtyfree,openvi-ce,viceviewervi
 d9038a06	CSC_MLM_WRHS_MNSN_CMBT_LUC.awc	openvi-ce
+d9039385	9feb19cf-2fe30e53_navmesh[203][274]	rpfpacklib
 d9039855	n12_w05_placement_instances_long_hd_13.#map	viceviewervi
 d9039ac5	nb19_lok_2_gfa_garage_lp	ahmed605,durtyfree,openvi-ce,viceviewervi
 d903a07e	ky_50_instances_long_hd_4.#map	viceviewervi
@@ -84996,6 +85161,7 @@ d905634f	char_bipedbounds_female_fullbody_non_wide	ahmed605,durtyfree,openvi-ce,
 d9056a32	Enterprise | enterprise	openrage
 d9057849	n08_w11_015_slod_children1	openrage,openvi-ce,viceviewervi
 d9057ddf	CS_Left	asm512,openrage
+d905823a	gellhornraceway_rallycrossclockwise_coverregion[201][273]	rpfpacklib
 d90585ff	s05_w01_slod2_children15	openrage,openvi-ce,viceviewervi
 d9059157	cin@mny_party_mcs1_ceo_speech_p1m2_t04-15.#ad	viceviewervi
 d9059a0c	n03_w03_058_hd.#dr	viceviewervi
@@ -85224,6 +85390,7 @@ d90c01e7	n01_w04_placement_instances_med_52.#map	viceviewervi
 d90c04d1	n13_w16_018_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d90c26b7	n14_w10_31	ahmed605,openrage,openvi-ce,viceviewervi
 d90c28d4	n19_w04_008_slod_children3	openrage,openvi-ce,viceviewervi
+d90c2c0e	gellhornraceway_fullloop_navmesh[202][266]	rpfpacklib
 d90c36ab	clothsim_fi_03_building_01_19_cloth003	openrage,openvi-ce,viceviewervi
 d90c4336	hairlob_fr1_026_curly_l09_non_sr_n_base_filler2_lod3	openrage,openvi-ce
 d90c4937	prop_am_light_track_04_head_a.#ft	viceviewervi
@@ -85801,6 +85968,7 @@ d91c0275	m25_2_int_01_vent_013	tarekmania
 d91c0347	TXM6_DNAF	tarekmania
 d91c2243	MTL_DRIVE_IG17_DIFF_REACT1.awc | mtl_drive_ig17_diff_react1.awc	openvi-ce,viceviewervi
 d91c26ae	n05_w14_slod2_children14.#bdr	viceviewervi
+d91c2b05	minigame_bang4yourbuck_03_navmesh[178][235]	rpfpacklib
 d91c2b30	core_5240	ahmed605,openrage,openvi-ce,viceviewervi
 d91c3646	gameplay@locomotion@male_generic@combat@crouching@run_slow@crossing@stance_left_wide	durtyfree,openvi-ce,viceviewervi
 d91c4992	scriptlayout/psychic_psychicintro	openvi-ce
@@ -87187,6 +87355,7 @@ d940fdda	rage::mvNodePairDef	tarekmania
 d941063b	n18_w11_003_slod_children0.#bdr	viceviewervi
 d9410aeb	hi@nb_03_0.#bn	viceviewervi
 d9411b64	fRightCoverArcAngle	asm512
+d9411b66	minigame_survivor_navmesh[270][206]	rpfpacklib
 d94124a9	TM44_BOAA	tarekmania
 d9412c50	n12_w10_placement_instances_long_hd_14	openrage,openvi-ce,viceviewervi
 d9412db9	nb_09_instances_med_lod_11	ahmed605,openrage,openvi-ce,viceviewervi
@@ -87425,6 +87594,7 @@ d947f216	ARM3_ADAB	tarekmania
 d947f326	s16_w05_10	ahmed605,openrage,openvi-ce,viceviewervi
 d947f512	core_14523	ahmed605,openrage,openvi-ce
 d9480ab4	xC65AB383CD91DF98	tarekmania
+d9480dac	minigame_bang4yourbuck_02_navmesh[179][240]	rpfpacklib
 d94813b0	xF9	tarekmania
 d94820e7	n06_w07_placement_instances_med_1.#map	viceviewervi
 d948306b	nm_25_nm_25_druglab_intact_lod	openrage,openvi-ce,viceviewervi
@@ -88120,6 +88290,7 @@ d95aa6e8	pickuptuning	viceviewervi
 d95aa7fd	ss_27_build_05_pipes01.#dr	viceviewervi
 d95aaa2f	s01_e04_042_a_hd.#dr	viceviewervi
 d95ab625	tw2_10_cnv_1_gf_rt_mdnlc_01.#dr	viceviewervi
+d95abcf4	minigame_bang4yourbuck_01_navmesh[189][236]	rpfpacklib
 d95abfaf	story000_15638	ahmed605,openrage,openvi-ce
 d95ac246	reaction_impartial_var_04	tarekmania
 d95ac883	SCRIPTED_SCANNER_REPORT_ASS_MULTI_01	tarekmania
@@ -89532,6 +89703,7 @@ d97f8726	ma_mar_04_97.#bn	viceviewervi
 d97f8848	ky_35_ky_35_player_completed_roof.#map	viceviewervi
 d97f92c1	s08_w06_placement_instances_long_14	openrage,openvi-ce,viceviewervi
 d97fa4c2	s07_w11_013_slod_children0	openrage,openvi-ce,viceviewervi
+d97fa5ba	4b25429c-2dc8276b_coverregion[212][309]	rpfpacklib
 d97fab3a	tw3_08_instances_long_lod_1.#map	viceviewervi
 d97fb054	s14_w11_placement_slod_med_0.#map	viceviewervi
 d97fb2de	head_fo1_asi_003_y_full+lo	openrage
@@ -89600,6 +89772,7 @@ d98173ab	sb_41_restaurant_shell_b	ahmed605,durtyfree,openvi-ce,viceviewervi
 d9817662	n09_w06_064_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 d981861b	ss_44_instances_med_0	ahmed605,openrage,openvi-ce,viceviewervi
 d9818786	clothsim_tw10_11e_dodgems_01_cloth005.#sm	viceviewervi
+d9818afc	hollowearth_05_sinkhole_after_coverregion[218][275]	rpfpacklib
 d9818c6e	DLC_MP_GR_M_SPECIAL_2_15	tarekmania
 d98190cb	DrawListID	tarekmania
 d981ac8e	n13_e01_006_slod_children3.#bdr	viceviewervi
@@ -90208,6 +90381,7 @@ d990f12a	nme_away_dance_a_03_v2_coconutdrink	tarekmania
 d990f178	head_fr1_afr_033_m_full+hi	openrage
 d990f6ca	dn28_off1b_main_02_flr_cover01	ahmed605,durtyfree,openvi-ce,viceviewervi
 d990fc34	clothsim_prop_am_flag_shoreline_market_01a001	openrage,openvi-ce
+d990ff75	minigame_bang4yourbuck_01_navmesh[175][230]	rpfpacklib
 d99101ff	int_pot_2_gfa_bespoke_e	ahmed605,openrage,openvi-ce,viceviewervi
 d99107e0	AVMetricAUD_TRACK_TAGGED	tarekmania
 d9910e38	impexp_int_l1	tarekmania
@@ -90420,6 +90594,7 @@ d996832c	dn_rail_metror_dn_track01_b_slod_children.#dd	viceviewervi
 d99683b8	s16_w09_011_slod_children3.#bdr	viceviewervi
 d99692b7	n04_w16_060_hd.#dr	viceviewervi
 d996ac2b	n01_w19_022_hd.#dr	viceviewervi
+d996d922	b07b2d25-b27be78f_navmesh[213][309]	rpfpacklib
 d996d964	prf_tipdol_group_rridg	viceviewervi
 d9970273	ss_rail_metroa_track13_railings.#dr	viceviewervi
 d99705a5	occ_regions_9_293	openvi-ce,viceviewervi
@@ -90793,6 +90968,7 @@ d9a09284	tw10_05b_b_slod_children14.#bdr	viceviewervi
 d9a0a3cb	MinBreathStateChangeLowToHighFromExhausted	tarekmania
 d9a0a4cf	s02_w01_38.#bn	viceviewervi
 d9a0ac15	sb01c_apt1b_room_elevator_lobby_1_lp	ahmed605,durtyfree,openvi-ce,viceviewervi
+d9a0b30d	minigame_bang4yourbuck_01_navmesh[188][238]	rpfpacklib
 d9a0ba41	lo_int1_03_slod1_children8	openrage,openvi-ce,viceviewervi
 d9a0bc44	n02_w08_placement_instances_med_36.#map	viceviewervi
 d9a0c168	mega_male_type@body_type@tall@standing@idle_var02	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -91767,6 +91943,7 @@ d9bae377	ambient@scenarios@sit@ledge@smoke@drunk@female_a@average@stand_enter_wi
 d9bae8b4	OctantsPointer	tarekmania
 d9bae969	nb_03_slod1_children0.#bdr	viceviewervi
 d9baec34	caliper_4pot_002_hi	ahmed605,openvi-ce,viceviewervi
+d9baed06	logging_site_drug_trip_coverregion[244][309]	rpfpacklib
 d9baf11c	s16_w04_010_slod_children.#dd	viceviewervi
 d9bb05cb	gameplay@locomotion@male_generic@emotion@standing@scared@walk@variations@var06	durtyfree,openrage,openvi-ce,viceviewervi
 d9bb084f	ANT_SEARCH_VENDORS_ALT.awc	openvi-ce
@@ -91970,6 +92147,7 @@ d9c0d7c3	hi@n13_w11_13	openrage,openvi-ce,viceviewervi
 d9c0d909	s09_w07_placement_instances_long_3	openrage,openvi-ce,viceviewervi
 d9c0dcbe	gameplay@vehicles@bicycle@in_seat@mountain@default@front@normal@standing@cruise@ready@stance_left	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 d9c0e72e	gameplay@vehicles@motorbike@jack@dirt_bike@default@front@normal@left@alive@moving@mid.#cd	viceviewervi
+d9c0eb77	gellhornraceway_alternateloop_navmesh[200][266]	rpfpacklib
 d9c0f3d5	x5DA3A8DE8CB6226F	tarekmania
 d9c0f5db	hatcapcasual_mr1_008_regular_ws00_full.#dr	viceviewervi
 d9c0f80a	cin@bil_motel_int_p1_0f0a1_pr1_t02_x3-4	ahmed605,openvi-ce,viceviewervi
@@ -91990,6 +92168,7 @@ d9c15c27	n08_e04_003_slod_children3	openrage,openvi-ce,viceviewervi
 d9c16fe6	dn_rail_track_09_a_slod_children0	openrage,openvi-ce,viceviewervi
 d9c17e1e	cin@csc_stu_intro_int_p1_t06-18	ahmed605,openvi-ce,viceviewervi
 d9c17f08	bison4_tb_acc_offr_04_bar_xsml_mnt_x2_mid.#ft	viceviewervi
+d9c18054	minigame_bang4yourbuck_02_navmesh[191][242]	rpfpacklib
 d9c189e0	nb_lel_01_hotelbuilding_04_03_cloth.#dr	viceviewervi
 d9c19439	vanessa	openrage
 d9c194b3	s17_w05_32	ahmed605,openrage,openvi-ce,viceviewervi
@@ -92148,6 +92327,7 @@ d9c5dd63	lo_rcy_01_am_e_irrigationsystem_smallpipes_lod_cln	ahmed605,durtyfree,o
 d9c5fa8e	sandking_4dr_tb_acc_offr_09.#ft	viceviewervi
 d9c60306	minmaxheight/tile_19_40	openvi-ce
 d9c60343	gameplay@locomotion@male_type@personality@defuser@core@back_away_slow@stance_neutral	ahmed605,durtyfree,openvi-ce,viceviewervi
+d9c60475	a2a90ba7-6ce9a6d8_coverregion[204][274]	rpfpacklib
 d9c60e24	navmesh[223][188]	ahmed605,openrage
 d9c61a17	s15_w10_016_slod_children1.#bdr	viceviewervi
 d9c61a35	tvinfo_snds_convlist.#mt	viceviewervi
@@ -92176,6 +92356,7 @@ d9c68e67	m24_2_int_03_wall_light_proxy_01	tarekmania
 d9c6903b	MTL_PAIN_ROOF_SHOUT.awc | mtl_pain_roof_shout.awc	openvi-ce,viceviewervi
 d9c69b14	s07_w12_13.#bn	viceviewervi
 d9c6b094	IE_HAUFW_V1_CALLOUT3_J.awc	openvi-ce
+d9c6b333	nm05b_pre_nicole_navmesh[253][269]	rpfpacklib
 d9c6b48f	scripted@switch_scenes@story000@sws_compou@ig1_car_theft_ring.#cd	viceviewervi
 d9c6b4a7	gellhornraceway_fullloop_occ_region_n119_29_v0	openvi-ce,viceviewervi
 d9c6ba85	ie_eland/enemyleave_kf	openvi-ce
@@ -92770,6 +92951,7 @@ d9d65ef0	sb07_apt_1_f4_foyer_2_shl.#dr	viceviewervi
 d9d67549	x8D9DF6ECA8768583	tarekmania
 d9d67b86	CPropManagementHelper::DisposeOfProp	tarekmania
 d9d67c25	nb_03_12.#bn	viceviewervi
+d9d67ee7	minigame_bang4yourbuck_01_navmesh[189][243]	rpfpacklib
 d9d68548	nm_07_slod_children.#dd	viceviewervi
 d9d68a05	VR_PFR_TOP_THREE_L.awc | vr_pfr_top_three_l.awc	openvi-ce,viceviewervi
 d9d68a79	core_1860	ahmed605,openrage,openvi-ce
@@ -93536,6 +93718,7 @@ d9ea5422	tw4_30_str_slod_children27	openrage,openvi-ce,viceviewervi
 d9ea54f8	DANSE_TA_VIE.awc | danse_ta_vie.awc	ahmed605,openrage,openvi-ce,viceviewervi
 d9ea6cb8	bk_04_water_slod2_children	ahmed605,openrage,openvi-ce,viceviewervi
 d9ea7352	s01_w09_016_hd.#dr	viceviewervi
+d9ea7489	treasure_ship_tilted_coverregion[205][221]	rpfpacklib
 d9ea75d6	s03_e05_22.#bn	viceviewervi
 d9ea7d04	CSC_MOM_FLIP_IG4_PULL2.awc	openvi-ce
 d9ea8248	collision_tw10_01_build_04_01_cloth	openrage,openvi-ce
@@ -94768,6 +94951,7 @@ da0d012a	InteractionThreshold	openrage
 da0d0faa	gameplay@locomotion@male_type@hotel_population@security_guard@var_01@normal@standing	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 da0d14ad	sn_30b_instances_long_lod_6.#map	viceviewervi
 da0d168b	s05_w13_48	ahmed605,openrage,openvi-ce,viceviewervi
+da0d207e	gellhornraceway_fullloop_navmesh[205][272]	rpfpacklib
 da0d242a	n10_w03_materiallistfile.#mt	viceviewervi
 da0d2e34	s11_w04_021_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 da0d34a8	pose_d_trans_pose_a_blamadon	tarekmania
@@ -95454,6 +95638,7 @@ da201469	LowExhaustLoop	tarekmania
 da201be5	gameplay@vehicles@car@exit@swamp_truck@default@front_right@normal@onboard	ahmed605,durtyfree,openvi-ce,viceviewervi
 da201c2e	nb_15_slod1_30_3032_4503.#map	viceviewervi
 da2020d1	s08_w11_015_slod_children2	openrage,openvi-ce,viceviewervi
+da20224d	hollowearth_01_before_navmesh[218][275]	rpfpacklib
 da2022c9	prop_am_inflatable_flamingo_01a_batchlod.#dr	viceviewervi
 da202b5a	tw7_04_boat_hangar_02	ahmed605,durtyfree,openvi-ce,viceviewervi
 da202e88	F3.awc | f3.awc	ahmed605,openrage,openvi-ce,viceviewervi
@@ -95546,6 +95731,7 @@ da226bb8	s02_w12_007_slod_children3	openrage,openvi-ce,viceviewervi
 da227442	nm_04_event_bar_01_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
 da22793b	INT_PROLO_GUARD_ILO2_POS.awc | int_prolo_guard_ilo2_pos.awc	openrage,openvi-ce
 da228bb4	hc_cs_cordite_brown_head_mr1_afr_000_m_eyes+hi	openrage
+da22968a	penthousemissile1_coverregion[255][247]	rpfpacklib
 da2296c1	int_grg_4_gfa_bespoke_e	ahmed605,openrage,openvi-ce,viceviewervi
 da22a149	dn28_off1b_Room_Cons_details04_cloth_03 | dn28_off1b_room_cons_details04_cloth_03	ahmed605,durtyfree,openvi-ce,viceviewervi
 da22a6be	s14_w13_placement_instances_med_20.#map	viceviewervi
@@ -96833,6 +97019,7 @@ da458452	INT_PRISO_D_KNOCK_OUT.awc	openvi-ce
 da4588d0	tw10_08e_ffd_1_bpassage_area_decals	ahmed605,durtyfree,openvi-ce,viceviewervi
 da458ac7	n16_w07_placement_instances_7.#map	viceviewervi
 da458e8d	am_ld_icons_metadata	ahmed605,viceviewervi
+da4596ae	gellhornraceway_alternateloop_navmesh[202][270]	rpfpacklib
 da4596b9	veh_ps_riot_grime_medium02.#mt	viceviewervi
 da459ac2	occ_regions_7_246.#mt	viceviewervi
 da45a2d5	n08_w07_placement_instances_med_56	openrage,openvi-ce,viceviewervi
@@ -97025,6 +97212,7 @@ da4b85ff	gameplay@locomotion@female_generic@normal@crouching@run_stop@pa@stance_
 da4b9270	kidnp_kidnapper1_ai_main_df.awc	openvi-ce,viceviewervi
 da4b98c0	fi_03_18	ahmed605,openrage,openvi-ce,viceviewervi
 da4ba745	n04_w15_placement_instances_5	openrage,openvi-ce,viceviewervi
+da4ba7de	vr_session_bayview_avenue_int_hse_5_navmesh[203][256]	rpfpacklib
 da4bba87	tw2_18_instances_long_lod_2.#map	viceviewervi
 da4bc717	CPacketSoundNitrousActive	tarekmania
 da4bc726	ss_45_hd_2_47_60.#map	viceviewervi
@@ -97116,6 +97304,7 @@ da4dd88a	navmesh[199][245]	ahmed605,openrage
 da4dd9de	80.awc	ahmed605,openrage,openvi-ce,viceviewervi
 da4dded8	DLC_MP_X22_F_JBIB_3_12	tarekmania
 da4de8d7	bus2_dmg_windscreen_lf_mid	ahmed605,openvi-ce,viceviewervi
+da4defdf	minigame_bang4yourbuck_01_navmesh[181][244]	rpfpacklib
 da4deff5	nm_04_strm_0.#typ	viceviewervi
 da4df34e	s16_w11_009_lod	durtyfree
 da4e00a5	le_screen_cctv_no_input_4x3_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -97908,6 +98097,7 @@ da621b9b	mint_picture_frame_02g.#dr	viceviewervi
 da621c8e	lie_to_me	viceviewervi
 da622099	int_prolo_mcs4_interview	ahmed605,openrage,openvi-ce,viceviewervi
 da623366	map/environment/island_01/lo_lowlands/tw3/tw3_metadata	ahmed605
+da6239b3	gellhornraceway_rallycrossclockwise_coverregion[202][270]	rpfpacklib
 da623b6e	n04_e07_005_slod_children0.#bdr	viceviewervi
 da623df0	ss68_mod1b_front_area	ahmed605,durtyfree,openvi-ce,viceviewervi
 da62480d	dn_05b_interior_int_del_1_gfa_bespoke_milo__distlodlights	openvi-ce,viceviewervi
@@ -98244,6 +98434,7 @@ da6befea	LURIN_BKAA	tarekmania
 da6bf5e1	lo_rcy_fw_02_block_b_slod_children1	openrage,openvi-ce,viceviewervi
 da6bf935	s02_w12_90	ahmed605,openrage,openvi-ce,viceviewervi
 da6bfdc7	MTL_DRIVE_CW_NOENTRY_VEH.awc | mtl_drive_cw_noentry_veh.awc	openrage,openvi-ce,viceviewervi
+da6c0fc4	gellhornraceway_fullloop_coverregion[203][271]	rpfpacklib
 da6c11b0	sb_30_sb_30_pier_e_gate_open_lod	openvi-ce,viceviewervi
 da6c1331	_REMOVE_WARNING_MESSAGE_LIST_ITEMS	tarekmania
 da6c1451	RelativeHeadingWhenSeatShuffling	lynxnathan,tarekmania
@@ -98649,6 +98840,7 @@ da776ee2	ambient@scenarios@lying@ground@onright@female_a@average@react_look@acti
 da777b06	collemed4_4_dis_2b_l	viceviewervi
 da777ca9	n12_w02_placement_instances_long_lod_4	openrage,openvi-ce,viceviewervi
 da778002	fi_01_building_02_dtl	ahmed605,durtyfree,openvi-ce,viceviewervi
+da7782f0	75a4d22e-6ce9a6d8_navmesh[202][274]	rpfpacklib
 da7783cf	bk04_aptf1b_pv_new_tv_niche	ahmed605,durtyfree,openvi-ce,viceviewervi
 da778903	int_man_7_kithen_top_03.#dr	viceviewervi
 da778fa1	s09_w11_005_slod_children1.#bdr	viceviewervi
@@ -99162,6 +99354,7 @@ da846f44	tw2_01_tank_water_09_scum_01_slod	ahmed605,openvi-ce,viceviewervi
 da847736	tr_frt_02_tl_container_closed_slod.#map	viceviewervi
 da847b8d	1517641692	openrage,openvi-ce,viceviewervi
 da847ca9	s01_e01_placement_instances_14.#map	viceviewervi
+da8483b4	minigame_bang4yourbuck_02_coverregion[180][239]	rpfpacklib
 da8487e5	hi@ma_mar_02_7	openrage,openvi-ce,viceviewervi
 da84892f	n16_w04_012_slod_children2	openrage,openvi-ce,viceviewervi
 da8489b0	AVGMutex_AreadyLockedAcquireInterface	tarekmania
@@ -101240,6 +101433,7 @@ dabcd39f	s11_w06_43.#bn	viceviewervi
 dabcd829	bk_04_68	ahmed605,openrage,openvi-ce,viceviewervi
 dabcd91e	css_mmghh_mangrove_ai_main_mo	viceviewervi
 dabce3c5	bk_03_slod_children25	openrage,openvi-ce,viceviewervi
+dabce55b	traincarriages_racemode_coverregion[228][315]	rpfpacklib
 dabce6f3	s01_e04_placement_instances_long_hd_3.#map	viceviewervi
 dabcebf9	ap_11_21	ahmed605,openrage,openvi-ce,viceviewervi
 dabcf77c	s01_w04_placement_instances_8	openrage,openvi-ce,viceviewervi
@@ -101303,6 +101497,7 @@ dabe88ca	nb_lel_01_22.#bn	viceviewervi
 dabe8901	UsePropFromEnvironment	lynxnathan,tarekmania
 dabe895d	ambient@scenarios@lying@ground@onleft@read@male_a@average@stand_exit	ahmed605,durtyfree,openvi-ce,viceviewervi
 dabe8bd6	ma_sqr_rails_14_slod_children.#dd	viceviewervi
+dabe916a	gun_nut_house_key_lento_south_coverregion[234][205]	rpfpacklib
 dabe9385	burrito_dmg_bonnet_05_hi.#ft	viceviewervi
 dabe9421	nm_06e_instances_med_lod_1	ahmed605,openrage,openvi-ce,viceviewervi
 dabe97c1	n10_e01_73.#bn	viceviewervi
@@ -102008,6 +102203,7 @@ dad13b60	n08_e03_23.#bn	viceviewervi
 dad13bfe	hi@nm_15_1.#bn	viceviewervi
 dad13c82	nm_19_fightclub_details.#dr	viceviewervi
 dad13ca5	hi@ds_23_3	openrage,openvi-ce,viceviewervi
+dad145b4	minigame_bang4yourbuck_03_navmesh[179][236]	rpfpacklib
 dad1531a	clipsetData	openrage
 dad15a1a	ANIML_ESAE	tarekmania
 dad1651a	ec_snapmatic_storagetag.#dr	viceviewervi
@@ -102216,6 +102412,7 @@ dad64efe	FAMF_BWAA	tarekmania
 dad65cef	s12_w14_placement_instances_3	openrage,openvi-ce,viceviewervi
 dad665ae	s05_w11_slod2_children9.#bdr	viceviewervi
 dad668b2	fh_shl05_fast_food_clerk_2	openrage
+dad66940	mudclubraceway_mxraceeventactive_navmesh[223][293]	rpfpacklib
 dad66bb9	occ_regions_5_183	openvi-ce,viceviewervi
 dad6865f	americas/props/roadside/am_utilities	ahmed605
 dad686d3	s14_w06_015_hd.#dr	viceviewervi
@@ -102607,6 +102804,7 @@ dae0716b	t5:K	tarekmania
 dae075cb	nb_01d_lod_22_537_707	openvi-ce,viceviewervi
 dae07602	cs_rocky_chavez_head_mr1_asi_000_m_full.#fc	viceviewervi
 dae0777d	n06_e06_28.#bn	viceviewervi
+dae089d0	a6f0aa3a-d04058f6_coverregion[222][292]	rpfpacklib
 dae08b21	lo_orc_03_instances_long_lod_33.#map	viceviewervi
 dae08c5b	s01_e05_40.#bn	viceviewervi
 dae093a9	ds_13_ds_13_terraceop1_instances_med_0.#map	viceviewervi
@@ -102661,6 +102859,7 @@ dae1a3cb	ANIML_GEAO	tarekmania
 dae1a575	ambient@scenarios@stand@hose@lawn@male_a@average@stand_enter_withprop.#cd	viceviewervi
 dae1adb9	Prop_AM_Light_Floor_Palm_Lamp_01a | prop_am_light_floor_palm_lamp_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 dae1b006	AudioRemoveFromProjectMenu_Click	tarekmania
+dae1b32d	b7fcdb72-3aa03008_navmesh[232][293]	rpfpacklib
 dae1b7f3	s07_w15_005_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 dae1c1bb	AddN_ChildWeight	tarekmania
 dae1c4a4	lo_spl_04_hd_4_200_300	openvi-ce,viceviewervi
@@ -103247,6 +103446,7 @@ daf1ec01	n15_w14_placement_instances_med_hd_0.#map	viceviewervi
 daf1f03f	IG_MartinMadrazo_02	tarekmania
 daf1f2e8	s15_w06_038_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 daf1f474	gameplay@vehicles@boat@in_seat@coast_guard@default@rear_left@normal@reactions@shunt@longgun_interior_left_handed.#cd	viceviewervi
+daf1fba0	minigame_bang4yourbuck_03_navmesh[182][237]	rpfpacklib
 daf20770	DLC_MP_ARENA_M_JBIB_11_2	tarekmania
 daf209bd	lo_lkl_04_sphangar_dtl.#dr	viceviewervi
 daf20b84	cin@css_surcrd_mcs1_reveal_p2_t05-2	ahmed605,openvi-ce,viceviewervi
@@ -103684,6 +103884,7 @@ dafd9610	EAHSvXCJsCZBiSJHCjXlTMehzB6oUHL	tarekmania
 dafd971a	dn_24_build01b_shops_c	ahmed605,openvi-ce,viceviewervi
 dafda4e6	emperor_bumr_01_hi	ahmed605,openvi-ce,viceviewervi
 dafdaa49	gameplay@ai_combat@gang_m@shortarm@zero_int@standing@aim@idle@stance_lw	ahmed605,durtyfree,openvi-ce,viceviewervi
+dafdace5	minigame_bang4yourbuck_03_navmesh[191][235]	rpfpacklib
 dafdb3e4	ma_ssf_03_instances_long_15	ahmed605,openrage,openvi-ce,viceviewervi
 dafdc72d	id_30_12	ahmed605,openrage,openvi-ce,viceviewervi
 dafdd2ed	b_sscr_1_branding_street_02.#dr	viceviewervi
@@ -103796,6 +103997,7 @@ db003891	tCPED_RESET_FLAG_DisableSteeringAroundNavMeshEdges	tarekmania
 db005a0a	uso	tarekmania
 db005af3	n08_e03_001_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 db005bc2	hi@id_11b_2	openrage,openvi-ce,viceviewervi
+db005ca6	cti_deal_crsc_burnt_navmesh[251][264]	rpfpacklib
 db0067fa	_stingertt_modkit	tarekmania
 db0075a1	s03_w05_052_hd.#dr	viceviewervi
 db00794f	AttackerOriginOffset	asm512
@@ -104964,6 +105166,7 @@ db200f39	n07_w14_slod2_children0.#bdr	viceviewervi
 db2010b4	2752562177.#mt	viceviewervi
 db2017bc	lo_fts_05_instances_med_0	ahmed605,openrage,openvi-ce,viceviewervi
 db201bb0	tr_mari_01_14.#bn	viceviewervi
+db201c35	minigame_twinstick_01_navmesh[269][205]	rpfpacklib
 db201d03	s05_w04_slod2_children10	openrage,openvi-ce,viceviewervi
 db201faf	head_mr1_afr_071_m_full+hi	openrage
 db20202e	s08_w10_placement_instances_med_25	openrage,openvi-ce,viceviewervi
@@ -105681,6 +105884,7 @@ db3364fe	IT_Give	openrage
 db3365bc	ap05_str_1_gfa_sr1_shl.#dr	viceviewervi
 db33688a	n12_w04_49	ahmed605,openrage,openvi-ce,viceviewervi
 db336994	AIR_GANG_IG6_SIT2.awc | air_gang_ig6_sit2.awc	openrage,openvi-ce
+db336d4b	beach_party_sml_03_navmesh[203][286]	rpfpacklib
 db336dd6	DLC_MP_LTS_M_HAND_3_18	tarekmania
 db337097	cin@csc_eco_final_ext_p2_t03-9	ahmed605,openvi-ce,viceviewervi
 db3381a8	PedScheduleSets	asm512
@@ -108201,6 +108405,7 @@ db760568	ss_09_slod_children16	openrage,openvi-ce,viceviewervi
 db761072	FLOW_S000_AUNTTHANKS2_PFR.awc | flow_s000_auntthanks2_pfr.awc	openvi-ce,viceviewervi
 db7624d7	tw7_11_instances_med_hd_1	ahmed605,openrage,openvi-ce,viceviewervi
 db762747	DepthInInterpSlow	asm512
+db76427c	minigame_bang4yourbuck_03_navmesh[182][230]	rpfpacklib
 db764a25	Donk	tarekmania
 db765096	bison_tb_acc_offr_09_light_spot_mnt_x2	ahmed605,durtyfree,openvi-ce,viceviewervi
 db76648f	id19_whs_1_gf_toil_1_lp.#dr	viceviewervi
@@ -109461,6 +109666,7 @@ db9a81a2	s07_w01_slod2_children2	openrage,openvi-ce,viceviewervi
 db9a876c	s01_e04_placement_instances_74.#map	viceviewervi
 db9a994f	DirectionCondition	asm512
 db9a9983	lo_slv_02_es_look	ahmed605,durtyfree,openvi-ce,viceviewervi
+db9aa9b8	minigame_bang4yourbuck_03_navmesh[182][241]	rpfpacklib
 db9aaad4	nb_48_vfx_waterfall_03_slod_children.#dd	viceviewervi
 db9ab27d	LEM2_DUAJ	tarekmania
 db9ab986	int_grg_8_gfa_bespoke_f22	ahmed605,openrage,openvi-ce
@@ -110169,6 +110375,7 @@ dbadcefd	navmesh[271][243]	ahmed605,openrage
 dbadd302	IsPelt	asm512
 dbade0bd	s04_e03_placement_slod1_5_1001_1501	openvi-ce,viceviewervi
 dbade367	tw10_05e_slod_children36.#bdr	viceviewervi
+dbade4b9	ad38c213-263c75b7_coverregion[254][269]	rpfpacklib
 dbadea66	s02_w01_placement_instances_med_32.#map	viceviewervi
 dbadf2f2	n09_w11_placement_instances_med_7	openrage,openvi-ce,viceviewervi
 dbadf551	cin@coa_raid_ext1_p2_t05-4	ahmed605,openvi-ce,viceviewervi
@@ -111191,6 +111398,7 @@ dbc9e927	prefab_am_const_excav_01b_batch_slod.#dr	viceviewervi
 dbc9f39c	PBZB_ARBB	tarekmania
 dbca01d9	tCPED_RESET_FLAG_TaskUseKinematicPhysics	tarekmania
 dbca055a	FAM1_ASAC	tarekmania
+dbca05dc	minigame_twinstick_02_navmesh[264][207]	rpfpacklib
 dbca11fa	head_mo1_mea_002_m_full_lod.#fid	viceviewervi
 dbca17f0	gameplay@vehicles@car@in_seat@van_passenger@default@rear_right_1@normal@shuffles@to_rear_right_2	ahmed605,durtyfree,openvi-ce,viceviewervi
 dbca31b0	fh_shl_03_26	ahmed605,openrage,openvi-ce,viceviewervi
@@ -111632,6 +111840,7 @@ dbd5e9c5	dn_25_slod1_22_1158_1662	openvi-ce,viceviewervi
 dbd5fa71	prop_am_chiller_retail_02b_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
 dbd5fb75	tw5_03_house_b_right009_dtl.#dr	viceviewervi
 dbd603ac	s01_w14_placement_instances_med_23.#map	viceviewervi
+dbd608c1	8b024a42-3cae055a_coverregion[202][274]	rpfpacklib
 dbd615dc	ky_29b_slod1_15_286_416	openvi-ce,viceviewervi
 dbd61ef2	n06_e03_33.#bn	viceviewervi
 dbd62319	ma_sqr_03_scopesilo_dtl.#dr	viceviewervi
@@ -112294,6 +112503,7 @@ dbe7f94d	clothsim_tw2_13_buildc_02_1_cloth.#sm	viceviewervi
 dbe806c7	s14_w10_010_hd.#dr	viceviewervi
 dbe80ce0	yakuruna_dmg_window_quarter_rr1_mid	ahmed605,openvi-ce,viceviewervi
 dbe8134e	s03_w17_002_slod_children.#dd	viceviewervi
+dbe81745	minigame_survivor_navmesh[272][206]	rpfpacklib
 dbe81b29	wschodniego	tarekmania
 dbe8203a	vfxAirDebrisInfos	asm512
 dbe829f4	nb_cnl_01_water_nb_glf_01a_028.#dr	viceviewervi
@@ -112446,6 +112656,7 @@ dbebde6f	nb_01_plot13_bldg_dtl.#dr	viceviewervi
 dbebdf64	DLC_MP_SUM_M_TORSO_5_7	tarekmania
 dbebe1a4	s10_w16_placement_instances_long_1	openrage,openvi-ce,viceviewervi
 dbebe25f	PRO_FJAD	tarekmania
+dbebe39a	1ad26a8d-6ce9a6d8_navmesh[203][275]	rpfpacklib
 dbebe42e	s03_w15_008_slod_children0.#bdr	viceviewervi
 dbebf193	nm_32_instances_9	ahmed605,openrage,openvi-ce,viceviewervi
 dbebf499	DLC_MP_APA_M_JBIB_11_0	tarekmania
@@ -113280,6 +113491,7 @@ dc01ea33	bien	tarekmania
 dc01ea57	ma_mar_03_hd_22_50_64.#map	viceviewervi
 dc01f0db	xA0FDCB82	tarekmania
 dc01f33e	nb_02_134.#bn	viceviewervi
+dc01fa83	gellhornraceway_intermediateloop_coverregion[206][272]	rpfpacklib
 dc01fd5f	CI_UP_BAREIN_V1_TALK_JA_J.awc	openvi-ce
 dc01ff60	sn_13_trailer_16_int_dtl.#dr	viceviewervi
 dc0206b0	n02_w13_placement_instances_med_60.#map	viceviewervi
@@ -114287,6 +114499,7 @@ dc1d3800	sn35_mod2b_main_Banner03 | sn35_mod2b_main_banner03	ahmed605,durtyfree,
 dc1d4310	adam_sidemix_sync_a_14_bottle	tarekmania
 dc1d50f8	n08_w16_placement_instances_2	openrage,openvi-ce,viceviewervi
 dc1d64a6	ap_02g_slod1_children10	openrage,openvi-ce,viceviewervi
+dc1d698d	tr_abi_18_stealhelis_airbase_dressing_navmesh[199][201]	rpfpacklib
 dc1d6c73	n14_w02_placement_instances_med_18.#map	viceviewervi
 dc1d76b8	ba_rig_dj_01_lights_01_b	tarekmania
 dc1d8336	n06_w12_051_hd.#dr	viceviewervi
@@ -114578,6 +114791,7 @@ dc26972d	tw4_08_str_slod_children.#dd	viceviewervi
 dc269bfa	LiftingVehicle	asm512
 dc26a1cb	SKEL_R_CFin_00	tarekmania
 dc26c913	s07_w09_slod2_children6.#bdr	viceviewervi
+dc26cfd8	minigame_survivor_navmesh[274][202]	rpfpacklib
 dc26e213	fh_shl_05_instances_44	ahmed605,openrage,openvi-ce,viceviewervi
 dc26e78a	n12_w11_004_slod_children2.#bdr	viceviewervi
 dc26ecae	s04_w01_002_slod_children3.#bdr	viceviewervi
@@ -114755,6 +114969,7 @@ dc2b659c	ma_sps_04_instances_long_hd_7.#map	viceviewervi
 dc2b6c2f	nb_lel_02_slod_children117	openrage,openvi-ce,viceviewervi
 dc2b8426	CFlockTuning	asm512
 dc2b8bd0	fh_shl_05_16.#bn	viceviewervi
+dc2b91e3	vr_session_cassia_street_int_hse_8_coverregion[204][256]	rpfpacklib
 dc2baaf9	core_15002	ahmed605,openrage,openvi-ce,viceviewervi
 dc2bac97	n09_w17_45	ahmed605,openrage,openvi-ce,viceviewervi
 dc2bb2a7	gameplay@vehicles@motorbike@exit@dirt_bike@default@front@normal@left@moving@no_door.#cd	viceviewervi
@@ -115076,6 +115291,7 @@ dc33e387	int_grg_5_gfa_bespoke_f19	ahmed605,openrage,openvi-ce
 dc33e887	prop_am_oven_convection_01a_batchlod.#dr	viceviewervi
 dc33f083	haireartuck_mr1_001_straight_l06_non_sr_p_base	ahmed605,openrage,openvi-ce
 dc34037b	n08_w16_26.#bn	viceviewervi
+dc34099e	collectiblesetscompleted	save-garage
 dc3410a6	prop_am_com_cash_bundle_bagged_01d	ahmed605,durtyfree,openvi-ce,viceviewervi
 dc341424	n04_w03_05_waterveg.#dr	viceviewervi
 dc341722	s10_w12_012_slod_children0	openrage,openvi-ce,viceviewervi
@@ -115377,6 +115593,7 @@ dc3c7aaa	gameplay@combat@generic@normal@stand@suppressive_2h@bullpup@sweep	ahmed
 dc3c972b	iO89Tm	tarekmania
 dc3ca08b	EXEC1_Exit_Office_In_Heli_Scene	tarekmania
 dc3ca68e	n05_w10_056_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
+dc3ca78b	vi_14_ferry_active_coverregion[261][256]	rpfpacklib
 dc3cbaac	lo_rvr_03_water_lo_rvr_03a_015_slod_children.#dd	viceviewervi
 dc3ccafb	ma_sfm_road_cs_bridge_02_metb_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 dc3cce5c	DLC_MP_ARENA_F_FEET_8_7	tarekmania
@@ -115569,6 +115786,7 @@ dc41ee95	tw7_cable_tw7_occl_splines_tw7_18	ahmed605,durtyfree,openvi-ce,viceview
 dc41f05d	collectiveBoneId	asm512
 dc41fb52	x74E0BC0A	tarekmania
 dc41ff42	tw10_11d_instances_med_hd_3	ahmed605,openrage,openvi-ce,viceviewervi
+dc420420	1831fb2b-3d62b574_coverregion[251][268]	rpfpacklib
 dc420cab	n14_e02_013_slod_children0	openrage,openvi-ce,viceviewervi
 dc421d06	PerformOnProp	asm512
 dc423859	n06_w12_31	ahmed605,openrage,openvi-ce,viceviewervi
@@ -116767,6 +116985,7 @@ dc619a7b	lo_orc_03_27	ahmed605,openrage,openvi-ce,viceviewervi
 dc61b830	navmesh[208][192]	ahmed605,openrage
 dc61c2d1	s03_e01_placement_instances_med_61.#map	viceviewervi
 dc61c584	prop_am_door_comind_08a_r_batchlod.#dr	viceviewervi
+dc61cfce	9feb19cf-6ce9a6d8_navmesh[202][275]	rpfpacklib
 dc61d847	n08_w20_058_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 dc61e033	CSB_BallasOG	tarekmania
 dc61e094	int_trl_3_gfa_trailerext_floor.#dr	viceviewervi
@@ -117166,6 +117385,7 @@ dc6c73b5	anim/ingame/ambient/scenarios/clip_shared.rpf	viceviewervi
 dc6c7b70	yosemite1500_tb_acc_offr_03a	ahmed605,durtyfree,openvi-ce
 dc6c7cc2	VertexNormals	tarekmania
 dc6c895e	mint_widget_inv_u_jacket	ahmed605,durtyfree,openvi-ce,viceviewervi
+dc6c8b82	8c2946b6-747a2a7_coverregion[253][268]	rpfpacklib
 dc6c9333	s03_w03_19.#bn	viceviewervi
 dc6c9769	x102D125411A7B6E6	tarekmania
 dc6c987c	occ_regions_2_252.#mt	viceviewervi
@@ -118724,6 +118944,7 @@ dc95462f	minimap_n04w07_3d01_buildings_ind37.#bdr	viceviewervi
 dc954c56	VertMultStartPosition	openrage
 dc9558b7	FAM1_HKAA	tarekmania
 dc955970	x33A8F7F7D5F7F33C	tarekmania
+dc956e1b	minigame_bang4yourbuck_02_navmesh[192][233]	rpfpacklib
 dc956fc9	s02_w12_042_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 dc957181	s06_w06_placement_instances_med_32	openrage,openvi-ce,viceviewervi
 dc957243	az_music_venice_31	tarekmania
@@ -119841,6 +120062,7 @@ dcb384b8	s12_w17_31	ahmed605,openrage,openvi-ce,viceviewervi
 dcb386d0	head_fr1_cau_105_m_full+lo	openrage
 dcb39654	DLC_MP_H3_M_PHEAD_6_0	tarekmania
 dcb39bc8	LANDING_SCREEN_STARTED_END_USER_BENCHMARK	tarekmania
+dcb3af00	a2a90ba7-6ce9a6d8_navmesh[204][274]	rpfpacklib
 dcb3b98c	s04_w04_placement_instances_long_2.#map	viceviewervi
 dcb3d325	n07_w11_placement_instances_med_61.#map	viceviewervi
 dcb3d591	story000_15793	ahmed605,openrage,openvi-ce,viceviewervi
@@ -120176,6 +120398,7 @@ dcbd2689	hi@fh_shl_04_45	openrage,openvi-ce,viceviewervi
 dcbd36bd	MA_SQR_05_RanchStall_01_Cloth | ma_sqr_05_ranchstall_01_cloth	ahmed605,durtyfree,openvi-ce,viceviewervi
 dcbd5029	RXG | rxG	tarekmania
 dcbd50e9	vi_13_63.#bn	viceviewervi
+dcbd625d	mudclubraceway_figure8eventactive_coverregion[227][294]	rpfpacklib
 dcbd6fbe	Key:2820908419	tarekmania
 dcbd75b2	navmesh[246][181]	ahmed605,openrage
 dcbd78c6	story000_8600	ahmed605,openrage,openvi-ce
@@ -121403,6 +121626,7 @@ dcde2696	lo_int1_01_instances_long_hd_12.#map	viceviewervi
 dcde2cf8	DISCOMOTB_IG1_BLOCKING3.awc | discomotb_ig1_blocking3.awc	openvi-ce,viceviewervi
 dcde3685	s07_w02_38.#bn	viceviewervi
 dcde526f	vehicleCarrierParams	asm512
+dcde576d	8b024a42-2fe30e53_navmesh[202][273]	rpfpacklib
 dcde5b81	id_13_lod_9_401_556.#map	viceviewervi
 dcde5e7f	ds_13_lod_29_60_83	openrage,openvi-ce,viceviewervi
 dcde664d	nb_lel_02b_interior_int_grg_7_gfa_bespoke_milo__7	openvi-ce,viceviewervi
@@ -121834,6 +122058,7 @@ dce9938f	bk04_apt1b_ext_panels_05b	ahmed605,durtyfree,openvi-ce,viceviewervi
 dce9a061	sws_annped_bump	viceviewervi
 dce9a378	IE_DRIBY_S4S_SHOOT_BJ.awc	openvi-ce
 dce9a419	story000_10488	ahmed605,openrage,openvi-ce
+dce9b328	minigame_survivor_navmesh[273][202]	rpfpacklib
 dce9c000	_GET_HELI_MAIN_ROTOR_HEALTH	tarekmania
 dce9ccc2	gameplay@vehicles@boat@enter@speed@clarion@front_right@normal.#cd	viceviewervi
 dce9ceec	DLC_MP_HEIST_F_BERD_21_5	tarekmania
@@ -121926,6 +122151,7 @@ dcebe002	n17_w01_011_slod_children1.#bdr	viceviewervi
 dcebe156	sb47_bnk_2_gf_toilet_2_shl	ahmed605,durtyfree,openvi-ce,viceviewervi
 dcebe3a4	T15:45:39Z	tarekmania
 dcebec9b	Island_Races	tarekmania
+dcebee28	d3598850-2fe30e53_navmesh[203][273]	rpfpacklib
 dcebefcd	tr_abi_01_14	ahmed605,openrage,openvi-ce,viceviewervi
 dcebfa23	x6E5C	tarekmania
 dcec1ad5	prop_am_military_gabion_02a_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -122071,6 +122297,7 @@ dcf02981	coadog_handler_ai_main_df	viceviewervi
 dcf02c28	head_fr1_afr_088_m_eyes_full	ahmed605,durtyfree,openvi-ce,viceviewervi
 dcf04086	n15_w04_5	ahmed605,openrage,openvi-ce,viceviewervi
 dcf041b3	lo_rvr_04_water_fh_rvr_01c_019	ahmed605,durtyfree,openvi-ce,viceviewervi
+dcf04856	5e6793db-d04058f6_navmesh[223][293]	rpfpacklib
 dcf04e82	cin@csc_srs_bybst_mcs1_drug_deal_p1_t04-23.#ad	viceviewervi
 dcf0590d	n04_w17_11.#bn	viceviewervi
 dcf06080	n04_w08_44	ahmed605,openrage,openvi-ce,viceviewervi
@@ -122302,6 +122529,7 @@ dcf56ce0	pMaxValue	asm512
 dcf574b1	AVcrPropertyAttributeVector3	tarekmania
 dcf57a5a	nb_lel_02_minigolf_town_02_f.#dr	viceviewervi
 dcf5a4c9	clothsim_tw5_08_crh_01_04_cloth001	openrage,openvi-ce
+dcf5a718	minigame_bang4yourbuck_03_navmesh[178][231]	rpfpacklib
 dcf5aae2	T1M1_EMAQ	tarekmania
 dcf5aebd	JPj	tarekmania
 dcf5b91a	nb_01d_slod_children48.#bdr	viceviewervi
@@ -122798,6 +123026,7 @@ dd01e027	MOUNTAIN_LION	tarekmania
 dd01e73f	n09_w14_placement_instances_med_1.#map	viceviewervi
 dd01e7c1	s03_w14_33	ahmed605,openrage,openvi-ce,viceviewervi
 dd01e97e	standard_quadruped_ik	durtyfree
+dd01ea93	nb_wei_01_ie_watercraft_01_coverregion[257][298]	rpfpacklib
 dd01eaf1	CreateAABBPoints	tarekmania
 dd01fddb	CAIBehaviourConditionCheckRuntimeInteger	viceviewervi
 dd01ff90	bil_pent_mcs53_friend_bar_p1a1_t02	openvi-ce,viceviewervi
@@ -122885,6 +123114,7 @@ dd044521	DLC_MP_X22_M_JBIB_2_8	tarekmania
 dd0449d4	dn_25_bbd_01_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 dd0454ae	ex_mp_h_acc_dec_plate_02	tarekmania
 dd045890	po_02c_29.#bn	viceviewervi
+dd04676b	ca25a06d-5fdadf3e_coverregion[220][315]	rpfpacklib
 dd047c9d	prop_am_toiletroll_pack_02a.#ft	viceviewervi
 dd048158	n06_w07_1.#bn	viceviewervi
 dd048539	s04_w09_54.#bn	viceviewervi
@@ -123817,10 +124047,12 @@ dd1da0c9	DH2B_FLAI	tarekmania
 dd1da67b	lo_lr4_02_instances_long_0	ahmed605,openrage,openvi-ce,viceviewervi
 dd1da7b6	male_looking_left	tarekmania
 dd1dac52	s03_w17_006_slod_children3	openrage,openvi-ce,viceviewervi
+dd1dadfd	5e6793db-7a960cc2_navmesh[223][295]	rpfpacklib
 dd1db0b5	hi@nb_lel_01_10	openrage,openvi-ce,viceviewervi
 dd1db1a3	tshirtpolo_mr1_005_regular_oc_tu_short_cull_00+lo	openrage
 dd1db4e2	gameplay@locomotion@swim@surface@1arm_sidestroke@normal@unarmed@lh@sprint.#cd	viceviewervi
 dd1db71e	ds_07_instances_7	ahmed605,openrage,openvi-ce,viceviewervi
+dd1dc08c	minigame_bang4yourbuck_03_navmesh[184][243]	rpfpacklib
 dd1dc1fb	s06_w09_placement_instances_long_18.#map	viceviewervi
 dd1dcdb4	ground_box_2_truck	tarekmania
 dd1dd6aa	Unknown_62h	tarekmania
@@ -124523,6 +124755,7 @@ dd311f45	prefab_am_bridge_14_slod	ahmed605,durtyfree,openvi-ce,viceviewervi
 dd3126ec	s05_w05_004_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 dd312b29	tile_32_41	viceviewervi
 dd312fd3	LookAtBoneTag	lynxnathan,tarekmania
+dd31321f	gellhornraceway_rallycrossclockwise_navmesh[200][269]	rpfpacklib
 dd313750	ambient@ai_react@breakouts@gen_female@stand@feettogether@withpropbhand@drop@quick.#cd	viceviewervi
 dd314579	n17_w08_59.#bn	viceviewervi
 dd314d08	sn_14_hd_0_18_27	openrage,openvi-ce,viceviewervi
@@ -125106,6 +125339,7 @@ dd42362f	xs_terrain_rockline_arena_1_04	tarekmania
 dd423d2a	minimap_s06w03_3d01_reflections	openvi-ce,viceviewervi
 dd424595	s04_w09_placement_instances_med_lod_0	openrage,openvi-ce,viceviewervi
 dd4248b7	ambient@scenarios@stand@smoke@gangvibe@male_b@average@react_look@active_look	ahmed605,durtyfree,openvi-ce,viceviewervi
+dd424b64	151e2e54-2dc8276b_coverregion[212][309]	rpfpacklib
 dd425498	s09_w10_009_slod_children3	openrage,openvi-ce,viceviewervi
 dd4259cb	hi@ma_mar_06_25.#bn	viceviewervi
 dd425f26	ambient@scenarios@stand@dance@techno@med@female_a@average@trans@musicreaction@short	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -125400,6 +125634,7 @@ dd4a8b6e	n05_e01_003_hd.#dr	viceviewervi
 dd4a9caa	PROG_VEHICLES_UNIQUE_RETRO_04_DESC	gta6-text-lang
 dd4a9df5	ambient@iteminteraction@drink@shotglass@lefthand@male@storyped@transitions	ahmed605,durtyfree,openvi-ce,viceviewervi
 dd4aa267	rampa_unq_sync3_end_s_glass_01	tarekmania
+dd4aa78e	minigame_bang4yourbuck_02_navmesh[187][239]	rpfpacklib
 dd4abe7a	n06_w18_034_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 dd4ac085	scr_man_surv_poker_chips_exp	tarekmania
 dd4ac18e	Vis | vIs | vis	tarekmania
@@ -125691,6 +125926,7 @@ dd5241a7	s14_e03_043_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 dd524234	ma_sqr_road_bridge_05_dtl.#dr	viceviewervi
 dd52468d	FCMF_DGAC	tarekmania
 dd524a11	BEGIN_TEXT_COMMAND_IS_MESSAGE_DISPLAYED	tarekmania
+dd524a94	a6f0aa3a-b2829d7b_navmesh[223][293]	rpfpacklib
 dd52510c	ambient@scenarios@sit@ledge@vomit@drunk@male_a@average@stand_enter.#cd	viceviewervi
 dd525775	right_out_of_the_gate	tarekmania
 dd5259a3	s09_w17_009_slod_children.#dd	viceviewervi
@@ -125994,6 +126230,7 @@ dd5a33c7	scenario@megascenarios@beachchair@sit@center@left@male@transanimscene@a
 dd5a395f	gameplay@interaction_prop@pickup@sml_item_generic@default@crouch@rh@hold_rh_mid@ground.#cd	viceviewervi
 dd5a3b39	OffsetMs	tarekmania
 dd5a5004	CTaskDamageElectric	tarekmania
+dd5a5416	6d45ec18-664c9be9_navmesh[214][284]	rpfpacklib
 dd5a54eb	DLC_MP_IND_F_PHEAD_5_0	tarekmania
 dd5a584a	LookAtReactResponsesDangerous	asm512
 dd5a58af	Schutzen.awc | schutzen.awc	ahmed605,openrage,openvi-ce,viceviewervi
@@ -127431,6 +127668,7 @@ dd82c845	navmesh[289][315]	ahmed605,openrage
 dd82cac2	IE_STICK_RCRIM_DEC_S1_J.awc	openvi-ce
 dd82d030	MNY_HOTEL_WRONGWAY_BL.awc | mny_hotel_wrongway_bl.awc	openrage,openvi-ce,viceviewervi
 dd82d6c1	FMAMB_AKAA	tarekmania
+dd82dd3a	gellhornraceway_intermediateloop_navmesh[206][273]	rpfpacklib
 dd82e255	CreateContent	tarekmania
 dd82e8e0	nm_10_instances_4.#map	viceviewervi
 dd82e917	s15_w07_placement_instances_med_lod_22	openrage,openvi-ce,viceviewervi
@@ -127606,6 +127844,7 @@ dd870ef7	n12_e01_003_slod_children0	openrage,openvi-ce,viceviewervi
 dd8713e4	prop_am_trafficbarricade_01a_batch_slod.#dr	viceviewervi
 dd8714db	po_02d_lod_26_100_150.#map	viceviewervi
 dd871814	s17_w08_012_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
+dd871957	coastguard_bridge_postmission_coverregion[254][260]	rpfpacklib
 dd871d3d	po_lod_s2_01_03_children3	openvi-ce,viceviewervi
 dd871e1d	DLC_MP_PILOT_F_HAND_6_20	tarekmania
 dd872a3c	n17_w07_placement_instances_long_lod_0.#map	viceviewervi
@@ -127883,6 +128122,7 @@ dd8e61ac	tw5_10_structure_slod1_children11.#bdr	viceviewervi
 dd8e6250	x216CB1C5	tarekmania
 dd8e6d54	ANIML_GHAM	tarekmania
 dd8e7db0	n08_w12_placement_instances_med_7	openrage,openvi-ce,viceviewervi
+dd8e8212	gellhornraceway_intermediateloop_coverregion[204][271]	rpfpacklib
 dd8e849a	n03_e02_placement_instances_med_21	openrage,openvi-ce,viceviewervi
 dd8e8552	TVNEW_WZLSTCK_1_2	gta6-text-lang
 dd8e87c6	parkland_dmg_mod_wing_rf_001.#ft	viceviewervi
@@ -129984,6 +130224,7 @@ ddc7a1b7	AVGFxGradientImageResourceKey	tarekmania
 ddc7a33f	story000_14205	ahmed605,openrage,openvi-ce
 ddc7ab4c	tile_22_1	viceviewervi
 ddc7abe8	n04_w17_014_slod_children3	openrage,openvi-ce,viceviewervi
+ddc7b2e9	penthousebase_navmesh[256][248]	rpfpacklib
 ddc7be23	le_screen_b_hosp_vicecity_rec_pc_05a.clip	viceviewervi
 ddc7be4e	paletteColor2	tarekmania
 ddc7c7e5	tw4_05_instances_med_4.#map	viceviewervi
@@ -130147,6 +130388,7 @@ ddcbb34b	head_mr1_lat_082_m_full_lod	ahmed605,openrage,openvi-ce
 ddcbb3c6	hi@nb_10_5.#bn	viceviewervi
 ddcbb44f	FHF_AVAB	tarekmania
 ddcbbccd	CSP_VeryHigh	asm512
+ddcbc4ea	8cdfe803-2fe30e53_navmesh[202][273]	rpfpacklib
 ddcbc694	ARMS_EUAF	tarekmania
 ddcbc97e	fi_01_instances_med_hd_5	ahmed605,openrage,openvi-ce,viceviewervi
 ddcbce5c	wifi	tarekmania
@@ -130734,6 +130976,7 @@ dddb5427	sn_30c_wall_01.#dr	viceviewervi
 dddb56e3	ant_chase_ext_p1m1_t03.#as	viceviewervi
 dddb5888	recordings@scripted@story@air_beach@mission_chase@mission_chase@sec_northcontinue@section_1	ahmed605,durtyfree,openvi-ce,viceviewervi
 dddb5f0e	head_mr1_mea_001_m_full_lod3	openrage,openvi-ce
+dddb601d	minigame_bang4yourbuck_02_navmesh[186][238]	rpfpacklib
 dddb60fd	id_16_instances_long_hd_0	ahmed605,openrage,openvi-ce,viceviewervi
 dddb61ed	des_bhf_lobby_door_11.clip	viceviewervi
 dddb654c	vw_prop_vw_wallart_150a	tarekmania
@@ -131278,6 +131521,7 @@ dde99108	x291E373D483E7EE7	tarekmania
 dde99236	s07_w08_013_slod_children0.#bdr	viceviewervi
 dde9a34f	ban_explo_ext_p2a1_t04_x1.#as	viceviewervi
 dde9a3ae	lo_rcy_02_instances_med_54	ahmed605,openrage,openvi-ce,viceviewervi
+dde9a58c	minigame_bang4yourbuck_01_navmesh[179][239]	rpfpacklib
 dde9a843	s11_w10_25	ahmed605,openrage,openvi-ce,viceviewervi
 dde9aadc	n05_e03_placement_instances_58	openrage,openvi-ce,viceviewervi
 dde9aaf2	SP_F_HEAD_14_1	tarekmania
@@ -132045,6 +132289,7 @@ ddfd2755	TinyRacerPink	tarekmania
 ddfd3bd5	spr_lo_int1_01a.#mt	viceviewervi
 ddfd4671	cmn_lights_bonnet_foglight_01b	ahmed605,durtyfree,openvi-ce,viceviewervi
 ddfd4c96	n03_w08_07_waterveg.#dr	viceviewervi
+ddfd4fbb	gellhornraceway_alternateloop_coverregion[202][270]	rpfpacklib
 ddfd5699	WaitingTime	asm512,openrage
 ddfd58c4	n03_e02_terrain_occluders	openvi-ce,viceviewervi
 ddfd5a1d	tanktopcasual_fr1_028_disheveled_un_cull_00+hi	openrage
@@ -132119,6 +132364,7 @@ ddff1e42	streamLength	tarekmania
 ddff221d	lo_shc_metadata_distlodlights_medium.#map	viceviewervi
 ddff291f	n16_w01_2	ahmed605,openrage,openvi-ce,viceviewervi
 ddff2af9	int_trl_5_gfa_bespoke_a16	ahmed605,openrage,openvi-ce
+ddff314a	minigame_bang4yourbuck_03_navmesh[192][242]	rpfpacklib
 ddff33b2	cypher_roof_att_histr_16_mid	ahmed605,openvi-ce,viceviewervi
 ddff345c	TW7_14_Shacks_01_03_Cloth | tw7_14_shacks_01_03_cloth	ahmed605,durtyfree,openvi-ce,viceviewervi
 ddff348e	fMaxSlopeAngleToModulateExertion	viceviewervi
@@ -132767,6 +133013,7 @@ de0f9403	ky_45_str_slod_a_children7.#bdr	viceviewervi
 de0f9d32	s01_w15_060_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 de0f9d86	s05_w06_66.#bn	viceviewervi
 de0fa12f	scenario@creatures@land@mammal@pig@drink@trough@reactanimscene	openvi-ce,viceviewervi
+de0fb9e9	vi_13_cartheftring_active_coverregion[257][259]	rpfpacklib
 de0fbd6e	GpsLayer	durtyfree
 de0fc926	dn_29_instances_long_0.#map	viceviewervi
 de0fce0a	nodes2667	ahmed605,openrage,openvi-ce,viceviewervi
@@ -132909,6 +133156,7 @@ de13f040	s10_w03_slod2_children0.#bdr	viceviewervi
 de13f6ce	id_12_b_slod_children9.#bdr	viceviewervi
 de13f896	w_smg_vomfeuer_01_receiver_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 de13faea	ma_ssf_04_ec_rockmaze_01_slod_children0.#bdr	viceviewervi
+de13fb2e	cti_deal_nbll_intact_coverregion[240][262]	rpfpacklib
 de14012e	hi@id_08b_2	openrage,openvi-ce,viceviewervi
 de140249	s14_w13_placement_instances_med_62	openrage,openvi-ce,viceviewervi
 de140b81	ap_12d_15	ahmed605,openrage,openvi-ce,viceviewervi
@@ -132987,6 +133235,7 @@ de1671b0	americasstory000/drivetowork_communityservicelocation	openvi-ce,vicevie
 de16730c	n15_e02_5	ahmed605,openrage,openvi-ce,viceviewervi
 de167b85	hi@s03_w02_4	openrage,openvi-ce,viceviewervi
 de167c4f	prop_fib_3b_cover3	tarekmania
+de1681a1	gellhornraceway_fullloop_navmesh[203][274]	rpfpacklib
 de168e66	s15_w09_003_slod_children0	openrage,openvi-ce,viceviewervi
 de169346	nb_lod_s2_01_children0.#bdr	viceviewervi
 de169782	s08_w01_001_slod_children3	openrage,openvi-ce,viceviewervi
@@ -133165,6 +133414,7 @@ de1b220e	s09_w08_placement_instances_13.#map	viceviewervi
 de1b2b3c	s05_w09_014_slod_children1.#bdr	viceviewervi
 de1b3a92	tCPED_RESET_FLAG_BlockCustomAIEntryAnims	tarekmania
 de1b3b8b	gameplay@creatures@land@mammal@deer@swimming@surface@idle	ahmed605,durtyfree,openvi-ce,viceviewervi
+de1b4228	5e6793db-b2829d7b_navmesh[226][292]	rpfpacklib
 de1b4912	eScriptedAnimFlags	lynxnathan,tarekmania
 de1b5bd0	hi@n05_e03_1	openrage,openvi-ce,viceviewervi
 de1b5d38	ma_ssf_ip_slod_very_far_0.#map	viceviewervi
@@ -133832,6 +134082,7 @@ de2e66e7	veg_grass_clump_ur_sml_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 de2e6b3c	story000_11589.#ascd	viceviewervi
 de2e6fa5	tw5_08_slod1_children19.#bdr	viceviewervi
 de2e74c3	CDamageCleanlinessResults__Flags	asm512
+de2e761a	minigame_bang4yourbuck_02_navmesh[173][233]	rpfpacklib
 de2e7a3a	ScenarioChainMoveEdgeUpButton	tarekmania
 de2e7c72	ss_47_bbd_02a.#dr	viceviewervi
 de2e82d5	veh_ps_shared_theme_pickup_l_residential07	openvi-ce
@@ -134885,6 +135136,7 @@ de4b50de	ba_prop_battle_barrier_02a	tarekmania
 de4b55fa	hi@po_03_6.#bn	viceviewervi
 de4b5953	pB5	tarekmania
 de4b5961	lo_spl_07_slod_children1	openrage,openvi-ce,viceviewervi
+de4b639a	ie_sraig_soaplab_watson_active_navmesh[218][230]	rpfpacklib
 de4b6a20	nb_tpk_03_instances_med_lod_5	ahmed605,openrage,openvi-ce,viceviewervi
 de4b7c17	nodes2418	ahmed605,openrage,openvi-ce,viceviewervi
 de4b98e5	occ_regions_4_424.#mt	viceviewervi
@@ -134961,6 +135213,7 @@ de4d8fa8	ambient@scenarios@sit@chair@drink@fastfoodcup@smoke@male_a@average@stan
 de4d9393	s01_w10_placement_instances_med_39	openrage,openvi-ce,viceviewervi
 de4d95a1	cin@coa_raid_ext2_p1_t02-7.#ad	viceviewervi
 de4d9ce4	B6C034	tarekmania
+de4d9d7e	minigame_bang4yourbuck_01_navmesh[183][236]	rpfpacklib
 de4da48a	int_trl_2_gfa_x1	ahmed605,openrage,openvi-ce
 de4db320	ky_24_conspiracy_blimp_sign_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 de4dbf81	n04_w10_placement_instances_0.#bn	viceviewervi
@@ -135646,6 +135899,7 @@ de60599a	s03_w15_057_hd	ahmed605,openvi-ce,viceviewervi
 de605d7d	DLC_MP_ARENA_F_JBIB_1_4	tarekmania
 de606339	n16_w12_006_slod_children0	openrage,openvi-ce,viceviewervi
 de6065ab	x4136829A	tarekmania
+de607291	minigame_bang4yourbuck_02_navmesh[192][232]	rpfpacklib
 de6073a5	computer_exit_chair	tarekmania
 de607b03	IE_SENVG_SAL_RADIO_IGNORE.awc | ie_senvg_sal_radio_ignore.awc	openrage,openvi-ce
 de608998	nm_06d_slod1_33_4504_6000.#map	viceviewervi
@@ -135672,6 +135926,7 @@ de6136f1	nm_19_interior_nm19_lqr_2_gf_milo__lodlights.#map	viceviewervi
 de614017	n01_w08_47	ahmed605,openrage,openvi-ce,viceviewervi
 de61413b	core_7473	ahmed605,openrage,openvi-ce,viceviewervi
 de6143ee	nb_tpk_01_interior_int_hse_9_gfa_bespoke_milo__3.#map	viceviewervi
+de61528c	minigame_bang4yourbuck_02_navmesh[181][233]	rpfpacklib
 de615700	cs_rodney_porn_actor_head_mr1_cau_000_m_full_lod3.#fid	viceviewervi
 de61794d	s13_w19.rpf	viceviewervi
 de617afa	dominatorclassic_intakes_hrmu_vstack_x8_10c_mid	ahmed605,openvi-ce,viceviewervi
@@ -135697,6 +135952,7 @@ de61f794	bk_02_instances_long_lod_3	ahmed605,openrage,openvi-ce,viceviewervi
 de62086b	s08_w13_placement_instances_3	openrage,openvi-ce,viceviewervi
 de620a50	updateImageSubstitution	tarekmania
 de620c04	DLC_MP_BUSI_F_JBIB3_4	tarekmania
+de620d10	gellhornraceway_alternateloop_coverregion[204][269]	rpfpacklib
 de6216f9	core_6755	ahmed605,openrage,openvi-ce
 de622251	TOW_JBAG	tarekmania
 de622a18	sign_taxi_numbers	viceviewervi
@@ -135795,6 +136051,7 @@ de6487de	MP_Vinewood_Tat_001_M	tarekmania
 de648bbd	watersystemheightmap-1103.#td	viceviewervi
 de648c5c	hustler_exhaust_rf_hr_01_mid.#ft	viceviewervi
 de649d37	int_del_14_gfa_bespoke_a6	ahmed605,openrage,openvi-ce
+de64a4c4	minigame_survivor_navmesh[271][205]	rpfpacklib
 de64aff7	DEFAULTSet	asm512
 de64b4e7	mint_counter_tattoo_01a_batchlod	ahmed605,durtyfree,openvi-ce,viceviewervi
 de64bcc4	crm_pig_yorkshireamerican_m_00_body_06_dress	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -135838,6 +136095,7 @@ de65ef31	int_grg_13_gfa_a12.#bdr	viceviewervi
 de660035	lo_afm_04_instances_long_lod_6.#map	viceviewervi
 de6605d2	EncapsulatePositions	tarekmania
 de660851	tw4_12_structure_fakeint_01	ahmed605,durtyfree,openvi-ce,viceviewervi
+de66110a	cti_deal_elpt_intact_coverregion[251][267]	rpfpacklib
 de66140c	gameplay@vehicles@driveby@car@standard@rear_left@handgun@interior@rh@sweep	ahmed605,durtyfree,openvi-ce,viceviewervi
 de661929	bXQ	tarekmania
 de661cc2	collision_ex_python_hunter_shack_01_01_cloth	openrage,openvi-ce
@@ -136209,6 +136467,7 @@ de6f519b	DLC_MP_TUNER_M_SPECIAL_0_19	tarekmania
 de6f58ba	s02_e01_25.#bn	viceviewervi
 de6f5d30	n14_w07_057_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 de6f7381	ambient@scenarios@lying@sofa@onleft@lside@cellphone@male_a@average@idles@idle_med	ahmed605,durtyfree,openvi-ce,viceviewervi
+de6f7f00	5f3195cc-217e7293_coverregion[257][259]	rpfpacklib
 de6f7fcf	lo_fts_05_str_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 de6f86a8	numTaskSchedulers	tarekmania
 de6f8ccf	s03_w05_42.#bn	viceviewervi
@@ -136504,6 +136763,7 @@ de770cd3	hi@ky_41_14.#bn	viceviewervi
 de7718ae	ma_ssf_02_bbqshelters_lod	durtyfree
 de772f94	s05_w11_69.#bn	viceviewervi
 de7731e3	tw4_02b_am_e_vi_building_ub2_details_cln.#dr	viceviewervi
+de773208	ca0f01bb-a00302f0_coverregion[237][209]	rpfpacklib
 de77338f	camCinematicPedCloseUpCameraMetadata	asm512,lynxnathan,tarekmania
 de7733db	navmesh[247][353]	ahmed605,openrage
 de774a84	lo_rvr_04_water_fh_rvr_02c_014_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
@@ -136521,6 +136781,7 @@ de776d09	s12_e01_placement_instances_med_8.#map	viceviewervi
 de77751e	cover_prop_am_jewel_counter_w_02c	openrage,openvi-ce,viceviewervi
 de777c3e	x6170941419D7D8EC	tarekmania
 de7780d0	tw10_09d_instances_0	ahmed605,openrage,openvi-ce,viceviewervi
+de7794a7	5e6793db-7a960cc2_navmesh[227][292]	rpfpacklib
 de779d78	tr_wky_02_174	ahmed605,openrage,openvi-ce,viceviewervi
 de77a830	n09_w16_slod2_children3	openrage,openvi-ce,viceviewervi
 de77af92	s13_w10_001_slod_children2	openrage,openvi-ce,viceviewervi
@@ -136694,6 +136955,7 @@ de7caee7	gameplay@sports@golf@proto_female@putter@release.#cd	viceviewervi
 de7cb157	scripted@non_interactive_events@creatures@mammal@cat@cat_vomit@nie_cv_action	openvi-ce,viceviewervi
 de7cb3db	n14_w06_002_slod_children1	openrage,openvi-ce,viceviewervi
 de7cba32	ambient@scenarios@stand@write@notebook@male_a@average@stand_enter	ahmed605,durtyfree,openvi-ce,viceviewervi
+de7cc50f	minigame_bang4yourbuck_03_navmesh[173][229]	rpfpacklib
 de7cc677	getNetworkGameScriptHandler	tarekmania
 de7ccb55	COLLEMED1_M_CHAPTER4_2.awc	openvi-ce
 de7ccb7e	BLIP_TREV	tarekmania
@@ -136736,6 +136998,7 @@ de7dc0b0	lights_features_animations	viceviewervi
 de7dc360	hi@nb_lel_02_35	openrage,openvi-ce,viceviewervi
 de7dcc8f	core_1248	ahmed605,openrage,openvi-ce
 de7ddcb8	emotional_info	viceviewervi
+de7ddfcf	a6f0aa3a-7a960cc2_coverregion[225][292]	rpfpacklib
 de7de16a	controls/user/tiled_hover_highlight_phone	ahmed605,openrage,openvi-ce,viceviewervi
 de7de4da	ss_24_lod_11_81_112	openvi-ce,viceviewervi
 de7de5ae	MinAltitudeDelta	lynxnathan,tarekmania
@@ -136802,6 +137065,7 @@ de7fb031	core_15282	ahmed605,openrage,openvi-ce,viceviewervi
 de7fb60f	nb_tpk_05_rewild_crk_bridge_01.#dr	viceviewervi
 de7fc06f	CAgitatedConditionIsAgitatorInVehicle	lynxnathan,tarekmania
 de7fc870	s04_w12_5	ahmed605,openrage,openvi-ce,viceviewervi
+de7fca45	gellhornraceway_longloop_coverregion[202][266]	rpfpacklib
 de7fcd7e	tw4_04b_str_slod_children1	openrage,openvi-ce,viceviewervi
 de7fcdad	fi_03_structure_slod1b_children51	openrage,openvi-ce,viceviewervi
 de7fd340	n06_e04_placement_instances_long_0.#map	viceviewervi
@@ -136988,6 +137252,7 @@ de84ab13	s02_w11_terrain_occluders.#map	viceviewervi
 de84aeb1	n10_w13_placement_instances_med_lod_1	openrage,openvi-ce,viceviewervi
 de84b61b	x5FFBDEEC3E8E2009	tarekmania
 de84bb08	s05_w03_placement_instances_med_63	openrage,openvi-ce,viceviewervi
+de84be6f	gellhornraceway_longloop_navmesh[206][272]	rpfpacklib
 de84c011	BumpTexture_layer3 | bumptexture_layer3	tarekmania
 de84d81b	n03_w18_010_slod_children1.#bdr	viceviewervi
 de84e388	n02_w07_placement_instances_med_30.#map	viceviewervi
@@ -137188,6 +137453,7 @@ de8a81c1	n05_w09_placement_instances_med_39	openrage,openvi-ce,viceviewervi
 de8a84c3	dn25_cnv_1_storerm_decals.#dr	viceviewervi
 de8a874d	MIN3_BEAE	tarekmania
 de8a8c82	information_cover_info_panel	viceviewervi
+de8a8e89	minigame_bang4yourbuck_01_navmesh[177][236]	rpfpacklib
 de8a8fde	hi@fh_shl_02_29	openrage,openvi-ce,viceviewervi
 de8a9046	vk_05_instances_long_lod_1	ahmed605,openrage,openvi-ce,viceviewervi
 de8a91f1	ma_sqr_03_crusherconveyor01_06_dtl.#dr	viceviewervi
@@ -137519,6 +137785,7 @@ de92f974	lo_int1_cable_n05_w10_13	ahmed605,durtyfree,openvi-ce,viceviewervi
 de92fa7e	dn32_sbs_1_gf1	ahmed605,openrage,openvi-ce
 de9301df	n09_w07_005_slod_children3	openrage,openvi-ce,viceviewervi
 de930a30	ky_33_floating_house_05.#dr	viceviewervi
+de930b2b	gellhornraceway_rallycrossclockwise_coverregion[201][269]	rpfpacklib
 de931adb	ma_cfm_04_instances_long_hd_36.#map	viceviewervi
 de932ba7	TVSHO_WDWE1_1_70	gta6-text-lang
 de9330e9	n14_e03_015_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
@@ -137662,6 +137929,7 @@ de970204	s08_w04_039_hd.#dr	viceviewervi
 de970876	HUD_Disconnect	tarekmania
 de971445	moverdeepsurfacetype/tile_4_5.#msk	viceviewervi
 de971790	ky_41_27.#bn	viceviewervi
+de9717c5	minigame_bang4yourbuck_01_navmesh[191][240]	rpfpacklib
 de971f4f	IE_HAUFW_V5_BURN_HAND_J.awc	openvi-ce
 de9721bf	DLC_MP_IND_M_TEETH_0_0	tarekmania
 de9722e0	n12_w09_placement_instances_long_lod_10.#map	viceviewervi
@@ -137980,6 +138248,7 @@ de9ef544	s06_w20_tl_main_placement_instances_4.#map	viceviewervi
 de9ef86b	ds_09_slod_children113	openrage,openvi-ce,viceviewervi
 de9f00f6	s03_w05_015_slod_children1	openrage,openvi-ce,viceviewervi
 de9f025d	int_off_1_wall_1_bradningkowaachobee_01.#dr	viceviewervi
+de9f037c	penthousebase_navmesh[255][248]	rpfpacklib
 de9f07d8	gameplay@vehicles@driveby@utility@wheelchair@front@long_gun@lh@unholstered.#cd	viceviewervi
 de9f086a	s13_w06_placement_instances_long_11.#map	viceviewervi
 de9f0d96	ds_22_interior_int_clt_3_gfa_milo__distlodlights.#map	viceviewervi
@@ -138150,6 +138419,7 @@ dea48fa0	CSS_SKYMR_IG5_LEVER_FAIL_J.awc	openvi-ce
 dea49984	prop_am_stereo_02a	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 dea49afa	w_sports_basketball_01_ball_01_hi	ahmed605,openvi-ce,viceviewervi
 dea4a5b4	n18_w10_006_slod_children1	openrage,openvi-ce,viceviewervi
+dea4abbd	fh_dawson_res_water_mid_navmesh[233][307]	rpfpacklib
 dea4c303	ambient@iteminteraction@scenarios@sit@bench@noback@eat@bag@righthand@storyped@female@2h	durtyfree,openvi-ce,viceviewervi
 dea4c344	PREF_GFX_ANISOTROPIC_FILTERING	lynxnathan,tarekmania
 dea4c7e4	vk_01_hd_12_60_60.#map	viceviewervi
@@ -139094,6 +139364,7 @@ debdeb4b	ie_brjmp_dismiss_bud_j	viceviewervi
 debdfe18	piercingsmulti_fr1_020_combo_c_ws00_full+hi	openrage
 debe0501	gore_l_forearm_fb1_001+lo	openrage
 debe06f9	PROG_ACTIVITIES_SPORTS_GOLF_WANING_STAT16	gta6-text-lang
+debe0910	minigame_bang4yourbuck_01_navmesh[177][237]	rpfpacklib
 debe09cb	cin@ban_safe_mcs4_post_brawl_p1_t05-18	ahmed605,openvi-ce,viceviewervi
 debe0bc7	OnHitDamageAmountMin	lynxnathan,tarekmania
 debe142a	story000_14748	ahmed605,openrage,openvi-ce
@@ -139429,6 +139700,7 @@ dec6dfd9	ambient@scenarios@sit@chair@attable@rollsmoke@tobacco@male_a@average@ba
 dec6e4ec	flashfm_djwelcome_21	viceviewervi
 dec6ef7d	FCTL_CNAC	tarekmania
 dec6f372	ban_rescu/banrescu_park_right.#mt	viceviewervi
+dec6fe5a	5e6793db-7a960cc2_navmesh[227][296]	rpfpacklib
 dec70813	n12_w04_placement_instances_long_lod_21	openrage,openvi-ce,viceviewervi
 dec709ab	interiors/unique/ds_interiors	ahmed605
 dec70bee	micro_brow_out	tarekmania
@@ -140257,6 +140529,7 @@ dedc8d7a	ss_62_instances_med_0	ahmed605,openrage,openvi-ce,viceviewervi
 dedc95c6	prop_am_tool_plier_channellock_01a.#ft	viceviewervi
 dedc992f	s06_e03_014_slod_children3	openrage,openvi-ce,viceviewervi
 dedca09c	_CanvasOffsetY	tarekmania
+dedca54b	6aaaa6e1-e96ce27_navmesh[241][214]	rpfpacklib
 dedca5c9	DLC_MP_BUSI_F_JBIB5_13	tarekmania
 dedca782	gameplay@combat@generic@normal@crouch_knee@ironsight_relaxed@rf_lh_sweep_outro@long_gun@2h_trso_stok_up.#cd	viceviewervi
 dedca94f	n12_w14_63.#bn	viceviewervi
@@ -141046,6 +141319,7 @@ def20e7a	crb_falcon_peregrineamerican_m_00_teeth_00+hi	openrage
 def20e85	mint_mirror_wall_l_14a	ahmed605,durtyfree,openvi-ce,viceviewervi
 def20fe3	gameplay@combat@generic@normal@stand@loco@normal@neutral@long_gun@1h_retention@rh@trans@to_conceal_leg_behind.#cd	viceviewervi
 def21ad7	n20_w04_31	ahmed605,openrage,openvi-ce,viceviewervi
+def220e0	5f3195cc-3c223cfb_coverregion[256][259]	rpfpacklib
 def221ec	lo_rtrk_02_instances_long_lod_14	ahmed605,openrage,openvi-ce,viceviewervi
 def226bc	tw10_08e_lod_12_603_742.#map	viceviewervi
 def22cc7	prop_am_table_console_06a	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -141212,6 +141486,7 @@ def6587a	s01_w19_044_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 def66478	ft_kmodshp_leaves	viceviewervi
 def66bbc	m24_1_prop_m41_curb_15_01a	tarekmania
 def66e41	lo_int103_tun1b_hid_tun01_debris	ahmed605,durtyfree,openvi-ce,viceviewervi
+def67329	392b835f-2781e008_navmesh[265][209]	rpfpacklib
 def678d9	hi@vi_14_7	openrage,openvi-ce,viceviewervi
 def679b4	MrfConditionParameterOutsideRange	tarekmania
 def682af	prop_beach_lotion_01	tarekmania
@@ -142087,6 +142362,7 @@ df0ebfea	tw10_09_slod1_children8.#bdr	viceviewervi
 df0ecce9	n10_w04_063_hd.#dr	viceviewervi
 df0ed369	int_grg_5_gfa_bespoke_i21.#bdr	viceviewervi
 df0ed4c7	gameplay@vehicles@driveby@motorbike@dirt_bike@rear@handgun@rh@standing@transitions@to_reload.#cd	viceviewervi
+df0ed785	gellhornraceway_keepitpghubenabled_navmesh[202][274]	rpfpacklib
 df0ee11e	DLC_MP_SUM2_F_JBIB_18_1	tarekmania
 df0ee69c	fMinCapsuleLength	asm512
 df0ee9d5	sn30_whs_1_gf_corridor_1_shl.#dr	viceviewervi
@@ -143147,6 +143423,7 @@ df2b2903	prop_am_light_pendant_mtl_01b	ahmed605,durtyfree,openvi-ce,viceviewervi
 df2b36cf	core_2730	ahmed605,openrage,openvi-ce
 df2b3f7f	s04_w12_010_slod_children	ahmed605,openrage,openvi-ce,viceviewervi
 df2b47fe	CSS_RMDPSP_V2_AIM_GUN_J.awc	openvi-ce
+df2b4b6b	cti_deal_blst_burnt_coverregion[235][260]	rpfpacklib
 df2b4f85	combat_mg_str	tarekmania
 df2b4fb2	mint_door_37x_1m_xx_b_batchlod.#dr	viceviewervi
 df2b5180	reclaimerclassic_sidestep_r_offr_05_hi	ahmed605,openvi-ce,viceviewervi
@@ -143327,6 +143604,7 @@ df3009bc	hi@ap_02h_1	openrage,openvi-ce,viceviewervi
 df300d92	DLC_MP_BUSI2_M_LEGS0_5	tarekmania
 df300f0a	IE_GLOCN_ILO_ROOF_THRE_R.awc	openvi-ce
 df300f47	tr_psb_01_tr_psb_bridge_02_intact	openvi-ce,viceviewervi
+df301eed	gellhornraceway_longloop_coverregion[199][273]	rpfpacklib
 df302f3a	x4282E08174868BE3	tarekmania
 df3030d1	marshall_bullbar_offr_01d_mid	ahmed605,openvi-ce,viceviewervi
 df303603	n01_w01_012_slod_children0.#bdr	viceviewervi
@@ -144413,6 +144691,7 @@ df4ca156	navmesh[213][272]	ahmed605,openrage
 df4ca2b5	ambient@scenarios@prop@vendingmachine@drink@male_a@average@idles@idle_lo	ahmed605,durtyfree,openvi-ce,viceviewervi
 df4ca4d6	CAllowedSearchPointOfInterestInfo	asm512
 df4cb5e5	rampa_trans_mixdance_to_mix_a_04_hp_head	tarekmania
+df4cbe6f	introboatchase_breedingcamp_navmesh[228][220]	rpfpacklib
 df4cd0f8	riot_base_spec	save-garage
 df4cd17c	coastguard_bridge_destroyed_occ_region_2_10_v0.#mt	viceviewervi
 df4cd4cc	n13_w10_placement_instances_med_27.#map	viceviewervi
@@ -145527,6 +145806,7 @@ df6ad7e3	minimap_n03w03_3d01_water_std	openvi-ce,viceviewervi
 df6ae225	story000_4604	ahmed605,openrage,openvi-ce
 df6af64a	CSS_FARMCW_PAY_WALKOFF_B.awc | css_farmcw_pay_walkoff_b.awc	openrage,openvi-ce
 df6afc94	kiN3:	tarekmania
+df6b0186	minigame_bang4yourbuck_02_navmesh[180][235]	rpfpacklib
 df6b04cc	levels/americas/water/oceanwavecalmingcurves.xml	ahmed605
 df6b086e	n02_w03_012_slod_children1	openrage,openvi-ce,viceviewervi
 df6b0e7e	JH_CYAA	tarekmania
@@ -146282,6 +146562,7 @@ df7f391f	n08_w02_placement_lod_3_379_512	openvi-ce,viceviewervi
 df7f3a09	CON_CUBN_TALK_E_J.awc | con_cubn_talk_e_j.awc	openrage,openvi-ce
 df7f3cdc	DLC_MP_SUM_F_LEGS_5_1	tarekmania
 df7f5979	stt_prop_ramp_adj_flip_m	tarekmania
+df7f5982	mudclubraceway_figure8eventactive_navmesh[228][295]	rpfpacklib
 df7f5a93	DLC_MP_SMUG_F_PHEAD_6_14	tarekmania
 df7f5d22	n18_w06_003_slod_children3.#bdr	viceviewervi
 df7f63bc	coverregion[273][263]	ahmed605,openrage
@@ -147147,6 +147428,7 @@ df96db06	gpuPtFxInterpRate	lynxnathan,tarekmania
 df96dce2	SlowMo	asm512,openrage
 df96e16c	ambient@scenarios@sit@chair@eat@handheldfood@sandwich@male_a@average@idles@idle_prop	ahmed605,durtyfree,openvi-ce,viceviewervi
 df96e348	HeightKFP	tarekmania
+df96ec2f	gellhornraceway_longloop_navmesh[200][273]	rpfpacklib
 df96eeb2	TVSHO_JNSE4_1_6	gta6-text-lang
 df96f01f	Pastor	tarekmania
 df96f317	dr_bill_ai_main_jl.awc	openvi-ce,viceviewervi
@@ -147324,6 +147606,7 @@ df9b65e8	ListContextEditSeparator	tarekmania
 df9b6607	ss_cable_south_twist_nosag_2	ahmed605,durtyfree,openvi-ce,viceviewervi
 df9b6680	n01_e03_018d_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 df9b6bec	CI_UP_BAREIN_FOLL_MARV1.awc	openvi-ce
+df9b6bf1	a6f0aa3a-5e6793db-66f78666_coverregion[224][292]	rpfpacklib
 df9b6f88	camOffsetY	asm512
 df9b74bd	lo_spl_08_instances_long_lod_15	ahmed605,openrage,openvi-ce,viceviewervi
 df9b82df	ds_40_slod_children16.#bdr	viceviewervi
@@ -147945,6 +148228,7 @@ dfacd4c7	id_26_sweage_buld_02_dtl.#dr	viceviewervi
 dfacdfa2	n10_w13_023_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 dface0bd	CMP_KSTSH_V1_VEH_FLEE1.awc	openvi-ce
 dfacec2f	sb_43_5.#bn	viceviewervi
+dfacf29b	5e6793db-b2829d7b_coverregion[226][293]	rpfpacklib
 dfacf3aa	s02_w03_32.#bn	viceviewervi
 dfacfad9	sb_12_hd_15_71_100.#map	viceviewervi
 dfacfb1f	PositioningSizeScaleTextBox	tarekmania
@@ -148285,6 +148569,7 @@ dfb5feab	DLC_MP_GR_F_BERD_1_17	tarekmania
 dfb603a7	GetSortedList	tarekmania
 dfb61c57	s16_w05_placement_instances_long_hd_7	openrage,openvi-ce,viceviewervi
 dfb6286f	n09_w09_015_slod_children0	openrage,openvi-ce,viceviewervi
+dfb62e3e	minigame_twinstick_01_navmesh[270][206]	rpfpacklib
 dfb63857	n17_w01_41.#bn	viceviewervi
 dfb639fa	ma_mar_03_slod2_c_children2.#bdr	viceviewervi
 dfb63acc	light_investigation_v1_idcounterfiter	tarekmania
@@ -148360,6 +148645,7 @@ dfb7b792	truckbeds_box_sideguard_lo_05_l_short_hi	ahmed605,openvi-ce,viceviewerv
 dfb7cbc2	n02_w09_placement_instances_33.#map	viceviewervi
 dfb7d874	DLC_MP_VWD_M_FEET_2_3	tarekmania
 dfb7ddcd	sn_04_slod1_children5	openrage,openvi-ce,viceviewervi
+dfb7e498	4bc928eb-c2a646ba_navmesh[235][260]	rpfpacklib
 dfb7f0b3	nm_02_slod_children26	openrage,openvi-ce,viceviewervi
 dfb7f0c8	tw2_14_blockout_10a_details.#dr	viceviewervi
 dfb7f446	az_big_zones_alamo_sea_01	tarekmania
@@ -148836,6 +149122,7 @@ dfc4dfd3	ds_28_slod_children43.#bdr	viceviewervi
 dfc4e0d9	bk_04_70	ahmed605,openrage,openvi-ce,viceviewervi
 dfc4eb66	gameplay@vehicles@driveby@car@suv@default@money_escort@left@lg@fwd@lh@sweep_ready.#cd	viceviewervi
 dfc4ee37	ma_ssf_01_str_02_slod_children0.#bdr	viceviewervi
+dfc4f067	gellhornraceway_longloop_coverregion[200][273]	rpfpacklib
 dfc4f6e4	dn_26_pool_water_02.#dr	viceviewervi
 dfc4fc36	veh_ps_shared_pickup_branding_a_cleaning03.#mt	viceviewervi
 dfc520ea	sn_06_hd_7_60_70	openrage,openvi-ce,viceviewervi
@@ -149393,6 +149680,7 @@ dfd4048d	ma_sqr_cable_pylon_cable_mesh_306.#dr	viceviewervi
 dfd40a65	System.Collections.Generic.Dictionary`2<int, HashString>	openrage
 dfd40e00	dn_33_slod_children23	openrage,openvi-ce,viceviewervi
 dfd4135b	n16_w10_slod2_children6.#bdr	viceviewervi
+dfd41cef	d3598850-6ce9a6d8_coverregion[204][273]	rpfpacklib
 dfd445ea	navmesh[197][283]	ahmed605,openrage
 dfd44f00	gameplay@locomotion@male_generic@downed@mortally_injured@right_leg@side.#cd	viceviewervi
 dfd453c7	s06_w02_placement_instances_med_35.#map	viceviewervi
@@ -149499,6 +149787,7 @@ dfd6ffec	ma_ssf_05_cabin11_dtl.#dr	viceviewervi
 dfd7031d	gameplay@combat@weapon@shotgun@pumpaction_01@racking@loco@stand@rh.#cd	viceviewervi
 dfd70999	shoescourts_fr1_010_slider_hh_full.#dr	viceviewervi
 dfd70aa7	emperor_dmg_mod_bumper_f_002_mid.#ft	viceviewervi
+dfd70b69	minigame_bang4yourbuck_03_coverregion[186][236]	rpfpacklib
 dfd70bce	tw10_07c_instances_med_0.#map	viceviewervi
 dfd71382	k6nHSo	tarekmania
 dfd71aa7	s16_w12_terrain_occluders.#map	viceviewervi
@@ -149879,6 +150168,8 @@ dfe0f0f9	bk_01_structure_02_door_004.#dr	viceviewervi
 dfe0f27a	EnableTexture1	tarekmania
 dfe0f371	cin@int_chase_int_p0c10_t00-1.#ad	viceviewervi
 dfe0fc8e	x2910669969E9535E	tarekmania
+dfe105f9	ca25a06d-5fdadf3e_coverregion[221][314]	rpfpacklib
+dfe10f61	gellhornraceway_alternateloop_navmesh[199][268]	rpfpacklib
 dfe117f1	prop_am_beer_logger_bottle_01b_open	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 dfe11c05	sb_38_instances_long_lod_8	ahmed605,openrage,openvi-ce,viceviewervi
 dfe1267b	prop_am_fence_rail_07b	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -150406,6 +150697,7 @@ dfeef0f8	gangboss_shootout_boss_one	tarekmania
 dfeef349	prop_am_crate_plastic_11a	ahmed605,durtyfree,openvi-ce,viceviewervi
 dfeefb13	pDwd	tarekmania
 dfeefcf7	id23e_gas_1_to_decals.#dr	viceviewervi
+dfeefe2a	6aaaa6e1-c32f1439-e96ce27_navmesh[241][213]	rpfpacklib
 dfef0277	n09_w13_48	ahmed605,openrage,openvi-ce,viceviewervi
 dfef0303	CTI_MECH_MUDR_CAR_MODL_BJ.awc	openvi-ce
 dfef03b1	kNeverSync	asm512
@@ -150877,6 +151169,7 @@ dffaece6	ss_22_instances_med_lod_0	ahmed605,openrage,openvi-ce,viceviewervi
 dffaef64	core_3118	ahmed605,openrage,openvi-ce
 dffaf4eb	Livery2	lynxnathan,openrage,tarekmania
 dffafa64	PRF_ALPHA	lynxnathan,tarekmania
+dffafcd1	fh_dawson_res_water_mid_coverregion[234][307]	rpfpacklib
 dffafdd6	ft_kmodshp_imp_on_ft	viceviewervi
 dffb05f8	s03_e03_005_slod_children3	openrage,openvi-ce,viceviewervi
 dffb0d19	FAM1_BHAE	tarekmania
@@ -150917,6 +151210,7 @@ dffc0cd3	waterfogatlas-1662	ahmed605,openrage,openvi-ce,viceviewervi
 dffc1340	cin@mny_escrt_mcs1_shootout_starts_p2_t02-9	ahmed605,openvi-ce,viceviewervi
 dffc1847	NETWORK_SET_INVITE_FAILED_MESSAGE_FOR_INVITE_MENU	tarekmania
 dffc1d21	hi@n11_w11_24	openrage,openvi-ce,viceviewervi
+dffc2604	ufo_1_coverregion[218][238]	rpfpacklib
 dffc2d4f	lo_afm_rail_crossing_01_slod_children0	openrage,openvi-ce,viceviewervi
 dffc43f1	cin@clb_meet_mcs1_get_keys_p1_t06_x1.#cd	viceviewervi
 dffc5ed0	ky_42_hd_9_45_60	openrage,openvi-ce,viceviewervi

@@ -30,7 +30,7 @@ Every hash that appears in a PS5 story save, named or not, with the evidence for
 | `vehicle_compendium.tsv` | Every base-model vehicle: model, the key the compendium uses (the hash of its game name), the page that counts it | 231 |
 | `gang_operations.tsv` | The 44 gang locations: owner hash, gang, the name the map uses, and whether it counts for 100% | 44 |
 | `missions_and_tasks.tsv` | Content IDs of story missions, optional tasks and side missions, with titles | 137 |
-| `robbery_locations.tsv` | Robbery locations by type | 149 |
+| `robbery_locations.tsv` | Robbery locations by type | 154 |
 
 The columns that matter most:
 
@@ -45,11 +45,11 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,414,990 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,419,796 hashes with every name proposed
 for them and where each came from. It merges the public GTA VI name lists (asm512, lynxnathan, tarekmania and
 ahmed605's strings database, openrage's GTA VI archive entry names, script names and settings save field names,
-OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, and Vice Viewer VI's name list with each name's
-stem, `viceviewervi`), the radio track categories and DJ speech categories of CherryXIV's GTA VI Radio Simulator
+OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, Vice Viewer VI's name list with each name's
+stem, `viceviewervi`, and the archive names in Nenkai's RPFPackLib that the others lack, `rpfpacklib`), the radio track categories and DJ speech categories of CherryXIV's GTA VI Radio Simulator
 (`radiosim`), the text label names recovered in psviethoa's gta6-text-lang (`gta6-text-lang`, dumped by CyberLeek), the
 names in DurtyFree's GTA VI data dumps (`durtyfree`, with its 210,645 model names) and in Zia-ullah-khan's car spawn maps
 (`zia-ullah-khan`), and the names verified above (`save-garage`). A hash can have several names. When one of them
@@ -145,7 +145,7 @@ Found a new name or a wrong one? Add it to a file in `contributions/` and open a
 ## License
 
 MIT (`LICENSE`) for this repository's own work. The asm512, lynxnathan, tarekmania, ahmed605, openrage, Vice Viewer
-VI and GTA VI Radio Simulator name lists and the radio catalog are MIT licensed too; their license texts are in `third_party/LICENSES.md`.
+VI, GTA VI Radio Simulator and RPFPackLib name lists and the radio catalog are MIT licensed too; their license texts are in `third_party/LICENSES.md`.
 
 DurtyFree's GTA VI data dumps, Zia-ullah-khan's car spawn maps, Cuebert's gta6-save-editor (three save field names),
 OnlyMoisties' native table and psviethoa's gta6-text-lang (text label names) are published without a license. Only their names, hashes and tables are used here, each marked with its source, and

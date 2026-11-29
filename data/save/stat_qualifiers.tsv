@@ -473,6 +473,7 @@ bfddb0a5	coastguard_base_spec	confirmed	Garda		25		spec-id scheme <model>_base_s
 1cd859ac	coke	named			3				
 17f10552	collectiblecards	likely			1		pair crack core x core		all_names.json
 9e20c73c	collectibles	named			1				
+dc34099e	collectiblesetscompleted	named		Unidentified collectible count	1				
 57779727	combat	named			3				
 16e8faec	combatfocus	likely			27		pair crack core x core		all_names.json
 cedc489e	comet7_base_spec	confirmed	Comet S2		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -3593,7 +3594,6 @@ d93a081b			Stunt		7
 d9864cce			Stunt: Land the jump using a personal vehicle		11				
 da987e69			RON Stop'N'Snack - Bayside		1				
 dbdefd6c			Eris		2				
-dc34099e				Unidentified collectible count	1				
 dc4de70d			Race		5				
 dc573b3e			Stunt: Chain both jumps on Saltrock Bridge		11				
 dc73ff17				Convenience store	3				
