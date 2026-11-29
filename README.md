@@ -2,7 +2,7 @@
 
 Grand Theft Auto VI (GTA 6) stores names as 32-bit joaat hashes: stats, items, vehicles, missions, save keys, radio
 songs. This repository is a lookup table for them. It covers what each hash in a GTA VI story save stands for, how the
-name was found and how sure it is, and one merged index of 1.36 million hashes from the community's GTA 6 name lists.
+name was found and how sure it is, and one merged index of 2.39 million hashes from the community's GTA 6 name lists.
 Everything is plain tab-separated text, sorted, one row per hash, so it works with any tool: grep, a spreadsheet,
 Python or a modding tool.
 
@@ -128,8 +128,17 @@ Found a new name or a wrong one? Add it to a file in `contributions/` and open a
 
 ## Related
 
-- [Save Garage](https://github.com/NotHGM/save-garage): edit a GTA VI story save on PS5 (money, ammo, stats, 100%
-  completion and every value in the save), built on these names.
+- [Save Garage](https://github.com/NotHGM/save-garage): edit a GTA VI story save on PS5 (money, ammo and guns, stats,
+  levels, 100% completion, the story cheats and every value in the save), built on these names. Website:
+  [savegarage.dev](https://savegarage.dev).
+
+## Sponsoring and citing
+
+- **Sponsor:** the database is free. If it helps your project, you can support the work through
+  [GitHub Sponsors](https://github.com/sponsors/NotHGM).
+- **Citing:** if you use these names in your work, cite the database from [CITATION.cff](CITATION.cff) (GitHub's
+  "Cite this repository" button gives APA and BibTeX), and credit the sources it merges, listed in
+  [third_party/LICENSES.md](third_party/LICENSES.md).
 
 ## License
 

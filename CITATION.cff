@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these names in your work, please cite the GTA 6 hash database as below, and credit the sources it merges (third_party/LICENSES.md)."
+title: "GTA 6 hash database"
+type: dataset
+authors:
+  - name: "NotHGM"
+    website: "https://github.com/NotHGM"
+abstract: >-
+  A lookup table for the 32-bit joaat hashes Grand Theft Auto VI (GTA 6) uses as names: what each hash in a GTA VI
+  story save stands for, how the name was found and how sure it is, a merged index of the community's GTA 6 name lists
+  (MIT, with a separate GPL-3.0 folder for names from GPL sources), and a table of script natives. Plain tab-separated
+  text, one row per hash.
+license: MIT
+repository-code: "https://github.com/NotHGM/gta6-hash-database"
+url: "https://savegarage.dev"
+keywords:
+  - "GTA VI"
+  - "GTA 6"
+  - "joaat"
+  - "hash names"
+  - "reverse engineering"
+  - "save files"
+references:
+  - type: software
+    title: "Save Garage"
+    authors:
+      - name: "NotHGM"
+    repository-code: "https://github.com/NotHGM/save-garage"
+    url: "https://savegarage.dev"
+    license: GPL-3.0-only
