@@ -357,3 +357,9 @@ Used in: data/community-gpl (neon-tide), from commit ca22e28b: the vehicle prese
 neon-save-editor/src/presets.rs and lowline_police from neon-save-editor/src/vehicles.rs (ids only, not display names
 or descriptions). GNU General Public License v3.0 or later. Neon Tide takes the preset ids from the SixStarMods vehicle
 list (https://sixstarmods.com/wiki/vehicles/), which reads them from the game files; credit to both.
+
+## viper-community/viper
+
+Used in: data/community-gpl (viper), from commit 4d25e17: the timecycle variable, modifier and XML root element
+names in .agents/skills/viper-modding/references/timecycle-variables.md (names only). GNU General Public License
+v3.0 or later.

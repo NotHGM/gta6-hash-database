@@ -65,9 +65,9 @@ OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMo
 
 ### `data/community-gpl/`: names from GPL-3.0 sources
 
-`hashes.tsv`: 28,380 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG) and
-Neon Tide's vehicle preset ids. Their GPL licences don't allow them in the MIT index, so this folder is GPL-3.0 (see
-its `README.md` and `LICENSE`); 1,296 of the hashes aren't in the MIT index.
+`hashes.tsv`: 28,430 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG),
+Neon Tide's vehicle preset ids and VIper's timecycle names. Their GPL licences don't allow them in the MIT index, so
+this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,333 of the hashes aren't in the MIT index.
 
 ### `data/game/`: game data tables
 
@@ -157,4 +157,4 @@ https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase, credited as its README a
 `third_party/LICENSES.md`. Its licence reserves all rights, and the MIT license here does not cover those names.
 
 `data/community-gpl/` is GPL-3.0 (its own `LICENSE`), for the names from SixNG, Two-Play/openRAGE, tarekmania's
-confirmed layer and Neon Tide.
+confirmed layer, Neon Tide and VIper.

@@ -169,6 +169,7 @@ hash	names	sources	in_mit_index
 01b0b964	COPY	sixng,tarekmania-confirmed	yes
 01b4fa71	set_int_02_outfit_predator	two-play-openrage	yes
 01b50b2d	TransitionRules	sixng	yes
+01b563ff	Render_Booth_Calibration	viper	
 01b62326	gpuPtFxName	two-play-openrage	yes
 01b8b76e	gcollisionlifemodifier	two-play-openrage	yes
 01b91ccb	ConditionalSay	two-play-openrage	yes
@@ -398,6 +399,7 @@ hash	names	sources	in_mit_index
 03d548cb	DistanceToStart	two-play-openrage	yes
 03d8555a	MinFineAimTimeHoldingStick	two-play-openrage	yes
 03d865b9	MaxThrottle	two-play-openrage	yes
+03da28d9	postfx_white_balance_dst_color_temp	viper	
 03da2d17	AT_THROW_TARGET	sixng,tarekmania-confirmed	yes
 03dba839	LevelSettings	sixng	
 03ddeef4	penumbra_unique_capri_pink_preset1	neon-tide	
@@ -1326,6 +1328,7 @@ hash	names	sources	in_mit_index
 0be216ca	VEH_EXHAUST_15	sixng,tarekmania-confirmed	yes
 0be242c5	wrinklemasksampler_4	two-play-openrage	yes
 0be6aa37	MinAngleBetweenShots	two-play-openrage	yes
+0bec08d5	lens_dist_cube_coeff	viper	yes
 0bec3c21	RadiusWeaponBlocked	two-play-openrage	yes
 0bef8aaa	ShouldUseDifferentMinHeightAboveWaterOnFirstUpdate	two-play-openrage	yes
 0bf67cbf	sampfiltered	two-play-openrage	yes
@@ -1399,6 +1402,7 @@ hash	names	sources	in_mit_index
 0c892ba1	CamDir	sixng,two-play-openrage	yes
 0c8a0477	EVENT_SHOCKING_VISIBLE_WEAPON	sixng,tarekmania-confirmed,two-play-openrage	yes
 0c8eed15	fMaxHeliSpeedForRappel	two-play-openrage	yes
+0c91249d	postfx_dof_max_plane_start_dist	viper	
 0c928991	Position	sixng,tarekmania-confirmed,two-play-openrage	yes
 0c951a24	IsParent	sixng	yes
 0c968cfb	WEATHER_DEPENDENT	sixng,tarekmania-confirmed,two-play-openrage	yes
@@ -1759,6 +1763,7 @@ hash	names	sources	in_mit_index
 0fcd9c8d	MedResTargetDistanceCutoff	two-play-openrage	yes
 0fcdcdff	splashOutPtFxEnabled	two-play-openrage	yes
 0fcdd409	upperbodyfeathered_filter	two-play-openrage	yes
+0fcf28f2	timecycle_keyframe_data	viper	
 0fd43668	BIRD_ON_FOOT	two-play-openrage	yes
 0fd50f1a	TrailFxFadeInTime	two-play-openrage	yes
 0fd837f2	LightFrequency	two-play-openrage	yes
@@ -2805,6 +2810,7 @@ hash	names	sources	in_mit_index
 18c8c0b5	VFXGROUP_GRASS	sixng,tarekmania-confirmed,two-play-openrage	yes
 18c8cbae	CanSprintInFollowLeaderSeekEntity	two-play-openrage	yes
 18c9d61c	splashTrailPtFxDepthEvoMax	two-play-openrage	yes
+18ca3a07	postfx_white_balance_enabled	viper	
 18ca6c12	softnesscurve	two-play-openrage	yes
 18cad353	AttachLeftHand	two-play-openrage	yes
 18cbf655	ShouldCheck	sixng	yes
@@ -2884,6 +2890,7 @@ hash	names	sources	in_mit_index
 197dae72	Bools	sixng	yes
 197eaadd	MotionProperties	sixng	yes
 198257ce	MoodExcited	two-play-openrage	yes
+19835960	postfx_local_exposure_hl_contrast	viper	
 198530f1	plane	sixng	yes
 198abd84	BONETAG_NECK_Z	two-play-openrage	yes
 198acc58	goffsetscale1	two-play-openrage	yes
@@ -2989,6 +2996,7 @@ hash	names	sources	in_mit_index
 1a7fcefa	handler	sixng	yes
 1a82bbc0	avoidForwardExtraOffset	two-play-openrage	yes
 1a8709d0	SourceNameHash	two-play-openrage	yes
+1a88fb9a	postfx_vignette_inner_radius	viper	
 1a892e62	DRA_FATAL_HEAD_SHOT	sixng,tarekmania-confirmed,two-play-openrage	yes
 1a912a03	SteeringWheelBlendOutApproachSpeed	two-play-openrage	yes
 1a92b562	RagdollAbortPoseMaxVelocity	two-play-openrage	yes
@@ -3546,6 +3554,7 @@ hash	names	sources	in_mit_index
 1fa9543f	disableProjectileDriveby	two-play-openrage	yes
 1faa248c	rage__ptxgpuDropRenderSettings	two-play-openrage	yes
 1faa63ab	Green	sixng,tarekmania-confirmed	yes
+1faddac1	postfx_dof_focus_distance_bias	viper	
 1fb0ab66	CMiniMapSaveStructure	two-play-openrage	yes
 1fb29bed	no180Blend	two-play-openrage	yes
 1fb72d48	HS_Healthy	sixng,tarekmania-confirmed	yes
@@ -3732,6 +3741,7 @@ hash	names	sources	in_mit_index
 21570ddb	MinTurnRateScaleVehicle	two-play-openrage	yes
 215c892d	CAgitatedActionCallPolice	two-play-openrage	yes
 215ceee3	screenRatioForFootRoom	two-play-openrage	yes
+215f3dfd	postfx_vignette_axis_scale_y	viper	
 216993ea	interior	two-play-openrage	yes
 216ad81f	TrespassGuardModelName	two-play-openrage	yes
 216b4927	CExtensionDefExplosion	sixng	yes
@@ -3972,6 +3982,7 @@ hash	names	sources	in_mit_index
 23b5076f	naSET_Auto_Buddy_Combat_Shot_At	sixng,tarekmania-confirmed	
 23b7e867	fMoveBlendRatioLerpTime	two-play-openrage	yes
 23b9b1df	MinTimeSinceDriverValidToShuffle	two-play-openrage	yes
+23bf1ea6	postfx_ptfx_dof	viper	
 23bf85b7	PinVert	two-play-openrage	yes
 23c0e543	artificialAmbientOcclusion	two-play-openrage	yes
 23c2da24	Humans	sixng,tarekmania-confirmed	yes
@@ -4249,6 +4260,7 @@ hash	names	sources	in_mit_index
 2626f68c	AccurateModeAccuracyModifier	two-play-openrage	yes
 262c839d	controlIntensityA	tarekmania-confirmed	yes
 262db812	BF_DONT_SAY_PANIC_ON_FLEE	two-play-openrage	yes
+262e479b	postfx_vignette_axis_scale_x	viper	
 262f6640	SteeringWheelBlendInApproachSpeed	two-play-openrage	yes
 2631823c	Hate	sixng,tarekmania-confirmed	yes
 2631b008	VEH_ARM1	sixng,tarekmania-confirmed	yes
@@ -5832,6 +5844,7 @@ hash	names	sources	in_mit_index
 349c8d17	CanClimb	sixng,tarekmania-confirmed	yes
 349d273f	tintmaskmetallic	tarekmania-confirmed	
 349edd56	FleeTargetTooCloseDistance	two-play-openrage	yes
+34a0c760	postfx_exposure_tweak	viper	
 34a22ae4	set_pent_office_blocker	two-play-openrage	yes
 34a2abab	Origin	sixng,tarekmania-confirmed	yes
 34a6867d	INPUT_SCALED_LOOK_UD	two-play-openrage	yes
@@ -6315,6 +6328,7 @@ hash	names	sources	in_mit_index
 38d2623f	PRIO_IDLE	sixng,tarekmania-confirmed,two-play-openrage	yes
 38d2eb17	fFadeOutCutsceneDuration	two-play-openrage	yes
 38d5d6aa	AmplitudeMax	sixng	yes
+38d6f81a	postfx_dof_max_plane_end_dist	viper	
 38da06a2	sphere	two-play-openrage	yes
 38dac297	HasRagdollConstraints	two-play-openrage	yes
 38de5c6c	fWheelImpactOffset	two-play-openrage	yes
@@ -6529,6 +6543,7 @@ hash	names	sources	in_mit_index
 3a7b1c6e	BONETAG_TAIL0	two-play-openrage	yes
 3a7c3408	ShouldMeasurePostAlphaPixelDepth	two-play-openrage	yes
 3a7d3d1d	gworldinstancematrix	two-play-openrage	yes
+3a7e5fdc	postfx_noise_size	viper	yes
 3a8883ad	IgnorePeds	sixng,tarekmania-confirmed	yes
 3a8a3dda	OnHitDamageAmountMin	two-play-openrage	yes
 3a8bb5c5	unsharpamount	two-play-openrage	yes
@@ -7181,6 +7196,7 @@ hash	names	sources	in_mit_index
 3fe7e3a0	TitleDirectoryName	two-play-openrage	yes
 3fe85ff4	ShouldTerminateIfOccludedByAttachParent	two-play-openrage	yes
 3fedbcdc	UseBoatBlocker	two-play-openrage	yes
+3ff3e661	timecycle_modifier_data	viper	
 3ff50562	LOOKIK_ROT_LIM_NARROWEST	sixng,tarekmania-confirmed,two-play-openrage	yes
 3ff78f1c	AllowFlee	sixng	yes
 3ffe77b6	PedDirToPedCoverCosAngleTol	two-play-openrage	yes
@@ -7278,6 +7294,7 @@ hash	names	sources	in_mit_index
 40d201f8	vTiles	two-play-openrage	yes
 40d6cb7b	avgluminancetexture	two-play-openrage	yes
 40d948d8	fogvolumedepthsampler	two-play-openrage	yes
+40d9de94	postfx_vignetting_intensity	viper	yes
 40db2a2f	windscreen_r	sixng,tarekmania-confirmed,two-play-openrage	yes
 40dcfd17	ObjectId	sixng	yes
 40df6fa5	ParentFront	sixng,tarekmania-confirmed	yes
@@ -8977,6 +8994,7 @@ hash	names	sources	in_mit_index
 501e718e	MENU_UNIQUE_ID_REPLAY_EDITOR	two-play-openrage	yes
 501ea306	INPUT_QUICK_SELECT_SECONDARY_NAV_PREV	sixng,tarekmania-confirmed	yes
 50229826	UsePlaneExplosionDamageCapInMP	sixng,tarekmania-confirmed,two-play-openrage	yes
+5023e4b8	postfx_intensity_bloom	viper	yes
 5026d4df	CMultiplayerStatsSaveStructure	two-play-openrage	yes
 50294d1f	ShouldForceUseofSideOffset	two-play-openrage	yes
 502d6864	driverName	two-play-openrage	yes
@@ -9677,6 +9695,7 @@ hash	names	sources	in_mit_index
 5696371b	aircraftDownwashPtFxDist	two-play-openrage	yes
 5696a3dd	fFowWaterHeight	two-play-openrage	yes
 5699498c	NoIK	sixng,tarekmania-confirmed,two-play-openrage	yes
+569d3bdf	postfx_vignette_bloom_intensity	viper	
 56a12dcc	VFXGROUP_GLASS_BULLETPROOF	sixng,tarekmania-confirmed,two-play-openrage	yes
 56a406ff	color6	two-play-openrage	yes
 56a51aca	INPUT_VEH_FLY_BOMB_BAY	two-play-openrage	yes
@@ -9957,6 +9976,7 @@ hash	names	sources	in_mit_index
 58f90106	MinBackOffDistance	two-play-openrage	yes
 58fcea50	CScenarioPointRegion	sixng,two-play-openrage	yes
 58fdc464	noiselum	two-play-openrage	yes
+58feea18	postfx_vignette_tint_b	viper	
 5907cb49	vExtraRoomPos	two-play-openrage	yes
 59083ccc	VehicleMinSpeedForPlayerActivation	two-play-openrage	yes
 590b3c66	DistToEntryToAllowForcedActionMode	two-play-openrage	yes
@@ -10000,6 +10020,7 @@ hash	names	sources	in_mit_index
 5955884e	ActionResult	two-play-openrage	yes
 5959b430	garmentTextures	sixng	
 595b834e	PlaneDrivingSubtaskArrivalDist	two-play-openrage	yes
+595fa22a	postfx_local_exposure_dt_contrast	viper	
 5960bd42	SeatShufflingSpringDampingRatio	two-play-openrage	yes
 5963082a	ConditionSet	sixng	yes
 59655ac7	extra_15	sixng,tarekmania-confirmed	yes
@@ -11031,6 +11052,7 @@ hash	names	sources	in_mit_index
 62b6d5e6	Abandoned	sixng	yes
 62b7a889	nMonetaryValue	two-play-openrage	yes
 62c5786f	frequencyMax_1	two-play-openrage	yes
+62c65d0a	postfx_lens_flares_intensity	viper	
 62c75eb3	PointRadius	sixng	yes
 62c78f64	iObjectId	sixng,two-play-openrage	yes
 62c7f1bf	iEndTime	two-play-openrage	yes
@@ -11447,6 +11469,7 @@ hash	names	sources	in_mit_index
 66b43e56	VaultFallTestAngle	two-play-openrage	yes
 66be822e	Convergence	two-play-openrage	yes
 66c0819c	fBigmapOffset	two-play-openrage	yes
+66c4fcf2	postfx_desaturation	viper	yes
 66c53591	IsDefault	sixng,tarekmania-confirmed	yes
 66c7d2e5	EVENT_GET_OUT_OF_WATER	sixng,tarekmania-confirmed,two-play-openrage	yes
 66ca0e9a	IOM_JOYSTICK_BUTTON25	sixng,tarekmania-confirmed,two-play-openrage	yes
@@ -12108,6 +12131,7 @@ hash	names	sources	in_mit_index
 6c76c951	kernelradius	two-play-openrage	yes
 6c78b43d	CScenarioConditionIsRadioPlaying	two-play-openrage	yes
 6c7a4b26	ActionDatas	sixng	yes
+6c7b2cb4	postfx_vignette_outer_radius	viper	
 6c82e61d	HeightSamples	sixng	
 6c86c52e	FrictionMax	sixng	yes
 6c8a7ee8	UsesNoDoorTransitionForExit	two-play-openrage	yes
@@ -12934,6 +12958,7 @@ hash	names	sources	in_mit_index
 7402a4ec	CAmbientModelSets	two-play-openrage	yes
 7403aba1	ActionCombatAlignRate	two-play-openrage	yes
 7403e6bd	ExitVehicleRouteMinDistance	two-play-openrage	yes
+74045a21	postfx_motionblur_strength_scale	viper	
 7405002a	KEY_F16	sixng,tarekmania-confirmed,two-play-openrage	yes
 74063297	cloth_upper_coat_scientist	two-play-openrage	yes
 7407c061	wheelName	sixng,two-play-openrage	yes
@@ -13525,6 +13550,7 @@ hash	names	sources	in_mit_index
 7984ab7f	UseRestrictedTorsoLeanIK	sixng,tarekmania-confirmed,two-play-openrage	yes
 79863094	fTargetDistance	sixng	yes
 7987858a	FrameMax	two-play-openrage	yes
+7987a432	postfx_exposure_max	viper	yes
 798b72e7	AnimScript	sixng,tarekmania-confirmed	yes
 798d153f	INPUT_GAME_MENU_RIGHT_AXIS_Y	sixng,tarekmania-confirmed	yes
 799161dc	naSET_Player_Targeting	sixng,tarekmania-confirmed	yes
@@ -14621,6 +14647,7 @@ hash	names	sources	in_mit_index
 831cccd8	CWeaponInfoBlob__sWeaponGroupArmouredGlassDamage	two-play-openrage	yes
 832005fa	PREF_VID_RESOLUTION	two-play-openrage	yes
 832a6f2f	SuperHighFallStart	two-play-openrage	yes
+832abe6f	postfx_vignette_tint_g	viper	
 832c9443	INPUT_FRONTEND_TOUCH_ZOOM_Y	sixng,tarekmania-confirmed	yes
 832eaed5	CScenarioGroupInfo	two-play-openrage	yes
 832f9801	ExitVehicleMaxDistance	two-play-openrage	yes
@@ -15650,6 +15677,7 @@ hash	names	sources	in_mit_index
 8c10e1af	MeleeScale	two-play-openrage	yes
 8c134b98	AllowBodyColorMapping	two-play-openrage	yes
 8c1b3c88	Gate	sixng,tarekmania-confirmed	yes
+8c1ca304	postfx_dof_enable	viper	
 8c1d122a	CDispatchHelperSearch__Constraints	two-play-openrage	yes
 8c1e77f6	dj_01_lights_03	two-play-openrage	yes
 8c24fedb	AmmoMaxMP	two-play-openrage	yes
@@ -16189,6 +16217,7 @@ hash	names	sources	in_mit_index
 90eae540	CarryingBody	sixng,tarekmania-confirmed	yes
 90ebe89b	CDispatchHelperVolumes__Tunables__Position	two-play-openrage	yes
 90f2c9d9	extra_11	sixng,tarekmania-confirmed,two-play-openrage	yes
+90f33d4e	postfx_motionblurlength	viper	yes
 90f3d830	SpineAdditiveBlendInDuration	two-play-openrage	yes
 90f41201	BLEND_INVERT	sixng,tarekmania-confirmed	yes
 90f4fd1b	enveffscale	two-play-openrage	yes
@@ -17572,6 +17601,7 @@ hash	names	sources	in_mit_index
 9ce58cdf	Core	sixng	yes
 9ceb543e	standard_alpha_liquid_opaque_liquid	tarekmania-confirmed	
 9cee0ba6	TimeToLookBehind	two-play-openrage	yes
+9cf1b0ee	postfx_dof_override_focus_distance_blend	viper	
 9cf34386	StartExtendedProbeTime	two-play-openrage	yes
 9cf38c60	StartRollDownStairs	two-play-openrage	yes
 9cf766d3	INPUT_CREATOR_RT	two-play-openrage	yes
@@ -17974,6 +18004,7 @@ a0564b59	misc_1	sixng,tarekmania-confirmed,two-play-openrage	yes
 a0567985	Direction	two-play-openrage	yes
 a05792c5	MENU_UNIQUE_ID_HEADER_LANDING_PAGE	two-play-openrage	yes
 a057cc96	CruiseSpeedMultiplierForMaxSlowdown	two-play-openrage	yes
+a058667d	postfx_dof_override_focal_length_blend	viper	
 a05e7ca3	CPED_CONFIG_FLAG_TargettableWithNoLos	sixng,tarekmania-confirmed	yes
 a05f6635	maxDelay	sixng	yes
 a0611ac2	rage__cutfAttachmentEventArgs	two-play-openrage	yes
@@ -19090,6 +19121,7 @@ aa43ce8a	MaxDistanceFromPlayer	two-play-openrage	yes
 aa4aa542	CVehicleClipRequestHelper__Tunables	two-play-openrage	yes
 aa4c2c69	LackOfHostility	two-play-openrage	yes
 aa4c3048	RRA_CHECK_GROUND_RANGE	two-play-openrage	yes
+aa4d2860	postfx_noise	viper	yes
 aa5093bf	NmShotTuningSet	two-play-openrage	yes
 aa523d97	forceOn	sixng	yes
 aa57ccb8	fwFacialClipSetVariationInfo	two-play-openrage	yes
@@ -19451,6 +19483,7 @@ ad8c8901	CVideoEditorMenuItem	two-play-openrage	yes
 ad90321a	GROUP_FLAG_Modular	sixng,tarekmania-confirmed	yes
 ad90f861	AssistedAimVehicleWeapon	sixng,tarekmania-confirmed,two-play-openrage	yes
 ad945ffd	WanderRadius	two-play-openrage	yes
+ad957eff	postfx_contrast_amount	viper	
 ad95afcd	invert	sixng	yes
 ad965835	camScriptedFlyCameraMetadataInputResponse	two-play-openrage	yes
 ad997695	PARTITION_2	two-play-openrage	yes
@@ -19680,6 +19713,7 @@ af9ce001	CAgitatedConditionIsUsingScenario	two-play-openrage	yes
 af9d3223	NoReticuleTargetAngularLimitCloseDistMin	two-play-openrage	yes
 af9d39f0	BoneDatas	sixng	yes
 afa1c518	PREF_VID_STEREO_CONVERGENCE	two-play-openrage	yes
+afa35938	lens_dist_coeff	viper	yes
 afaa213e	AimProbeRadiusOverrideFPSScope	two-play-openrage	yes
 afb02915	percentage	sixng,two-play-openrage	yes
 afb1c2dd	exposures	two-play-openrage	yes
@@ -19705,6 +19739,7 @@ afd624bf	sunposition	two-play-openrage	yes
 afd7d73f	TargetCharacters	sixng	
 afd9042b	motionblurmatrix	two-play-openrage	yes
 afdb76e0	palettesampler	two-play-openrage	yes
+afdee5c4	render_booth_ped	viper	
 afe45c1a	DebugSwapInstantly	two-play-openrage	yes
 afe4e6b9	MaxLookAroundForwardOffset	two-play-openrage	yes
 afe580fd	CanJump	sixng,tarekmania-confirmed	yes
@@ -19755,6 +19790,7 @@ b05daea6	CDataFileMgr__ContentChangeSet	two-play-openrage	yes
 b05ddeba	freqAndAmp	two-play-openrage	yes
 b0660bce	wrinklemasksampler_2	two-play-openrage	yes
 b069d835	BargeBehavior	sixng,tarekmania-confirmed	yes
+b0709481	chrom_aberration_coeff	viper	yes
 b071014e	OutroRotationScalingDefaultStartPhase	two-play-openrage	yes
 b0710322	AttachParentUpwardSpeedScalingInAirEnvelopeRef	two-play-openrage	yes
 b0733662	boatPropellerPtFxScale	two-play-openrage	yes
@@ -19916,6 +19952,7 @@ b1db618b	veh_army	two-play-openrage	yes
 b1dd9ffc	gmirrorcracksampler	two-play-openrage	yes
 b1df2baf	Link	sixng	yes
 b1e2a493	INPUT_GAME_MENU_OPTION	sixng,tarekmania-confirmed	yes
+b1e319d2	postfx_local_exposure_sh_contrast	viper	
 b1e6ea81	FLAG_USE_TURRET_RELATIVE_AIM_CALCULATION	two-play-openrage	yes
 b1e96a44	ENERGY_TYPE_SPECIAL_ABILITY_CRITICAL	sixng,tarekmania-confirmed	yes
 b1f44fed	CJunctionTemplate	two-play-openrage	yes
@@ -20003,6 +20040,7 @@ b2cf2614	CIRCULAR	sixng,tarekmania-confirmed	yes
 b2d21155	WindowTint	sixng,two-play-openrage	yes
 b2d22aee	ACTIVATE_CHARACTER	sixng,tarekmania-confirmed	yes
 b2d65052	PCF_DisableHorseShunting	sixng,tarekmania-confirmed	yes
+b2d8faba	postfx_dof_override_fnumber_blend	viper	
 b2dae6d8	Approach_Natural	sixng,tarekmania-confirmed	
 b2df9bfc	SCR_CHAR_TREVOR	two-play-openrage	yes
 b2e15619	defaultSpecular	tarekmania-confirmed	yes
@@ -20165,6 +20203,7 @@ b43d397c	sveDict	two-play-openrage	yes
 b43ecda2	RemoveReticuleDuringBlindFire	two-play-openrage	yes
 b43f26b2	AllowNearbyCoverUsage	sixng,tarekmania-confirmed	yes
 b442a806	Config	two-play-openrage	yes
+b444a1c8	postfx_dof_focal_length	viper	
 b446df12	UsePedAsCamEntity	two-play-openrage	yes
 b4475960	History	sixng,two-play-openrage	yes
 b449979f	ZONEBIND_FILE	two-play-openrage	yes
@@ -20720,6 +20759,7 @@ b983bbe6	timeAndStateFlags	two-play-openrage	yes
 b989a5ee	DOT_FIRST	sixng,tarekmania-confirmed	yes
 b98ad8d6	entity_set_style_2	two-play-openrage	yes
 b98b07d0	veh_mid	two-play-openrage	yes
+b98efa48	postfx_vibrancy_amount	viper	
 b9959e7f	DropForRunway	two-play-openrage	yes
 b9993ce9	noisehighlum	two-play-openrage	yes
 b99ebd84	DefaultPitchSmoothingRate	two-play-openrage	yes
@@ -21019,6 +21059,7 @@ bc73ab51	ConsiderAsInWaterInLowLodPhysics	sixng,tarekmania-confirmed,two-play-op
 bc756765	fadeInTime	two-play-openrage	yes
 bc76acc0	coneOuterAngleOrCapExt	two-play-openrage	yes
 bc78dac1	fSampleBottom	two-play-openrage	yes
+bc790eb8	chrom_aberration_coeff2	viper	yes
 bc7a17bf	Arrows	two-play-openrage	yes
 bc7c13b5	release	sixng,tarekmania-confirmed	yes
 bc820bc9	INPUT_REPLAY_TIMELINE_PICKUP_CLIP	sixng,tarekmania-confirmed,two-play-openrage	yes
@@ -21873,6 +21914,7 @@ c4582032	fVelocityMax	sixng	yes
 c45fa1ef	ggrassskipinstance	two-play-openrage	yes
 c460ec17	glifetimescale	two-play-openrage	yes
 c4622bba	clipItems	two-play-openrage	yes
+c46240cd	postfx_vignette_tint_r	viper	
 c465f3bb	PedComponentSetName	two-play-openrage	yes
 c46b5a91	clipSet	sixng,two-play-openrage	yes
 c46f7dd8	CPopSchedule	two-play-openrage	yes
@@ -21938,6 +21980,7 @@ c5123927	VehicleSpeed	sixng,tarekmania-confirmed	yes
 c513478b	wheelPuncturePtFxName	two-play-openrage	yes
 c513c026	SDialogueCharacters	two-play-openrage	yes
 c51732ec	MaxTargetSteerAngleToContinueFromPursue	two-play-openrage	yes
+c51c8494	postfx_vignette_intensity	viper	
 c51d76c5	TypeRules	sixng	yes
 c523e3bc	ButtonPrompts	two-play-openrage	yes
 c5276f80	IOM_AXIS_RDL	sixng,tarekmania-confirmed,two-play-openrage	yes
@@ -23865,6 +23908,7 @@ d7294a3a	CScenarioChainingEdge__eAction	two-play-openrage	yes
 d72dbc0a	InvalidIfSourceEntityIsOtherEntity	two-play-openrage	yes
 d72eb171	IsFontOutlineEnabled	two-play-openrage	yes
 d732a690	SelectionChance	sixng	yes
+d733d37f	postfx_local_exposure_enabled	viper	
 d734795d	MENU_UNIQUE_ID_HOME_OPEN_JOBS	two-play-openrage	yes
 d7352baa	int02_ba_garage_blocker	two-play-openrage	yes
 d735aa1c	entity_set_disc_03	two-play-openrage	yes
@@ -23969,6 +24013,7 @@ d801860f	TimeToStare	two-play-openrage	yes
 d802cc10	TurnRightSlowClipId	two-play-openrage	yes
 d805e5d9	swag_art	two-play-openrage	yes
 d8072639	CPED_CONFIG_FLAG_SwimmingTasksRunning	sixng,tarekmania-confirmed	yes
+d80a519f	postfx_dof_max_plane_coc	viper	
 d80b526a	fCamberRear	two-play-openrage	yes
 d81159cb	PedChestZOffset	two-play-openrage	yes
 d8145f2d	DamageModifier	two-play-openrage	yes
@@ -25079,6 +25124,7 @@ e236b69d	MinXRotation	two-play-openrage	yes
 e236cdd7	InvestigatorCautious	sixng,tarekmania-confirmed	yes
 e2389a8e	ZONE_RIGHT_LEG	two-play-openrage	yes
 e23a0440	PreferUsingRateScaledAuthoredVelocityOnBlendout	sixng,tarekmania-confirmed	
+e23a8279	postfx_exposure	viper	yes
 e23cb1ff	vehiclelight_bicycle	two-play-openrage	yes
 e23cd830	CConfigCamera	sixng	yes
 e23d0046	MENU_UNIQUE_ID_HOME_NEWSWIRE	two-play-openrage	yes
@@ -25121,6 +25167,7 @@ e29a94d4	SprintParams	sixng	yes
 e29a99a3	albedoIndex	sixng	yes
 e29efbda	INPUT_CONTEXT_Y	sixng,tarekmania-confirmed	yes
 e2a519fb	IntroClipId	two-play-openrage	yes
+e2a586fc	postfx_color_grading_enabled	viper	
 e2a8b992	disturbanceType	two-play-openrage	yes
 e2adf315	naSET_Companion_Shot_Enemy_Dialogue	sixng,tarekmania-confirmed	yes
 e2aec8fe	NoiseAmpMaxDistLerp	two-play-openrage	yes
@@ -26020,6 +26067,7 @@ eae173e2	WEAPON_SETS_METADATA_FILE	sixng,tarekmania-confirmed	yes
 eae3465b	bDealsEnduranceDamage	two-play-openrage	yes
 eae54092	VEH_INDICATOR_LR	sixng,tarekmania-confirmed	yes
 eae64b9e	VEH_WHEELHUB_RM3	sixng,tarekmania-confirmed	yes
+eaea376d	postfx_exposure_min	viper	yes
 eaead5ab	fSuspensionBiasFront	two-play-openrage	yes
 eaef1cb9	INPUT_FRONTEND_RDOWN	sixng,tarekmania-confirmed,two-play-openrage	yes
 eaf480bf	noise1sampler	two-play-openrage	yes
@@ -26863,6 +26911,7 @@ f2ac3281	CInVehicleOverrideInfo	two-play-openrage	yes
 f2b054f1	EVENT_COMBAT_TAUNT	sixng,tarekmania-confirmed,two-play-openrage	yes
 f2b09780	DefaultMinTranslationScalingValue	two-play-openrage	yes
 f2b11ce7	BlanketForceScale	two-play-openrage	yes
+f2b13f14	postfx_dof_fnumber	viper	
 f2b6320d	fHeading	sixng	yes
 f2b71420	VehicleCullRangeOffScreen	two-play-openrage	yes
 f2b83ab1	CR_Medium	sixng,tarekmania-confirmed,two-play-openrage	yes
@@ -27662,6 +27711,7 @@ f9d00f41	mod_col_8	two-play-openrage	yes
 f9d280dd	CTaskSubmarineChase__Tunables	two-play-openrage	yes
 f9d2e54f	MinLateralSkidSpeed	two-play-openrage	yes
 f9d38e74	rage__spdPlane	two-play-openrage	yes
+f9d9ddb5	postfx_dof_focus_distance	viper	
 f9df5914	AtAngle	sixng	yes
 f9df5b02	apart_hi_smokes_a	two-play-openrage	yes
 f9e3435c	fireFlags	sixng	yes
