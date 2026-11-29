@@ -2,7 +2,7 @@
 
 Grand Theft Auto VI (GTA 6) stores names as 32-bit joaat hashes: stats, items, vehicles, missions, save keys, radio
 songs. This repository is a lookup table for them. It covers what each hash in a GTA VI story save stands for, how the
-name was found and how sure it is, and one merged index of 2.39 million hashes from the community's GTA 6 name lists.
+name was found and how sure it is, and one merged index of 2.40 million hashes from the community's GTA 6 name lists.
 Everything is plain tab-separated text, sorted, one row per hash, so it works with any tool: grep, a spreadsheet,
 Python or a modding tool.
 
@@ -45,7 +45,7 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,388,582 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,401,770 hashes with every name proposed
 for them and where each came from. It merges the public GTA VI name lists (asm512, lynxnathan, tarekmania and
 ahmed605's strings database, openrage's GTA VI archive entry names, script names and settings save field names,
 OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, and Vice Viewer VI's name list with each name's
@@ -66,7 +66,7 @@ OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMo
 
 `hashes.tsv`: 28,380 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG) and
 Neon Tide's vehicle preset ids. Their GPL licences don't allow them in the MIT index, so this folder is GPL-3.0 (see
-its `README.md` and `LICENSE`); 1,786 of the hashes aren't in the MIT index.
+its `README.md` and `LICENSE`); 1,296 of the hashes aren't in the MIT index.
 
 ### `data/game/`: game data tables
 

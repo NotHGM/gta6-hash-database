@@ -1,10 +1,10 @@
 {
  "collectibles": 1012,
- "community_hashes": 2388582,
+ "community_hashes": 2401770,
  "game_data": 4743,
  "gang_operations": 44,
  "gpl_hashes": 28380,
- "gpl_hashes_not_in_mit_index": 1786,
+ "gpl_hashes_not_in_mit_index": 1296,
  "items": 1138,
  "json_keys": 843,
  "missions_and_tasks": 137,

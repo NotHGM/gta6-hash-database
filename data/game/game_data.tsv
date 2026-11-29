@@ -779,7 +779,7 @@ hash	kind	name	other_names
 28b67aca	vehicle	contender	
 28bed98d	ped		g_m_m_fro_cigar_00
 28c38046	ped		s_m_x_aa_marinaattendantformal_00
-28c910c8	ped_capsule		flamingo
+28c910c8	ped_capsule		Flamingo | flamingo
 28cc29a8	ped		m_ban_setup_m_01
 28d37f29	pickup		
 28d975e5	ped_capsule	monitor	
@@ -927,7 +927,7 @@ hash	kind	name	other_names
 2ff9c0f8	pickup		
 30001a78	ped		m_clb_steal_f_02
 3005c855	ped		s_m_x_aa_drivertrain_00
-3013fb61	ped_capsule		
+3013fb61	ped_capsule		Jellyfish
 30240037	ammo		ammo_rifle_rubber
 3025d62e	ped		a_m_o_aa_genpopretireecasual_mixed_mixed_mid_00
 302b97c6	pickup		
@@ -1086,7 +1086,7 @@ hash	kind	name	other_names
 3943304c	ped		cti_deal_sltc_m_00
 3944d5a0	vehicle	furia	
 3944f402	pickup		
-3948c1b4	ped_capsule		chimpanzee
+3948c1b4	ped_capsule		Chimpanzee | chimpanzee
 394be50d	ped		m_mny_party_m_02
 397d9c50	ped		ie_card_m_00
 397deb2e	ped		cs_keys_lady
@@ -1460,7 +1460,7 @@ hash	kind	name	other_names
 4ca0bf06	ped		
 4caee762	ped		ie_psmug_m_01
 4cc0dcfe	ped		m_mny_car_f_00
-4cd03748	ped_capsule		manatee
+4cd03748	ped_capsule		Manatee | manatee
 4cddb9fd	ped		s_m_x_lx_firefighteruniform_00
 4ce7b376	pickup		
 4cecbc6c	ped		s_m_x_kc_firefighteruniform_00
@@ -1562,7 +1562,7 @@ hash	kind	name	other_names
 513e4e17	weapon_accuracy		
 5145207d	ped		s_m_x_aa_privatesecurityhigh_00
 5161aae9	weapon_accuracy		
-517b7711	ped_capsule		otter
+517b7711	ped_capsule		Otter | otter
 517f979e	ped		
 518fcbb3	ped		sws_racec_f_00
 51aacc63	ped		s_m_x_aa_carrentalstaff_00
@@ -4103,7 +4103,7 @@ dede29a7	vehicle_colour
 dee8946e	ped	crm_monkey_capuchinwhiteheaded_m_00	
 df1f5308	weapon	weapon_pistol_fiftycal	
 df2a1f34	animal_tuning		
-df318ca3	ped_capsule		eel
+df318ca3	ped_capsule		Eel | eel
 df41f1a4	weapon_accuracy		
 df488392	pickup		
 df4d67cd	ped_capsule	eagle	
