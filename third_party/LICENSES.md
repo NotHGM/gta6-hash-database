@@ -266,7 +266,7 @@ SOFTWARE.
 
 # Sources published without a license
 
-These three repositories publish no license, so there is no license text to reproduce and the MIT license of this
+These repositories publish no license, so there is no license text to reproduce and the MIT license of this
 repository does not cover what comes from them. Only names, hashes and the tables below are used, each marked with its
 source. If you wrote one of them and want it removed or credited differently, open an issue.
 
@@ -296,6 +296,12 @@ saves. No code is used.
 Used in: data/natives (onlymoisties), from commit 3a65ab7: natives.tsv (PS5 01.002.001). Published without a
 license.
 
+
+## psviethoa/gta6-text-lang
+
+Used in: data/community (gta6-text-lang), from commit 932ac7c: the 14,004 text label names it recovered for the
+game's text tables (the `label` column of en-US.tsv, each checked to hash to its string key). Names and hashes only;
+none of the game text. The dump itself is credited to CyberLeek. No license file.
 
 # Sources with all rights reserved
 
