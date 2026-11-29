@@ -16779,6 +16779,7 @@ hash	names	sources
 91c7b7b8	DLC_MP_FIXER_M_PHEAD_2_2	tarekmania
 91c7b8d6	nb_lel_02e_instances_med_10	ahmed605,openrage,openvi-ce,viceviewervi
 91c7b9ea	sn_44_building03_a_dtl.#dr	viceviewervi
+91c7bb7d	radio_track_category_showintro_night	radiosim
 91c7e563	ModelFlagsTextBox	tarekmania
 91c7e832	mint_worktop_unit_02a	ahmed605,durtyfree,openvi-ce,viceviewervi
 91c7f229	cs_alvan_west	openvi-ce,viceviewervi
@@ -43344,6 +43345,7 @@ hash	names	sources
 949f30f0	lo_orc_03_tunnel02_17_cloth.#dr	viceviewervi
 949f3325	s11_w01_placement_instances_long_lod_0.#map	viceviewervi
 949f36e7	s04_w11_placement_instances_long_hd_1	openrage,openvi-ce,viceviewervi
+949f37d0	radio_track_category_advert	radiosim
 949f3b4c	n06_w06_hd_0_171_172.#map	viceviewervi
 949f42fc	x883DAB2D	tarekmania
 949f4793	core_13898	ahmed605,openrage,openvi-ce
@@ -90591,6 +90593,7 @@ hash	names	sources
 99ac4d6d	DISCOCAB_BIRD_FLIPSOFF7_L.awc | discocab_bird_flipsoff7_l.awc	openvi-ce,viceviewervi
 99ac5f10	v_epsilonism	tarekmania
 99ac61bc	flow_s000_dev_complete_j	viceviewervi
+99ac66a7	radio_track_category_dj_banter_welcome	radiosim
 99ac68bc	FX32h5	tarekmania
 99ac8530	ma_sqr_08_77	ahmed605,openrage,openvi-ce,viceviewervi
 99ac8794	buffalo6_bullbar_light_03_brushguards_01_mid.#ft	viceviewervi

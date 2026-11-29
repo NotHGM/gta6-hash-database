@@ -61939,6 +61939,7 @@ a69caa84	n14_w12_056_lod	durtyfree
 a69cac68	navmesh[286][247]	ahmed605,openrage
 a69cbfb6	n12_e03_042_hd.#dr	viceviewervi
 a69cc8e9	dn_14_water_slod2	ahmed605,durtyfree,openvi-ce,viceviewervi
+a69cd028	dj_speech_category_to	radiosim
 a69cd63b	w_sr_shrewsbury_01_stock_03_hi	ahmed605,openvi-ce,viceviewervi
 a69cde2e	sn_19_instances_10	ahmed605,openrage,openvi-ce,viceviewervi
 a69cdf15	GetCameraViewDir	tarekmania
@@ -77219,6 +77220,7 @@ a8385be8	tw3_03_slod1_19_286_425	openvi-ce,viceviewervi
 a8385e05	s01_w08_slod2_children3	openrage,openvi-ce,viceviewervi
 a8385ec8	gameplay@locomotion@male_generic@emotion@relieved@standing@idle_var05@stance_neutral.#cd	viceviewervi
 a83861b4	scripted@switch_scenes@story000@sws_swrvce@ig1_sewer_voice	durtyfree,openvi-ce,viceviewervi
+a838719f	dj_speech_category_outro_track_specific	radiosim
 a838760e	FMM_BBAA	tarekmania
 a83876f2	s09_w03_007_hd.#dr	viceviewervi
 a838788d	gameplay@locomotion@male_generic@cover@standing@peek@up@loop@stance_left_wide	durtyfree,openvi-ce,viceviewervi
@@ -118610,6 +118612,7 @@ aca27aa2	SineCurve:	tarekmania
 aca28ca2	ds_09_slod1_27_300_375.#map	viceviewervi
 aca29065	int_trl_2_gfa_o4	ahmed605,openrage,openvi-ce,viceviewervi
 aca29d24	tw4_04c_vfx_water_decal_00.#dr	viceviewervi
+aca2a0c4	radio_track_category_ident	radiosim
 aca2a1c4	ap_02_31.#bn	viceviewervi
 aca2a4eb	ambient@scenarios@characters@lucia@lying@beachchair@flat@female_a@average@react_look@active_look.#cd	viceviewervi
 aca2a5fd	ma_cnw_06_hd_2_28_42.#map	viceviewervi

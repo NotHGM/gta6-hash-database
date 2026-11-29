@@ -77362,6 +77362,7 @@ hash	names	sources
 38449baf	prop_am_sign_water_noaccess_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 3844ab93	s08_w15_010_slod_children3.#bdr	viceviewervi
 3844b22b	fh_shl_01_tunnel_slod_children0	openrage,openvi-ce,viceviewervi
+3844b720	hidden_radio_haitian_mixtape	radiosim
 3844b8ea	n06_w16_slod2_children10	openrage,openvi-ce,viceviewervi
 3844bf9c	ThicknessY	asm512
 3844c32f	gameplay@interaction_ped@carry@special_loco@rafa@carried@lh@walk	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -144933,6 +144934,7 @@ hash	names	sources
 3f7334a4	s08_w03_011_hd.#dr	viceviewervi
 3f73445c	n08_w04_placement_instances_med_19.#map	viceviewervi
 3f73558c	nm_05_slod_children12	openrage,openvi-ce,viceviewervi
+3f7364c0	dj_speech_category_weather	radiosim
 3f736727	xB5C51B5502E85E83	tarekmania
 3f736998	ma_mar_05_lod_s3_children2.#bdr	viceviewervi
 3f736bb7	ambient@scenarios@stand@dance@hiphop@high@female_a@average@stand_enter.#cd	viceviewervi

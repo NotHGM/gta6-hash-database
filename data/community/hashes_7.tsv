@@ -28004,6 +28004,7 @@ hash	names	sources
 72ff1d51	tw4_26_fen1b_frames.#dr	viceviewervi
 72ff1ef4	s15_w09_016_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 72ff2532	s04_w01_placement_instances_med_86	openrage,openvi-ce,viceviewervi
+72ff27d4	radio_track_category_showintro	radiosim
 72ff2e73	GET_BLIP_SPRITE	tarekmania
 72ff37f7	FMT_BPAA	tarekmania
 72ff4a7a	n05_w02_placement_instances_med_hd_2.#map	viceviewervi
@@ -32617,6 +32618,7 @@ hash	names	sources
 737d8dd3	gameplay@locomotion@female_generic@normal@standing@lead_in_walk_stop_slow@pa@stance_neutral	ahmed605,durtyfree,openvi-ce,viceviewervi
 737d8f95	tw10_08d_boat_chocks_02	ahmed605,durtyfree,openvi-ce,viceviewervi
 737d9717	ANIML_GPAE	tarekmania
+737dad87	dj_speech_category_general	radiosim
 737daec2	WILLARD | Willard | willard	ahmed605,durtyfree,openrage,openvi-ce,save-garage,tarekmania,viceviewervi
 737dbaa0	gameplay@locomotion@male_generic@injured@crit@stand@idle@stance_l_w@trans@from_normal.#cd	viceviewervi
 737dbb57	s03_w07_011_slod_children0.#bdr	viceviewervi

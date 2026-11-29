@@ -19610,6 +19610,7 @@ d218b8bc	n08_w06_slod2_children13	openrage,openvi-ce,viceviewervi
 d218cb7b	gore_gib_l_calf_000.#dr	viceviewervi
 d218cbc6	nb_lel_04_tee_02.#dr	viceviewervi
 d218d2d7	n10_w09_88.#bn	viceviewervi
+d218d9fc	radio_track_category_ident_night	radiosim
 d218de84	waterfogatlas-1584	ahmed605,openrage,openvi-ce,viceviewervi
 d218e345	n11_w01_slod2_children4.#bdr	viceviewervi
 d218e3af	n17_w08_016_slod_children3.#bdr	viceviewervi
@@ -36758,6 +36759,7 @@ d3f001e3	cover_seashark.#mt	viceviewervi
 d3f00617	CSC_MLM_DLVR2_IG1_POSE9.awc	openvi-ce
 d3f0156c	DLC_MP_IE_M_JBIB_17_13	tarekmania
 d3f01dfa	CST7_DMAQ	tarekmania
+d3f02d44	radio_track_category_talk_night	radiosim
 d3f03b51	bogan_roof_att_retro_xsml_mnt_01_mid.#ft	viceviewervi
 d3f04306	n05_w05_slod2_children4	openrage,openvi-ce,viceviewervi
 d3f04a8b	nm_04_instances_long_0	ahmed605,openrage,openvi-ce,viceviewervi
@@ -46281,6 +46283,7 @@ d4f54df7	n15_w08_25	ahmed605,openrage,openvi-ce,viceviewervi
 d4f55048	navmesh[175][234]	ahmed605,openrage
 d4f5524a	coin_roll_and_toss	tarekmania
 d4f5546f	s05_w06_materiallistfile.#mt	viceviewervi
+d4f555bd	radio_track_category_music_night	radiosim
 d4f558cf	SOL5_AGAA	tarekmania
 d4f55ddc	ma_mar_05_slghterhouse_14_hay_b.#dr	viceviewervi
 d4f56972	veg_crop_lettuce_hyd_02b.#dr	viceviewervi
@@ -103758,6 +103761,7 @@ db102954	DLC_MP_PILOT_M_HAND_1_14	tarekmania
 db103793	ap_04_slod_children39.#bdr	viceviewervi
 db1038a4	x2016C603D6B8987C	tarekmania
 db104688	DLC_MP_BIKER_F_SPECIAL_4_1	tarekmania
+db104ef5	radio_track_category_showoutro	radiosim
 db1062db	nm_18_instances_med_4.#map	viceviewervi
 db106411	lo_spl_01_instances_9	ahmed605,openrage,openvi-ce,viceviewervi
 db107610	tw10_11b_bbd_04b.#dr	viceviewervi
@@ -145669,6 +145673,7 @@ df856dd6	goreh_fr1_002+hi	openrage
 df8579a5	s12_w11_006_slod_children0	openrage,openvi-ce,viceviewervi
 df85864a	TimeToAvoidTargetAfterDamaged	lynxnathan,tarekmania
 df858d89	CPacketTimeCycleModifier	tarekmania
+df85922c	radio_track_category_showoutro_night	radiosim
 df859a2f	n01_w07_027_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 df85a093	cs_amb_race_organizer	openvi-ce,viceviewervi
 df85a613	ambient@scenarios@cower@barstool@atbar@med@male_a@average@idles@idle_lo	ahmed605,durtyfree,openvi-ce,viceviewervi

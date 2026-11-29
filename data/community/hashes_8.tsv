@@ -86,6 +86,7 @@ hash	names	sources
 800296dc	gameplay@creatures@land@mammal@tiger@injured@getup@run@right	ahmed605,durtyfree,openvi-ce,viceviewervi
 80029c98	MinBreathStateChangeExhaustedToIdleFromLow	tarekmania
 8002a66d	s02_w13_001_slod_children0.#bdr	viceviewervi
+8002a72f	radio_track_category_ident_to_ads	radiosim
 8002a98f	ss_67_house_03_structure.#dr	viceviewervi
 8002abd9	s08_w01_016_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 8002bc01	n20_w10_063_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -22773,6 +22774,7 @@ hash	names	sources
 826bdbb5	n09_w20_001_slod_children0.#bdr	viceviewervi
 826bff72	computer_enter	tarekmania
 826c182a	IS_NETWORK_LOADING_SCENE	tarekmania
+826c1fd1	dj_speech_category_time_of_day	radiosim
 826c2597	n11_w14_015_slod_children0	openrage,openvi-ce,viceviewervi
 826c2dae	prop_am_dj_isolator_vault_club_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 826c327c	DOES_RELATIONSHIP_GROUP_EXIST	tarekmania
@@ -97914,6 +97916,7 @@ hash	names	sources
 8a65843a	provide	tarekmania
 8a659432	LEADERBOARDS_READ_CLEAR_ALL	tarekmania
 8a65996f	sn_14_sn_14_druglab_burnt_slod	openrage,openvi-ce,viceviewervi
+8a65a02d	radio_track_category_to_ad	radiosim
 8a65af9c	s04_w01_placement_instances_med_lod_1.#map	viceviewervi
 8a65bc90	CAIConditionBlackboardTimestamp	asm512
 8a65d118	gameplay@melee@blunt_2h@chr_base_female@escalation@run_shove.#cd	viceviewervi
@@ -116014,6 +116017,7 @@ hash	names	sources
 8c521037	s15_w10_34.#bn	viceviewervi
 8c5212a9	cin@clb_meet_ext_p1a3_t04_x1-1.#ad	viceviewervi
 8c52170f	prop_am_clutter_workshop_02a	ahmed605,durtyfree,openvi-ce,viceviewervi
+8c521f20	dj_speech_category_outro	radiosim
 8c521fc4	s03_w08_placement_instances_med_2.#map	viceviewervi
 8c522d89	DLC_MP_LOW2_M_JBIB_0_9	tarekmania
 8c523114	CTaskDeadBodyScenario	tarekmania
