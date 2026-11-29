@@ -57,7 +57,7 @@ comes from `save-garage`, that name has been checked against real saves.
 ### `data/natives/`: script natives
 
 `natives.tsv`: 6,827 script natives by their 64-bit hash (these aren't joaat names, so they have a table of their
-own), 2,784 of them named, with the namespace, the names proposed and where they came from, and from
+own), 3,281 of them named, with the namespace, the names proposed and where they came from, and from
 OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMoisties/gta6-native-db (PS5
 01.002.001, `onlymoisties`) and openrage's natives-gta6-merged.json (Xbox 1.0.2.1, `openrage`).
 
