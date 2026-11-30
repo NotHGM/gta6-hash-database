@@ -45,7 +45,7 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,419,796 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,424,009 hashes with every name proposed
 for them and where each came from. It merges the public GTA VI name lists (asm512, lynxnathan, tarekmania and
 ahmed605's strings database, openrage's GTA VI archive entry names, script names and settings save field names,
 OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, Vice Viewer VI's name list with each name's
