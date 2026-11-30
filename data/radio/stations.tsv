@@ -1,5 +1,5 @@
 key	name	kind	recordings
-bonus_tracks	Bonus Tracks	music	35
+bonus_tracks	Bonus Tracks	music	30
 public_bodega_the_dj	Bodega the DJ	premixed	41
 public_dj_stevie_j	DJ Stevie J	premixed	23
 public_the_sniper_of_la_perle	The Sniper of La Perle	premixed	23
@@ -23,7 +23,7 @@ radio_the_chamber	The Chamber 106.6	music	99
 radio_the_vault	The Vault Radio	premixed	1
 radio_the_wipe	The Wipe	talk	196
 radio_v_rock	V-Rock	music	186
-radio_vcrr	VCRR	music	238
+radio_vcrr	VCRR	music	243
 radio_vice_city_fm	Vice City FM	music	208
 radio_wktt	WKTT	talk	138
 radio_wwfm	Worldwide FM	premixed	41

@@ -151,7 +151,7 @@ assets/gta6_names/vocabulary.txt; from commit 276a2c8 (first merged from 95131cf
 names and the script strings in assets/gta6_script_names (names-*.tsv; each row is checked against its hash); and from commits 1a37ec0, 2362bc1 and 9c955cc: the field names of the settings save
 (KNOWN_SETTINGS_FIELD_NAMES in crates/io/or-io/src/gta6/save.rs); and from commit 17dee10 (the repository is now
 ragetools/openrage): the PSO and meta parser names in crates/io/or-io/data/gta6_parser_names.txt. And data/natives
-(openrage), from commit b2350c9: assets/gta6_script_names/natives-gta6-merged.json (names and namespaces only; the
+(openrage), from commit 04612a7: assets/gta6_script_names/natives-gta6-merged.json (names and namespaces only; the
 parameter types it takes from modpapi/scripthook-vi under CC BY 4.0 are not used here).
 
 ```
@@ -384,7 +384,7 @@ GNU General Public License v3.0.
 
 ## tarekmania/gta6-namehash (confirmed layer)
 
-Used in: data/community-gpl (tarekmania-confirmed), from commit 92fae94: confirmed.json, which it builds partly
+Used in: data/community-gpl (tarekmania-confirmed), from commit 2e707e6: confirmed.json, which it builds partly
 from SixNG (GPL-3.0). Its dictionary.json stays in the MIT index as before (see above).
 
 ## NeonTideVI/neon-tide

@@ -203,7 +203,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x078513A3232AE227	NETWORK	NETWORK_HANDLE_FROM_USER_ID	onlymoisties,openrage	openrage:listing	0x6C24950		Any
 0x07951F625AC95F4E	ANIMSCRIPT	_CREATE_BLACKBOARD_FLOAT_LISTENER	openrage	openrage:exe-behaviour-medium			
 0x07956039D15A7F34	PED	RELEASE_PED_VISIBILITY_TRACKING	onlymoisties,openrage	openrage:context+layout	0x6B2DBD0		Any
-0x079672557DDCDDD8		_FIND_CLOSEST_VEHICLE_NODE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CD9C60		Any
+0x079672557DDCDDD8	PATH	_FIND_CLOSEST_VEHICLE_NODE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CD9C60		Any
 0x079CC8ACD422F8FD	PLAYER	_GET_RELATIONSHIP_STATE	onlymoisties,openrage	openrage:exe-ghidra-consensus	0x6CAF730		Any
 0x07A22330A969A4B0	ENTITY	_IS_ENTITY_IN_BOUNDS_OF_SCRIPT_AREA	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B63460		Any
 0x07A98578D6B1A671			onlymoisties,openrage		0x6C847B0		Any
@@ -289,7 +289,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x0A8FE2EB4F79373F	PED	_IS_PED_COWERING	onlymoisties,openrage	openrage:listing-guess	0x6C39160		Any
 0x0A91EC79125A3413	GRAPHICS	_ANIMPOSTFX_STOP_STACKHASH_POSTFX	onlymoisties,openrage	openrage:listing-guess	0x6B88A90		Any
 0x0A928622DD3031B6	VEHICLE	SET_DISABLE_TURRET_MOVEMENT	openrage	openrage:context+layout			
-0x0AA0D35B0AD89469		_GET_REAL_ESTATE_HASHES	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CB6E40		Any
+0x0AA0D35B0AD89469	MISC	_GET_REAL_ESTATE_HASHES	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CB6E40		Any
 0x0AA5AD4EC65D03A5			onlymoisties,openrage		0x6C5FA20		Any
 0x0AA7656EB23C0C68			onlymoisties,openrage		0x6B246F0		Any
 0x0AAC99DD4E228B5E	INVENTORY	_INVENTORY_GET_ITEM_IS_NEW	onlymoisties,openrage	openrage:exe-ghidra-consensus-3	0x6BE5910		Any
@@ -438,7 +438,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x0FFFC09603F21411			onlymoisties,openrage		0x6D73310		Any
 0x0FFFD09603F21411			onlymoisties,openrage		0x6D73CC0		Any
 0x1003CB0EF3DBFA1A			onlymoisties,openrage		0x6D350F0		Any
-0x100615D94FDC6AED		_GET_SCENARIO_POINT_ARRAY_FROM_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CCC350		Any
+0x100615D94FDC6AED	TASK	_GET_SCENARIO_POINT_ARRAY_FROM_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CCC350		Any
 0x100DBD1AE690A29E			onlymoisties,openrage		0x6D192E0		Any
 0x10117A64433BD4FA			onlymoisties,openrage		0x6C86980		Any
 0x10128FD6A87EE4A5	PED	_SET_PED_HAIR_WETNESS	onlymoisties,openrage	openrage:exe-ghidra-consensus-3	0x6C46220		Any
@@ -834,7 +834,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x1E39988B8EE0911D	MISC	_GET_TEXT_MESSAGE_SLOT_COUNT	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B226A0		Any
 0x1E41D470FA1C2965	STREAMING	_SET_REDUCE_VEHICLE_MODEL_BUDGET	onlymoisties,openrage	openrage:exe-ghidra-medium	0x6B1CC30		Any
 0x1E4CF9F600CCF782	CAMERA	_CAM_ATTACH_TO_ENTITY_AT_CURRENT_POSITION	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B30090		Any
-0x1E5C6769E414BD3C		_REQUEST_SCENARIO_TYPE_FOR_PED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CD5900		Any
+0x1E5C6769E414BD3C	STREAMING	_REQUEST_SCENARIO_TYPE_FOR_PED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CD5900		Any
 0x1E5CB67576A79F57	SCRIPT	_POST_SCRIPT_SIGNAL	onlymoisties,openrage	openrage:exe-ghidra-medium	0x6DEA770		Any
 0x1E908484004ADF5C	TASK	_TASK_KNOCKED_OUT_SET_DURATION	onlymoisties,openrage,ragengineer	openrage:exe-behaviour-medium | ragengineer:	0x6D31490		Any
 0x1E9DC3DD4AF70C88			onlymoisties,openrage		0x6C64530		Any
@@ -2142,7 +2142,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0x50842C300C43409C	SHAPETEST	_START_SHAPE_TEST_BOX_EXCLUDING_ENTITIES	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CCFB40		Any
 0x50A8695BA4DD157D	VEHICLE	_SET_VEHICLE_CAN_USE_TARGETING	onlymoisties,openrage	openrage:exe-ghidra-consensus-3	0x6DC1C00		Any
 0x50A8836310CB8585	STREAMING	_STREAMING_PRESET_REQUEST	onlymoisties,openrage	openrage:exe-ghidra-medium	0x6B81810		Any
-0x50B18F26E9C848CF		_CREATE_SCENARIO_POINT_ATTACHED_TO_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CCB160		Any
+0x50B18F26E9C848CF	TASK	_CREATE_SCENARIO_POINT_ATTACHED_TO_ENTITY	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CCB160		Any
 0x50B831D1E99F53A5	SCRIPT	_TAG_GET_PROP	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CE9BE0		Any
 0x50C39669FE3B360B			onlymoisties,openrage		0x6DD2A70		Any
 0x50D6F38557EDF141	PERSCHAR	_GET_SCHEDULE_ACTIVE_OF_PERSCHAR	onlymoisties,openrage	openrage:exe-ghidra-consensus	0x6C761C0		Any
@@ -5402,7 +5402,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xCAD100DE1C1D6C98			onlymoisties,openrage		0x6B90C70		Any
 0xCAD84A37FF790367			onlymoisties,openrage		0x6CA9140		Any
 0xCADBD4B810AEDBD1	AUDIO	_CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION | _CLEAR_CONVERSATION_LINE_HISTORY	onlymoisties,openrage,ragengineer	openrage:exe-ghidra-medium | ragengineer:	0x6AD6620		Any
-0xCAE602E79CABC8C5		_IS_SCENARIO_INFO_FLAG_SET	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CC7F00		Any
+0xCAE602E79CABC8C5	TASK	_IS_SCENARIO_INFO_FLAG_SET	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CC7F00		Any
 0xCAEF901A142F5B16	VEHICLE	SET_VEHICLE_TYRES_CAN_BURST	onlymoisties,openrage,ragengineer	openrage:listing | ragengineer:	0x6DAA5B0		Any
 0xCAF09BEC02BE2E2B	INVENTORY	_SET_ITEM_PROMPT_INFO_REQUEST	onlymoisties,openrage,ragengineer	openrage:listing-guess | ragengineer:	0x6BE4A60		Any
 0xCAF5A18E7A234107			onlymoisties,openrage		0x6CC6130		Any
@@ -6721,7 +6721,7 @@ hash	namespace	names	sources	confidence	ps5_handler	params	return
 0xFBAEC2554BC03245	PLAYER	_RESET_PLAYER_SPECIAL_ABILITY_PART	onlymoisties,openrage	openrage:exe-ghidra-consensus-3	0x6C8AC80		Any
 0xFBAFC777947C9E81	FIRE	START_SCRIPT_FIRE	onlymoisties,openrage,ragengineer	openrage:listing | ragengineer:	0x6B54520		Any
 0xFBAFD3343AD46B39	ENTITY	_PLACE_ENTITY_ON_GROUND_PROPERLY_DEFERRED	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6B17CA0		Any
-0xFBB64A2F78B3A94C		_GET_VEHICLE_NODE_TYPE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CDB540		Any
+0xFBB64A2F78B3A94C	PATH	_GET_VEHICLE_NODE_TYPE	onlymoisties,openrage	openrage:exe-behaviour-medium	0x6CDB540		Any
 0xFBC5DA887D632DD1	SCRIPT	BG_GET_SCRIPT_ID_FROM_NAME_HASH	onlymoisties,openrage	openrage:exe-ghidra-official	0x6AE5240		Any
 0xFBD03A3C4E6A0057	PED	SET_DRIVER_ABILITY	onlymoisties,openrage,ragengineer	openrage:listing | ragengineer:	0x6C3EC50		Any
 0xFBD63755D7BFF6D3			onlymoisties,openrage		0x6B8B6F0		Any
