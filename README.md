@@ -94,7 +94,7 @@ Most schedule hashes are still unnamed. If you find one, a contribution is welco
 | File | What it holds |
 |---|---|
 | `stations.tsv` | The 28 stations, with their keys |
-| `song_names.tsv` | 1,658 song and recording names with their 32-bit and 29-bit hashes (audio uses both) |
+| `song_names.tsv` | 1,680 song and recording names with their 32-bit and 29-bit hashes (audio uses both) |
 | `tracklist.tsv` | The published track list by station |
 
 `data/counts.json` has the size of every table.

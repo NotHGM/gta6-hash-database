@@ -34,6 +34,7 @@ hash32	hash29	text	title	artist	context	kind
 03f9d3e5	03f9d3e5	sarama	Sarama	Oumou Sangaré	AfroBank FM	credit_song_name
 040cbc48	040cbc48	H_TWO_O	H_TWO_O			observed_song_name
 040cbc48	040cbc48	H_TWO_O	TF?	Don Toliver	Bodega the DJ	research_title_alias
+043b7a4f	043b7a4f	SILK	Freak Me (early ending)			observed_song_name
 043b7a4f	043b7a4f	silk	Silk	Fuse One	Leonida Jazz Radio	credit_song_name
 046877ee	046877ee	SOAK_CITY	SOAK_CITY			observed_song_name
 046877ee	046877ee	soak_city	Soak City	310babii ft. Mustard, Tyga, Blueface, OhGeesy & BlueBucksClan	BODEGA THE DJ	credit_song_name
@@ -187,6 +188,7 @@ hash32	hash29	text	title	artist	context	kind
 1d901c80	1d901c80	step_in_the_arena	Step In The Arena	Gang Starr	Dirty South Classics	credit_song_name
 1dd97d5c	1dd97d5c	LOVE_IS_A_LONG_ROAD	LOVE_IS_A_LONG_ROAD			observed_song_name
 1dd97d5c	1dd97d5c	love_is_a_long_road	Love Is A Long Road	Tom Petty	V-Rock	credit_song_name
+1df830be	1df830be	get_your_numbr	Get Your Number			observed_song_name
 1e46dd6f	1e46dd6f	radio_la_ola	Radio La Ola			station_key
 1e6171cf	1e6171cf	WASSUP_GWAY	WASSUP_GWAY			observed_song_name
 1e6171cf	1e6171cf	wassup_gway	Wassup Gway	Famous Sally & YB	VCRR	credit_song_name
@@ -401,6 +403,7 @@ hash32	hash29	text	title	artist	context	kind
 38fb9c9a	18fb9c9a	money_dont_lie	Money Don’t Lie	Real Dimez	Bonus Tracks	research_title_alias
 3921ffa8	1921ffa8	TONIGHT_TONIGHT_TONIGHT	TONIGHT_TONIGHT_TONIGHT			observed_song_name
 3921ffa8	1921ffa8	tonight_tonight_tonight	Tonight, Tonight, Tonight	Genesis	Emotion 98.3	credit_song_name
+3943e5de	1943e5de	MAGIC_GOUYAD_SIX	Magic Gouyad #6			observed_song_name
 396d6e76	196d6e76	child_support	Child Support	Zenglen	THE SNIPER OF LA PERLE	credit_song_name
 3980b10f	1980b10f	CEE_SEE_MEE	CEE_SEE_MEE			observed_song_name
 3980b10f	1980b10f	CEE_SEE_MEE	CeeSeeMee	Pional	CircoLoco Records Radio	research_title_alias
@@ -487,6 +490,7 @@ hash32	hash29	text	title	artist	context	kind
 4835dd77	0835dd77	haiti	Haiti	John Wicks ft. Kodak Black	THE SNIPER OF LA PERLE	credit_song_name
 48f6885d	08f6885d	TALKING_IN_YOUR_SLEEP	TALKING_IN_YOUR_SLEEP			observed_song_name
 48f6885d	08f6885d	talking_in_your_sleep	Talking In Your Sleep	The Romantics	V-Rock	credit_song_name
+4922c1d0	0922c1d0	THINK_TWICE_REMIX	Think Twice (4hero Remix)			observed_song_name
 495627b0	095627b0	PUMPED_UP_KICKS	PUMPED_UP_KICKS			observed_song_name
 495627b0	095627b0	pumped_up_kicks	Pumped Up Kicks	Foster the People	Flash FM	credit_song_name
 49765ce6	09765ce6	BIRTHDAY_SEX	BIRTHDAY_SEX			observed_song_name
@@ -498,6 +502,7 @@ hash32	hash29	text	title	artist	context	kind
 4a8d2b92	0a8d2b92	crosswind	Crosswind	Billy Cobham	Leonida Jazz Radio	credit_song_name
 4ad53b55	0ad53b55	ALL_OUT_OF_LOVE	ALL_OUT_OF_LOVE			observed_song_name
 4ad53b55	0ad53b55	all_out_of_love	All Out of Love	Air Supply	Emotion 98.3	credit_song_name
+4add32f8	0add32f8	REBIRTH_OF_SLICK_DP	Rebirth of Slick (Cool Like Dat)			observed_song_name
 4b711465	0b711465	NO_FLOCKIN	NO_FLOCKIN			observed_song_name
 4b711465	0b711465	no_flockin	No Flockin’	Kodak Black	BODEGA THE DJ	credit_song_name
 4b711465	0b711465	no_flockin	No Flockin’	Kodak Black	Bodega the DJ	credit_song_name
@@ -520,8 +525,10 @@ hash32	hash29	text	title	artist	context	kind
 4d7c2489	0d7c2489	working_for_the_weekend	Working for the Weekend	Loverboy	RUSTY ANCHOR COVER BAND	credit_song_name
 4e18da83	0e18da83	THERE_IS_ONLY_US	THERE_IS_ONLY_US			observed_song_name
 4e18da83	0e18da83	there_is_only_us	There Is Only Us	Favored Nations	Stockyard FM	credit_song_name
+4e7332c3	0e7332c3	THREE_HUNDRED_BLACKOUT	300 Blackout			observed_song_name
 4e88e885	0e88e885	ANOTHER_LIFE	ANOTHER_LIFE			observed_song_name
 4e88e885	0e88e885	another_life	Another Life	Kano	Vice City FM	credit_song_name
+4ed35820	0ed35820	QUES_ES_LO_QUE_HARE_PARA_AMARTE	Qué es lo que haré para amarte			observed_song_name
 4ef86d8a	0ef86d8a	MR_COOL	MR_COOL			observed_song_name
 4ef86d8a	0ef86d8a	mr_cool	Mr Cool	Kenya Grace	Flash FM	credit_song_name
 4ef86d8a	0ef86d8a	mr_cool	Mr. Cool	Kenya Grace	Flash FM	credit_song_name
@@ -548,6 +555,7 @@ hash32	hash29	text	title	artist	context	kind
 520bcc41	120bcc41	HARD_TO_SAY_IM_SORRY	HARD_TO_SAY_IM_SORRY			observed_song_name
 520bcc41	120bcc41	hard_to_say_im_sorry	Hard to Say I'm Sorry	Chicago	Emotion 98.3	credit_song_name
 520bcc41	120bcc41	hard_to_say_im_sorry	Hard to Say I'm Sorry / Get Away	Chicago	Emotion 98.3	credit_song_name
+529319a2	129319a2	kamikaze	Kamikazi			observed_song_name
 52cf3980	12cf3980	SYMPHONYFM_BRAHMS_SYMPHONYNO3_POCOALLEGRETTO	SYMPHONYFM_BRAHMS_SYMPHONYNO3_POCOALLEGRETTO			observed_song_name
 52cf3980	12cf3980	SYMPHONYFM_BRAHMS_SYMPHONYNO3_POCOALLEGRETTO	Symphony No. 3 in F Major — Poco Allegretto	Brahms	Symphony FM	research_work_alias
 52d5c2c4	12d5c2c4	radio_symphony_fm	Symphony FM			station_key
@@ -568,6 +576,7 @@ hash32	hash29	text	title	artist	context	kind
 550a06b8	150a06b8	go_shorty	50 Bands	Latto ft. Flo Milli	VCRR	research_title_alias
 5522c401	1522c401	SHINE	SHINE			observed_song_name
 5522c401	1522c401	shine	Shine	Booty Luv	Flash FM	credit_song_name
+5533ba04	1533ba04	UNDER_MI_SLENG_TENG	Under Me Sleng Teng Version			observed_song_name
 554db4cf	154db4cf	THATS_ALL_RIGHT	THATS_ALL_RIGHT			observed_song_name
 554db4cf	154db4cf	thats_all_right	That's All Right	Jimmy Rogers	Gloriana Blues Radio	credit_song_name
 558b5279	158b5279	silly_games	Silly Games	Janet Kay	Radio On-U	credit_song_name
@@ -652,6 +661,7 @@ hash32	hash29	text	title	artist	context	kind
 5ef46fa0	1ef46fa0	BLOWIN_SMOKE	BLOWIN_SMOKE			observed_song_name
 5ef46fa0	1ef46fa0	blowin_smoke	Blowin' Smoke	BADBADNOTGOOD, Randy Brecker	Leonida Jazz Radio	credit_song_name
 5f025dce	1f025dce	imma_zoe	Imma Zoe	Black Dada	THE SNIPER OF LA PERLE	credit_song_name
+5f32f407	1f32f407	SILK_FREAK_ME	Freak Me			observed_song_name
 5f32f407	1f32f407	silk_freak_me	Freak Me	Silk	Honey FM	credit_song_name
 5f568867	1f568867	what_you_wont_do	What You Won’t Do for Love	Bobby Caldwell	Worldwide FM	research_title_alias
 5f5bcfe0	1f5bcfe0	COMIN_UNDER_FIRE	COMIN_UNDER_FIRE			observed_song_name
@@ -690,6 +700,7 @@ hash32	hash29	text	title	artist	context	kind
 64ffef1c	04ffef1c	POUND_TOWN	POUND_TOWN			observed_song_name
 64ffef1c	04ffef1c	pound_town	Pound Town	Sexyy Red, Tay Keith	VCRR	credit_song_name
 64ffef1c	04ffef1c	pound_town	Pound Town	Sexyy Red, Tay Keith	VCRR	credit_song_name
+655a7c33	055a7c33	SymphonyFM_Sibelius_SymphonyNo5E_Flat Major_IIIAllegroMolto	Symphony No. 5 in E-Flat Major Op. 82: III. Allegro molto			observed_song_name
 65ef1714	05ef1714	BODY_ROCK	BODY_ROCK			observed_song_name
 65ef1714	05ef1714	BODY_ROCK	Body Rock FM	PAWSA & Fast Eddie	CircoLoco Records Radio	research_title_alias
 66d9fd47	06d9fd47	BLACK_PEPPER	BLACK_PEPPER			observed_song_name
@@ -734,10 +745,12 @@ hash32	hash29	text	title	artist	context	kind
 6e4885c4	0e4885c4	FROM_LONDON_TO_LAGOS_BAYAKA	From London to Lagos (Bayaka Remix)	Eparapo, Dele Sosimi, Bayaka (IT)	AfroBank FM	research_title_alias
 6e5daf67	0e5daf67	FOOL	FOOL			observed_song_name
 6e5daf67	0e5daf67	fool	Fool (If You Think It's Over)	Chris Rea	Emotion 98.3	credit_song_name
+6e9613c2	0e9613c2	SYMPHONYFM_DMITRISHOSTAKOVICH_SYMPHONYNO5_VALLEGRO NON TROPPO	Symphony No. 5 in D Minor, Op. 47: IV. Allegro non troppo			observed_song_name
 6fb9f263	0fb9f263	IF_YOU_LEAVE	IF_YOU_LEAVE			observed_song_name
 6fb9f263	0fb9f263	if_you_leave	If You Leave	Orchestral Manoeuvres in the Dark	Vice City FM	credit_song_name
 7003e8c8	1003e8c8	AFTER_THE_LOVE_IS_GONE	AFTER_THE_LOVE_IS_GONE			observed_song_name
 7003e8c8	1003e8c8	AFTER_THE_LOVE_IS_GONE	After the Love Has Gone	Earth, Wind and Fire	Honey FM	research_title_alias
+703d8a8e	103d8a8e	FEENIN_NIGHT	Feenin’			observed_song_name
 707ed18f	107ed18f	politik	Politik	DWNPLY	Bonus Tracks	research_title_alias
 70c0e60a	10c0e60a	GOT_DAT	GOT_DAT			observed_song_name
 70c0e60a	10c0e60a	got_dat	Got Dat	Pooh Shiesty	VCRR	credit_song_name
@@ -796,6 +809,7 @@ hash32	hash29	text	title	artist	context	kind
 75b157c6	15b157c6	stro_kyat	Stro Kyat	Kaidi Tatham ft. Stro Elliot	Leonida Jazz Radio	credit_song_name
 7660eee7	1660eee7	WORDS	WORDS			observed_song_name
 7660eee7	1660eee7	words	Words	Missing Persons	Vice City FM	credit_song_name
+76a1da69	16a1da69	SIX_FOUR_FIVE	6:45			observed_song_name
 76bfb8d7	16bfb8d7	YOU_MIGHT_THINK	YOU_MIGHT_THINK			observed_song_name
 76bfb8d7	16bfb8d7	you_might_think	You Might Think	The Cars	Vice City FM	credit_song_name
 76c1dc42	16c1dc42	SI_ES_TRUCHO_ES_TRUCHO	SI_ES_TRUCHO_ES_TRUCHO			observed_song_name
@@ -981,6 +995,7 @@ hash32	hash29	text	title	artist	context	kind
 90834f57	10834f57	never_look_back	Never Look Back	DJ Tennis ft. Tomike	CircoLoco Records Radio	credit_song_name
 90d63749	10d63749	symphonyfm_debussy_nocturnesl91nocturnesfetes	Nocturnes, L. 91 — Fetes	Claude Debussy	Symphony FM	research_work_alias
 90d63749	10d63749	symphonyfm_debussy_nocturnesl91nocturnesfetes	symphonyfm_debussy_nocturnesl91nocturnesfetes			observed_song_name
+90e0a78a	10e0a78a	SAMURAI_SAMBA_HOUSE_MIX	SAMURAI (Samba House Remix)			observed_song_name
 914c61b6	114c61b6	radio_the_vault	The Vault Radio			station_key
 921d5751	121d5751	WE_DONT_HAVE_TO_TAKE_OUR_CLOTHES_OFF	WE_DONT_HAVE_TO_TAKE_OUR_CLOTHES_OFF			observed_song_name
 921d5751	121d5751	we_dont_have_to_take_our_clothes_off	We Don't Have To Take Our Clothes Off	Jermaine Stewart	Vice City FM	credit_song_name
@@ -1034,6 +1049,7 @@ hash32	hash29	text	title	artist	context	kind
 9a83cf15	1a83cf15	i_am_the_law	I Am the Law	Anthrax	The Chamber 106.6	credit_song_name
 9ab50390	1ab50390	feenin	Feenin'	Jodeci	Honey FM	credit_song_name
 9b4ae975	1b4ae975	pa_que_lo_bailes	PA QUE LO BAILES (BAILALO ROCKY)	Lomiiel	BODEGA THE DJ	credit_song_name
+9b4bd1af	1b4bd1af	DIMEZ_FTH_CLEAN	Fuck These Hoes (original hook)			observed_song_name
 9c2d75a2	1c2d75a2	ADVENTURE_OF_A_LIFETIME	ADVENTURE_OF_A_LIFETIME			observed_song_name
 9c2d75a2	1c2d75a2	adventure_of_a_lifetime	Adventure of a Lifetime	Coldplay	Flash FM	credit_song_name
 9c5f930c	1c5f930c	I_GUESS_THATS_WHY_THEY_CALL_IT_THE_BLUES	I_GUESS_THATS_WHY_THEY_CALL_IT_THE_BLUES			observed_song_name
@@ -1312,6 +1328,7 @@ c87d22a9	087d22a9	when_the_lights_go_out	When The Lights Go Out	Naked Eyes	Vice 
 c8e87c36	08e87c36	MO_BAMBA	MO_BAMBA			observed_song_name
 c8e87c36	08e87c36	mo_bamba	Mo Bamba	Sheck Wes	DJ STEVIE J	credit_song_name
 c8e87c36	08e87c36	mo_bamba	Mo Bamba	Sheck Wes	DJ Stevie J	credit_song_name
+c8efbdbb	08efbdbb	BAD_GIRL_NIGHT	Bad Girl			observed_song_name
 c92f79a1	092f79a1	TENNESSEE_FLAT_TOP_BOX	TENNESSEE_FLAT_TOP_BOX			observed_song_name
 c92f79a1	092f79a1	tennessee_flat_top_box	Tennessee Flat Top Box	Rosanne Cash	Back Country Radio	credit_song_name
 c93a6878	093a6878	radio_v_rock	V-Rock			station_key
@@ -1340,8 +1357,10 @@ ccc28c8e	0cc28c8e	talkin_to_myself_again	Talkin To Myself Again	Tammy Wynette	Ba
 ccc28c8e	0cc28c8e	talkin_to_myself_again	Talkin' to Myself Again	Tammy Wynette	Back Country Radio	credit_song_name
 cce64552	0ce64552	MYSTERY_OF_RAW	MYSTERY_OF_RAW			observed_song_name
 cce64552	0ce64552	mystery_of_raw	MYSTERY OF RAW	Michael Bibi & KETTAMA	CircoLoco Records Radio	credit_song_name
+ccf6de08	0cf6de08	DIMEZ_FTH_DIRTY	Fuck These Hoes (raw hook)			observed_song_name
 cd522156	0d522156	BITCH_IM_ME	BITCH_IM_ME			observed_song_name
 cd522156	0d522156	bitch_im_me	Bitch I'm Me	Brisco	Dirty South Classics	credit_song_name
+cdf9042f	0df9042f	STONE_KOLD_KRAZY_LOVE	Stone Kold Krazy Luuv			observed_song_name
 ce361225	0e361225	GIRL	GIRL			observed_song_name
 ce361225	0e361225	girl	Girl	Myke Towers	Cocoteo FM	credit_song_name
 ce696363	0e696363	jessica	Jessica	Michaël Brun w/ J Balvin, SAINt JHN, Charly Black & J Perry	THE SNIPER OF LA PERLE	credit_song_name
@@ -1392,6 +1411,7 @@ d42faffe	142faffe	TIME_LIMIT	TIME_LIMIT			observed_song_name
 d42faffe	142faffe	time_limit	Time Limit	Casiopea	Leonida Jazz Radio	credit_song_name
 d465542b	1465542b	MODAJI	MODAJI			observed_song_name
 d465542b	1465542b	modaji	Modaji	Dave Grusin	Leonida Jazz Radio	credit_song_name
+d50577d1	150577d1	AINT_THE_TIME	Ain’t It Time			observed_song_name
 d553551d	1553551d	INNER_SMILE	INNER_SMILE			observed_song_name
 d553551d	1553551d	inner_smile	Inner Smile	Texas	Flash FM	credit_song_name
 d653ed8b	1653ed8b	BRING_IT_ON_HOME	BRING_IT_ON_HOME			observed_song_name
@@ -1456,10 +1476,12 @@ def6a138	1ef6a138	NOTHIN_BUT_A_GOOD_TIME	NOTHIN_BUT_A_GOOD_TIME			observed_song_
 def6a138	1ef6a138	nothin_but_a_good_time	Nothin' But A Good Time	Poison	V-Rock	credit_song_name
 e01f8735	001f8735	FIND_YOUR_WAY_BACK	FIND_YOUR_WAY_BACK			observed_song_name
 e01f8735	001f8735	find_your_way_back	Find Your Way Back	Jefferson Starship	V-Rock	credit_song_name
+e0491567	00491567	GLAD_TO_KNOW_YOU_REMIX	Glad To Know You (Todd Terje Re-Edit)			observed_song_name
 e053a493	0053a493	TENDERONI	TENDERONI			observed_song_name
 e053a493	0053a493	tenderoni	Tenderoni	Kele	Flash FM	credit_song_name
 e0b80b25	00b80b25	LEAN_ON	LEAN_ON			observed_song_name
 e0b80b25	00b80b25	lean_on	Lean On	Major Lazer, DJ Snake, MØ	Flash FM	credit_song_name
+e10cd333	010cd333	ras_menelik_congo	Ras Menilik Congo – Harp			observed_song_name
 e137b33b	0137b33b	powertrip	Power Trip	JENNIE	Flash FM	credit_song_name
 e13a95dd	013a95dd	THE_FIREMAN	THE_FIREMAN			observed_song_name
 e13a95dd	013a95dd	the_fireman	The Fireman	George Strait	Back Country Radio	credit_song_name
