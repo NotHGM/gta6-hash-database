@@ -2508,6 +2508,7 @@ hash	names	sources
 9045e5d9	FLAG_FRONT_BOOT	lynxnathan,tarekmania
 9045efc3	truckbeds_box_sideguard_hi_03_r_long	ahmed605,durtyfree,openvi-ce,viceviewervi
 90460826	s05_e01_052_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
+90460925	levels/americas/props/roadside/am_barriers.rpf	gta6explorer
 90460963	gameplay@vehicles@car@jack@truck_rv@default@front_left@normal@on_board@alive.#cd	viceviewervi
 90461ac2	s04_w05_placement_hd_0_90_120	ahmed605,openrage,openvi-ce,viceviewervi
 90461c67	n10_e02_placement_instances_4.#map	viceviewervi
@@ -11314,6 +11315,7 @@ hash	names	sources
 91329085	LookBehindRelativeAttachPosition	lynxnathan,tarekmania
 913291cc	prop_am_flag_nation_us_02a.#ft	viceviewervi
 91329253	basetopssports_mr1_007_slim_cc_un_mid_full+hi	ahmed605,openrage
+91329e92	levels/americas/props/signs/am_signs_hanging.rpf	gta6explorer
 9132afea	ds_01b_ds_01b_condo_rooftop_default_lod.#map	viceviewervi
 9132b325	tw10_05b_b_slod_children25	ahmed605,openrage,openvi-ce,viceviewervi
 9132b69e	puzzbwrb_convo1_alt0_j	viceviewervi
@@ -12570,6 +12572,7 @@ hash	names	sources
 9152e621	ambient@iteminteraction@cellphone@lh@voicecall@speaker	ahmed605,durtyfree,openvi-ce,viceviewervi
 9152e7d4	x383EC364	tarekmania
 9152edf2	vamos_dmg_mod_bonnet_003	ahmed605,durtyfree,openvi-ce,viceviewervi
+9152f296	levels/americas/props/interiors/am_mirrors.rpf	gta6explorer
 9152fe72	vamos_bumf_offr_04a_hi.#ft	viceviewervi
 91530657	veh_bike_plateframe_01_mid.#dr	viceviewervi
 91530d66	n06_w12_placement_instances_long_hd_17.#map	viceviewervi
@@ -19892,6 +19895,7 @@ hash	names	sources
 921a7473	cin@mtl_drive_mcs1_chase_end_p1_t06-3	ahmed605,openvi-ce,viceviewervi
 921a8641	n17_w02_47	ahmed605,openrage,openvi-ce,viceviewervi
 921a86e8	SHOW_MCC_EVID_1_28	gta6-text-lang
+921a8709	FFX_PoliceHeliAudio03	gta6explorer
 921a8869	n05_w19_55.#bn	viceviewervi
 921a88d1	tr_frt_02_tl_main_instances_2	ahmed605,openvi-ce,viceviewervi
 921a89fe	mint_widget_inv_f_shoe_slipons.#dr	viceviewervi
@@ -24792,6 +24796,7 @@ hash	names	sources
 929d098c	MinLeakageDistUpDown	tarekmania
 929d10aa	n10_w09_45	ahmed605,openrage,openvi-ce,viceviewervi
 929d2ead	REGION_LEAF_LINKS_NAME	gta6-text-lang
+929d3466	levels/americas/props/commercial/am_shop_thrift.rpf	gta6explorer
 929d3b13	s12_w01_1	ahmed605,openrage,openvi-ce,viceviewervi
 929d484f	n04_w05_placement_instances_long_5	ahmed605,openrage,openvi-ce,viceviewervi
 929d4f71	nb_lel_02c_hotela_05.#dr	viceviewervi
@@ -34099,6 +34104,7 @@ hash	names	sources
 9397e045	head_mr1_afr_022_y_eyes_full	ahmed605,durtyfree,openvi-ce,viceviewervi
 9397e6ca	ambient@iteminteraction@drink@shotglass@righthand@male@low	ahmed605,durtyfree,openvi-ce,viceviewervi
 9397e945	n13_e01_0.#bn	viceviewervi
+9397e9d0	movies/FFX/FFX_DirectionalAudio_Witness_03.bk2	gta6explorer
 9397edb7	FMT_DJAB	tarekmania
 9397fb21	DLC_MP_VWD_M_JBIB_20_1	tarekmania
 9397fb68	fh_shl_07_instances_long_hd_24.#map	viceviewervi
@@ -45701,6 +45707,7 @@ hash	names	sources
 94d47426	lo_rvr_04_water_nb_stm_01a	ahmed605,durtyfree,openvi-ce,viceviewervi
 94d478b5	CODE_HUMAN_PARK_CAR	tarekmania
 94d480f7	ambient@scenarios@lying@ground@sunbathe@faceup@male_b@average@idles@idle_med	ahmed605,durtyfree,openvi-ce,viceviewervi
+94d48a22	levels/americas/gameshapes/americas_vault/sb2_gameshapes/layermanifest	gta6explorer
 94d490a2	DLC_MP_APA_M_JBIB_10_0	tarekmania
 94d49324	story000_14437	ahmed605,openrage,openvi-ce,viceviewervi
 94d496ba	nm_05b_instances_med_hd_2	ahmed605,openrage,openvi-ce,viceviewervi
@@ -48297,6 +48304,7 @@ hash	names	sources
 951ab831	n04_e06_004_slod_children3	ahmed605,openrage,openvi-ce,viceviewervi
 951abe90	tw10_01_am_e_trailer03b_i_cln	ahmed605,durtyfree,openvi-ce,viceviewervi
 951abfec	w_ammo_338cal_01_d01_mid	ahmed605,openvi-ce,viceviewervi
+951ac92a	levels/americas/props/vfx/vfx_gore_meshes.rpf	gta6explorer
 951ad5a2	tw5_10b_str_slod_children5	ahmed605,openrage,openvi-ce,viceviewervi
 951ad676	ma_sqr_01_2	ahmed605,openrage,openvi-ce,viceviewervi
 951ada73	wrapbandana_mr1_000_regular_ws00_alt_02.#dr	viceviewervi
@@ -49276,6 +49284,7 @@ hash	names	sources
 95353145	hi@ap_13_12.#bn	viceviewervi
 953531ec	BUSINESS_BATTLE	tarekmania
 9535385f	n09_w11_placement_instances_long_hd_5	ahmed605,openrage,openvi-ce,viceviewervi
+95353b0b	levels/americas/gameshapes/americascommon/americascommon/layermanifest	gta6explorer
 95354027	s03_w03_s04_w04_slod3_children1.#bdr	viceviewervi
 95354607	DUNE3	tarekmania
 95355728	prop_am_table_plastic_03c	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
@@ -59071,6 +59080,7 @@ hash	names	sources
 963eee0e	a_m_y_aa_motocross_mixed_mixed_low_00	ahmed605,openvi-ce,viceviewervi
 963efc75	scenario@shared@breakouts@active_look@gen_female@stand@wall@onback@rfootfwd@withproprhand@keep@breakoutanimscene	ahmed605,openvi-ce,viceviewervi
 963f1fa3	ptrx_idle_n_mix_16_dj_ptrax	tarekmania
+963f2e08	levels/americas/props/commercial/am_shop_jewellery.rpf	gta6explorer
 963f2fd3	nm_23_slod_children23.#bdr	viceviewervi
 963f30aa	ANIML_FBAJ	tarekmania
 963f33f6	prop_am_gate_security_06a_batchlod.#dr	viceviewervi
@@ -66620,6 +66630,7 @@ hash	names	sources
 970fd556	CFlockDonkeyIf	asm512
 970fe13b	s12_w09_006_slod_children1	ahmed605,openrage,openvi-ce,viceviewervi
 970fe3ee	n04_e06_3	ahmed605,openrage,openvi-ce,viceviewervi
+970ff28e	levels/americas/gameshapes/americas_vault/tr_sby_gameshapes/layermanifest	gta6explorer
 97100a1f	DLC_MP_X22_F_LEGS_8_8	tarekmania
 9710180e	n07_w09_057_hd.#dr	viceviewervi
 97101dd5	ky_34_8	ahmed605,openrage,openvi-ce,viceviewervi
@@ -69290,6 +69301,7 @@ hash	names	sources
 97579c22	s10_w09_placement_instances_med_29	ahmed605,openrage,openvi-ce,viceviewervi
 9757a6e1	ss_40_am_e_trailer08_dtl_cln.#dr	viceviewervi
 9757a83f	n04_w17_004_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
+9757a9cd	levels/americas/props/recreational/am_sport.rpf	gta6explorer
 9757b356	xC79AE21974B01FB2	tarekmania
 9757bba6	lo_rvr_04_water_nb_mill_0126292530_slod3	durtyfree
 9757c05c	s01_w15_049_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
@@ -71802,6 +71814,7 @@ hash	names	sources
 979b9f82	dardan_ai_main_jl.awc	ahmed605,openvi-ce,viceviewervi
 979ba31b	placeOnGround	tarekmania
 979ba742	id_08_slod_a_children3	ahmed605,openrage,openvi-ce,viceviewervi
+979baa5b	levels/americas/props/statues/am_statues.rpf	gta6explorer
 979bad25	crm_raccoon_northern_m_00_fur_body_medium_02_darkflyaways_lod1	ahmed605,openvi-ce
 979bb6d5	DoSimpleBlendoutForEvents	asm512,lynxnathan,tarekmania
 979bbba8	lo_slv_cable_lo_slv_occl_slv_spline_2.#dr	viceviewervi
@@ -86613,6 +86626,7 @@ hash	names	sources
 992ae6c1	po_01_gop1a_fakeint_04.#dr	viceviewervi
 992b0201	ForceStreamingFailure	asm512,lynxnathan,tarekmania
 992b0977	railway_light_right_1	tarekmania
+992b15ce	levels/americas/vegetation/trees/bald_cypresses.rpf	gta6explorer
 992b1730	n17_w04_010_slod_children0.#bdr	viceviewervi
 992b1f42	n08_w20_015_slod_children3.#bdr	viceviewervi
 992b21dd	sn_14	ahmed605,openvi-ce,viceviewervi
@@ -90162,6 +90176,7 @@ hash	names	sources
 998aee56	tanktopcasual_fr1_007_regular_un_full.#dr	viceviewervi
 998af07b	story000_11885	ahmed605,openrage,openvi-ce
 998af3bc	swimsuitsport_mr1_001_compression_ws00_full+lo	ahmed605,openrage
+998b0833	levels/americas/gameshapes/americas_vault/ky_gameshapes/layermanifest	gta6explorer
 998b085d	n20_w06_placement_instances_0.#bn	viceviewervi
 998b09c4	n01_w19_27.#bn	viceviewervi
 998b0a34	LOCATION_PODREIRA_NAME	gta6-text-lang
@@ -109800,6 +109815,7 @@ hash	names	sources
 9b9dd8eb	hw1_02_interior_v_shop_247_milo_	tarekmania
 9b9df151	n06_w18_8	ahmed605,openrage,openvi-ce,viceviewervi
 9b9df386	hairlob_fr1_034_curly_l07_non_sr_p_base_lod3	ahmed605,openrage,openvi-ce,viceviewervi
+9b9df48c	levels/americas/props/vehicles_static/am_scrap.rpf	gta6explorer
 9b9dfef9	az_vw_dlc_casino_terrace_cloth_zone	tarekmania
 9b9e100f	n19_w07_006_slod_children.#dd	viceviewervi
 9b9e2191	s15_w05_placement_instances_med_lod_16	ahmed605,openrage,openvi-ce,viceviewervi
@@ -114390,6 +114406,7 @@ hash	names	sources
 9c1af1c5	ma_mar02_bkr2b_keypad_details.#dr	viceviewervi
 9c1af3d2	s12_w01_placement_instances_med_2.#map	viceviewervi
 9c1af535	s08_w09_placement_instances_long_lod_3.#map	viceviewervi
+9c1af9ab	levels/americas/gameshapes/americas_vault/sn_gameshapes/layermanifest	gta6explorer
 9c1afb7a	IE_ATMFB_ILO_GIVE_ALT_J.awc | ie_atmfb_ilo_give_alt_j.awc	ahmed605,openvi-ce
 9c1b0eaf	int_pns_2_gfa_bespoke_d0	ahmed605,openrage,openvi-ce
 9c1b10d0	vi_15_misc_gameshapes	viceviewervi
@@ -118094,6 +118111,7 @@ hash	names	sources
 9c7f3f08	prop_fncsec_03b	tarekmania
 9c7f4603	cin@bil_pent_mcs15_low_bad_p2a1_t02-10	ahmed605,openvi-ce,viceviewervi
 9c7f462d	scenario@stand@mop@floor@male@average@coreanimscene.#as	viceviewervi
+9c7f506a	levels/americas/gameshapes/americas_vault/nb_rnf_gameshapes/layermanifest	gta6explorer
 9c7f55af	recordings@scripted@interactive_events@ie_crsea@ig1_plane_land@planelanding_1ias@sec_main@section_0	ahmed605,durtyfree,openrage,openvi-ce,viceviewervi
 9c7f591e	n06_w01_049_hd	ahmed605,durtyfree,openvi-ce,viceviewervi
 9c7f5c93	cin@air_final_ext_p5_t03-3	ahmed605,openvi-ce,viceviewervi
@@ -119977,6 +119995,7 @@ hash	names	sources
 9cb2b753	oR1	tarekmania
 9cb2bc81	ma_cfm_02_14.#bn	viceviewervi
 9cb2c450	n13_w07_placement_instances_long_hd_9	ahmed605,openrage,openvi-ce,viceviewervi
+9cb2c633	levels/americas/props/lighting/am_lights_int_ceiling.rpf	gta6explorer
 9cb2cf7a	n04_w04_011_slod	durtyfree
 9cb2d11f	rancher_skidplate_offr_06_hi	ahmed605,openvi-ce,viceviewervi
 9cb2d9ac	tTASK_NM_ONFIRE	tarekmania
@@ -134145,6 +134164,7 @@ hash	names	sources
 9e2ff786	garment_s01_pantstactical_mr1_001_005	save-garage
 9e2ffde8	lo_orc_cable_lo_orc_occl_spline_orc_0.#dr	viceviewervi
 9e2fff78	cin@bil_fun_mcs3_yacht_arrive_p1_t04_x1-10	ahmed605,openvi-ce,viceviewervi
+9e3005ab	levels/americas/props/industrial/am_crane.rpf	gta6explorer
 9e3007e4	hi@ss_06_12.#bn	viceviewervi
 9e300937	dn28_off1b_room_const_det_00.#dr	viceviewervi
 9e300c8f	nb_tpk05_gas_1_gf_cd_2_lp.#dr	viceviewervi
@@ -139391,6 +139411,7 @@ hash	names	sources
 9ebd3205	tw4_20_instances_med_0.#map	viceviewervi
 9ebd342c	ss_67_slod_children11.#bdr	viceviewervi
 9ebd35e5	blazer4_mirror_l_allbk_06_mid.#ft	viceviewervi
+9ebd36f1	levels/americas/props/commercial/am_bank.rpf	gta6explorer
 9ebd5b32	nb_lel_02b_pool_b_15.#dr	viceviewervi
 9ebd5d20	s08_w05_003_slod_children.#dd	viceviewervi
 9ebd6160	n04_w08_011_slod_children2	ahmed605,openrage,openvi-ce,viceviewervi
@@ -139717,6 +139738,7 @@ hash	names	sources
 9ec5763e	vk_05_seats_slod_c_children5	ahmed605,openrage,openvi-ce,viceviewervi
 9ec57e05	b3a2	tarekmania
 9ec581cd	GET_DEEP_OCEAN_SCALER	tarekmania
+9ec584bf	levels/americas/gameshapes/americas_vault/fh_lkv_gameshapes/layermanifest	gta6explorer
 9ec585a9	ma_ssf_02_instances_med_hd_4	ahmed605,openrage,openvi-ce,viceviewervi
 9ec586e1	BKR_RESCUE_CONTACT_POLICE_ESCAPE	tarekmania
 9ec58bc9	n_ac22_fin_ext_p2_003	tarekmania
@@ -144058,6 +144080,7 @@ hash	names	sources
 9f38420c	sn02_gas_1_gf_gf_1_lp	ahmed605,durtyfree,openvi-ce,viceviewervi
 9f3845e9	DLC_MP_GR_F_TORSO_21_5	tarekmania
 9f384a85	recordings@scripted@story@bnk_final@bus_highway_escape@sec_main@section_11.#cd	viceviewervi
+9f384edb	movies/FFX/FFX_DirectionalPedTaser03.bk2	gta6explorer
 9f385224	SHOW_MCC_RNT_1_42	gta6-text-lang
 9f386370	dorado_bumr_offr_01_dangle_mount_01_mid	ahmed605,openvi-ce,viceviewervi
 9f386bd1	penumbra_splitter_histr_32_hi.#ft	viceviewervi
@@ -144660,6 +144683,7 @@ hash	names	sources
 9f484dda	int_con_1_gfa_k22	ahmed605,openrage,openvi-ce
 9f484e3e	n06_w01_placement_slod1_6_1403_1926.#map	viceviewervi
 9f48577e	KeepOpen	asm512,openrage
+9f4859cd	levels/americas/props/commercial/am_showroom.rpf	gta6explorer
 9f485dfe	navmesh[216][235]	ahmed605,openrage
 9f486342	BoxTabPage	tarekmania
 9f4868e1	tw10_06_fleashed02_bld_06a_cloth_lod	durtyfree
@@ -145114,6 +145138,7 @@ hash	names	sources
 9f55613c	n14_w11_placement_instances_long_6.#map	viceviewervi
 9f5567a2	n04_w02_placement_instances_med_3	ahmed605,openrage,openvi-ce,viceviewervi
 9f556f99	tw4_02c_interior_int_grg_13_gfa_milo_.#map	viceviewervi
+9f557ab4	levels/americas/props/storage/am_barrels.rpf	gta6explorer
 9f557b3c	s16_w11_slod2_children14	ahmed605,openrage,openvi-ce,viceviewervi
 9f557fda	fh_shl05_gas_1_gf_kt_mdnlc_01	ahmed605,durtyfree,openvi-ce,viceviewervi
 9f559515	ROB_VEH_INSPECT_WEAPON.awc | rob_veh_inspect_weapon.awc	ahmed605,openvi-ce,viceviewervi
@@ -150610,6 +150635,7 @@ hash	names	sources
 9fe8708a	tw3_04_race_05_04_cloth.#dr	viceviewervi
 9fe8753f	s10_w06_16	ahmed605,openrage,openvi-ce,viceviewervi
 9fe87a55	ds_09_rampstart_netting_04_slod	ahmed605,durtyfree,openvi-ce,viceviewervi
+9fe87b58	levels/americas/vegetation/palms/generic_palms.rpf	gta6explorer
 9fe87e2f	v_ind_meatexit	tarekmania
 9fe8811d	DLC_MP_X17_M_PHEAD_3_17	tarekmania
 9fe88a05	glorianablues_djbanter_09.awc	ahmed605,openvi-ce,viceviewervi

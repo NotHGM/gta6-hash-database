@@ -118,7 +118,7 @@ SOFTWARE.
 
 ## HolyRoses/gta6-explorer
 
-Used in: data/radio
+Used in: data/community, data/radio
 
 ```
 MIT License
