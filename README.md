@@ -65,9 +65,9 @@ OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMo
 
 ### `data/community-gpl/`: names from GPL-3.0 sources
 
-`hashes.tsv`: 28,719 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG),
+`hashes.tsv`: 28,955 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG),
 Neon Tide's vehicle preset ids and VIper's timecycle names. Their GPL licences don't allow them in the MIT index, so
-this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,574 of the hashes aren't in the MIT index.
+this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,728 of the hashes aren't in the MIT index.
 
 ### `data/game/`: game data tables
 
