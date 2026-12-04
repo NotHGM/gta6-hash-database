@@ -4,6 +4,7 @@ id	type	label	name	flags
 03040242	liquor	One Stop Liquor - Ocean Beach	liquor_sb_47_sg11217	
 03aa7058	shorefront	ShoreFront - Ocean Beach	bank_sb_47_sg10615	large
 07b6e194	shorefront	ShoreFront - Downtown	bank_dn_25_sg10867	small
+09a89abc	fastfood	Pollo Diablo - Millport	fastfooddrivethru_nb_tpk_05_sg64454	
 0bab32ce	convenience	247 - Downtown	convenience_dn_11_sg10842	
 0c2f516b	fleeca	Fleeca - Peacock Bay	bank_ds_22_sg10610	large
 0f8eecb0	payday	Payline Loans 247		
@@ -12,6 +13,7 @@ id	type	label	name	flags
 16703b0b	convenience	¡Superprecios! Market	convenience_sb_33_sg11200	
 16942e4a	convenience	Xero Food Mart - La Perle	convenience_sn_02_sg10720	
 16ac21b3	jewelry	Kowalski	jewelry_nb_lel_02_sg11049	
+1a6ee210	fastfood	Marbles - West Vice-Dale County	fastfooddrivethru_ma_cnw_02_sg11912	
 1bbcb6f3	convenience	Xero Food Mart - Capri	convenience_tw4_31_sg11460	
 1d4eb308	convenience	Xero Food Mart - Grassrivers	convenience_ma_mar_05_sg11031	
 1dcac6d7	lombank	Lombank - Ocean Beach	bank_sb_47_sg11215	small
@@ -28,7 +30,10 @@ id	type	label	name	flags
 31211e9a	convenience	247 - Hamlet	convenience_tw2_10_sg10711	
 32ebec61	jewelry	Legendary Custom Jewelry	jewelry_sb_27_sg5515	
 37e744ca	pawn	Dorado Pawn Shop	pawn_sn_44_sg11279	
+3ab1ff72	fastfood	Peewees - Southside	fastfooddrivethru_ss_72_sg24053	
 3f25767f	pawn	Pawn Stash	pawn_sn_08_sg11240	
+3f25a897	fastfood	Marbles - Ambrosia	fastfooddrivethru_tw3_06_sg11429	
+40133175	fastfood	Marbles - Salton	fastfooddrivethru_ss_43_sg11951	
 428c8127	jewelry	Roval Jewelry	jewelry_nm_02_sg11099	
 440c291e	convenience	Quick Picks Mini Mart	convenience_dn_25_sg10870	
 45bb24f9	convenience	247 - Emerald Springs	convenience_lo_orc_02_sg10713	
@@ -36,6 +41,7 @@ id	type	label	name	flags
 4694facc	kiosk	Brodies Snack Bar - Waning Sands	kiosk_nb_lel_02_sg97716	
 47cc4c94	jewelry	Crown Jewels	jewelry_id_23c_sg79859	
 4b7f9792	convenience	RON Stop'N'Snack - Balsero	convenience_id_25_sg10971	
+4cb2501f	fastfood	Taco Bomb - Gellhorn	fastfooddrivethru_lo_int1_02_sg13191	
 4ce53748	convenience	Huck's Pump N Go	convenience_fh_shl_01_sg70901	
 4d08abbc	pawn	White Sand Jewelry Pawn	pawn_sn_27_sg11265	
 4e0ef11d	lombank	Lombank - Ocean Beach	bank_sb_31_sg11197	large
@@ -48,10 +54,13 @@ id	type	label	name	flags
 5ff9fcd3	convenience	Leonida Key Lento Mini Mart	convenience_ky_46_sg11013	
 623f0093	pawn	Avery Pawn	pawn_tw10_05e_sg10560	
 63149819	convenience	Jim's Mini Mart	convenience_tw7_08_sg11479	
+6376511e	fastfood	Chacey's - Southside	fastfooddrivethru_ss_72_sg24054	
 65689e79	convenience	XYZ Market	convenience_nm_24_sg11137	
 66766cdb	liquor	Liquor Store		
 66a032cd	jewelry	Marshal's	jewelry_nb_57_sg11089	
+677722e1	fastfood	Peewees - Rockridge	fastfooddrivethru_sn_47_sg10621	
 685c3489	ammunation	Pawn & Gun - Port Gellhorn	ammunation_tw10_04b_sg8692	
+69f05d99	fastfood	Pollo Diablo - Hamlet	fastfooddrivethru_tw2_08_sg11398	
 69fddb54	convenience	Eager Beaver Express		
 6a9ef610	jewelry	Richardson Jewelry & Diamonds	jewelry_dn_20_sg10855	
 6b1d9c99	convenience	247 - Ocean Beach		
@@ -78,6 +87,8 @@ id	type	label	name	flags
 89602855	jewelry	Covgari	jewelry_nm_02_sg11100	
 8c147a96	convenience	Xero Food Mart - South Kelly County	convenience_ma_cfm_02_sg10714	
 90c3765c	convenience	Emerald Springs Country Store		
+91475d35	fastfood	Peewees - Belville	fastfooddrivethru_tw5_05_sg24168	
+973c2c49	fastfood	Pollo Diablo - Waning Sands	fastfooddrivethru_nb_lel01_sg81522	
 975d27c5	convenience	Globe Oil Food Center - Crosstown	convenience_nm_36_sg10719	
 9adfda57	convenience	Emilio's Auto Center Food Store	convenience_sn_44_sg11278	
 9b0e2588	otherbank	Gibson Brothers Bank		large
@@ -95,36 +106,43 @@ aa369fcc	convenience	Randy's Big Gas Mart	convenience_tw7_19_sg11489
 ada38d42	liquor	Discount Liquors	liquor_ss_68_sg11347	
 aee411c4	convenience	247 - Key Lento	convenience_ky_28_sg10999	
 b0246bc1	payday	Cash Flow	loan_tw10_05e_sg10566	
+b11f8471	fastfood	Pollo Diablo - Ocean Beach	fastfood_sb_27_sg5511	
 b1b87b00	convenience	Alpha Convenience Store - Gellhorn	convenience_lo_int1_02_sg13176	
 b23735cd	fleeca	Fleeca - VCIA	bank_ss_29_sg10611	large
 b250c982	convenience	247 - Washington Beach	convenience_nb_02_sg11066	
 b2660dd9	pawn	Florence & Co.		
+b2d46cfc	fastfood	Taco Bomb - Belville	fastfooddrivethru_tw5_11_sg81020	
 b349f375	jewelry	ICEGEM Diamonds & Watches	jewelry_dn_21_sg10862	
 b36c8845	convenience	Xero Food Mart - Grassrivers	convenience_ma_mar_04_sg10716	
 b4138891	convenience	Redshaw's General Store		
 b489bb73	ammunation	Vice City Gun & Pawn	ammunation_sn_45_sg11284	
 b57115fe	pawn	Buck's Jewelry & Pawn	pawn_tw10_02c_sg10564	
+b6f080e3	fastfood	Taco Bomb - Waning Sands	fastfooddrivethru_nb_lel_01_sg94031	
 ba991f38	convenience	Xero Food Mart - Crosstown	convenience_nm_19_sg10718	
+bc291d78	fastfood	Marbles - Key Lento	fastfood_ky_28_sg8563	
 bc9492c2	jewelry	Plush	jewelry_ds_09_sg10905	
 becb39d8	jewelry	All That Glitters	jewelry_dn_05b_sg10829	
 bf67d280	payday	Payday Loans Store - Southside	loan_ss_60_sg11340	
 c3119f9e	payday	Quick Buck - La Perle	loan_sn_08_sg11241	
 c36b9e22	liquor	Corked Wine Bank	liquor_sb_49_sg11220	
 c55cca6c	lombank	Lombank - Downtown	bank_dn_27_sg10875	large
+c6160d96	fastfood	Pollo Diablo - VCIA	fastfooddrivethru_ss_30_sg12395	
 c79987f5	convenience	Hugo's Quick-Mart	convenience_sn_35_sg11270	
 c7abe44a	convenience	RON Stop'N'Snack - Little Cuba	convenience_ss_16_sg11293	
 caa6518e	jewelry	Peacock	jewelry_dn_05b_sg10828	
 cb1a5297	convenience	247 - Waning Sands	convenience_nb_lel_01_sg81524	
 cbac4a98	jewelry	Donovan Banks & Co.	jewelry_ds_23_sg10926	
-cbcf59dd	convenience	Dutch Courage		inferred
+cbcf59dd	liquor	Dutch Courage		
 cf3fa435	convenience	Xero Food Mart - Buckskin Swamp		
 d146b65b	convenience	Dale's Shopwell		
 d1c33c01	convenience	Xero Food Mart - Millport	convenience_nb_nrb_01_sg80004	
 d28cd5fa	pawn	Fast Cash		
+d4764cc9	fastfood	Chacey's - Salton	fastfooddrivethru_ss_01_sg24008	
 d51cefaa	liquor	Uncle Jack's Liquor - Bayside		
 d55baccd	convenience	Globe Oil Food Center - Hamlet	convenience_tw2_11_sg10726	
 d5b94534	payday	Payday Loans Store - Little Cuba	loan_ss_10_sg11289	
 d6034104	convenience	Xero Food Mart - Southside		
+d6237945	fastfood	Taco Bomb - West Kalaga	fastfooddrivethru_fh_shl_05_sg84234	
 d62ec2ce	convenience	Bunch Farms Country Store		
 d8d1e843	liquor	Zak's Liquor	liquor_sn_05_sg11236	
 d8e7cb0b	convenience	Delgado & Sons	convenience_id_20_sg10959	
@@ -137,7 +155,9 @@ e5ca5fc6	shorefront	ShoreFront - Ocean Beach	bank_sb_27_sg5522	small
 e60a0b3d	convenience	247 - Belville	convenience_lo_spl_07_sg81513	
 e84c867e	liquor	Ambrosia Liquors	liquor_tw3_06_sg10730	
 e88ce2b2	pawn	Joyeria Empeños	pawn_ss_67_sg11345	
+e94367ce	fastfood	Frank's Waffles	fastfood_ds_11_sg11640	
 e9f95df9	lombank	Lombank - Ocean Beach		large
+ebde8fce	fastfood	Chacey's - Ocean Beach	fastfood_sb_27_sg5508	
 ec919f83	convenience	Xero Food Mart - Tequesta	convenience_ds_01_sg10888	
 ed282625	convenience	Sugar Shack		inferred
 ed362a35	shorefront	ShoreFront - Watson Bay	bank_tw7_12_sg10607	small
@@ -150,6 +170,7 @@ f81da5ed	payday	Quick Buck - Hamlet	loan_tw2_24_sg11419
 f96c2437	jewelry	Victoria Lee Jeweler	jewelry_tw4_21_sg11453	
 f9dbbf07	jewelry	Rococo Rich	jewelry_sb_11_sg11168	
 faec63b5	convenience	247 - West Vice-Dale County	convenience_ma_cnw_02_sg10715	
+fea7bb55	fastfood	Burger Shot - Ocean Beach	fastfood_sb_27_sg10617	
 ffb6d4a4	jewelry	Brilliant Cuts	jewelry_tw5_06_sg11463	
 ffb926cb	convenience	247 - Port Gellhorn	convenience_tw10_04_sg10553	
 ffe1c6ce	pawn	Vice City Pawn	pawn_nm_19_sg11134	

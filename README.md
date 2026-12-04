@@ -2,7 +2,7 @@
 
 Grand Theft Auto VI (GTA 6) stores names as 32-bit joaat hashes: stats, items, vehicles, missions, save keys, radio
 songs. This repository is a lookup table for them. It covers what each hash in a GTA VI story save stands for, how the
-name was found and how sure it is, and one merged index of 2.40 million hashes from the community's GTA 6 name lists.
+name was found and how sure it is, and one merged index of 2.43 million hashes from the community's GTA 6 name lists.
 Everything is plain tab-separated text, sorted, one row per hash, so it works with any tool: grep, a spreadsheet,
 Python or a modding tool.
 
@@ -21,31 +21,32 @@ Every hash that appears in a PS5 story save, named or not, with the evidence for
 | `stat_bases.tsv` | Stat names, the first part of a stat key such as `lifetimemoneyearned` | 316 of 386 |
 | `stat_qualifiers.tsv` | Stat qualifiers: weapons, vehicles, places, activities, game modes | 2,507 of 3,763 (another 1,191 have the game's label, 62 a description) |
 | `stat_owners.tsv` | Stat owners: the total, Lucia, Jason, missions, gang operations, arcade games | 233 of 239 |
-| `items.tsv`, `slots.tsv` | Inventory item and slot IDs | 944 of 1,138 and 554 of 586 |
+| `items.tsv`, `slots.tsv` | Inventory item and slot IDs, including wardrobe, hair, tattoo, nail and outfit-kit items | 5,727 of 6,014 (another 122 have a meaning) and 554 of 586 |
 | `sections.tsv`, `json_keys.tsv` | The save's own sections and JSON keys (hashed as written, not lower-cased) | 65 of 82 and 613 of 843 |
 | `stat_screen_labels.tsv` | Whole stat rows and what the game's stats screens call them | 393 rows |
-| `text_ids.tsv` | IDs that are the key of their own on-screen text (discovery entries, radio stations, text messages, unlockables); the 158 vehicle names also carry the name that hashes to them | 693 |
+| `text_ids.tsv` | IDs that are the key of their own on-screen text (discovery entries, radio stations, text messages, unlockables), and the clothing shops' style and colour labels (`clothing_style_NNNN`, `clothing_color_variant_NNNN`); the 158 vehicle names and the 3,348 shop labels also carry the name that hashes to them | 4,041 |
 | `suffix_text_ids.tsv` | Social media posts, news articles and accounts, whose text is keyed by the ID's name plus `_caption`, `_header` or `_handle` | 2,360 |
 | `collectibles.tsv` | Keys of the collectible tables: hoops, street art, doubloons, flamingos, magazines, books, watches, magazine styles, cards | 1,012 |
 | `vehicle_compendium.tsv` | Every base-model vehicle: model, the key the compendium uses (the hash of its game name), the page that counts it | 231 |
 | `gang_operations.tsv` | The 44 gang locations: owner hash, gang, the name the map uses, and whether it counts for 100% | 44 |
 | `missions_and_tasks.tsv` | Content IDs of story missions, optional tasks and side missions, with titles | 137 |
-| `robbery_locations.tsv` | Robbery locations by type | 154 |
+| `robbery_locations.tsv` | Robbery locations by type | 175 |
 
 The columns that matter most:
 
 - `confidence`:
   - **confirmed**: two independent proofs, such as a literal from a dump that also fits where it sits in the save, or a second hash.
   - **likely**: one structural fit from a search whose chance rate was measured with decoy hashes and found near zero.
-  - **named**: from the earliest lists, before grades were kept.
+  - **named**: from the earliest lists, before grades were kept, or from Save Garage's own item data, which keeps no grade.
   - **inferred**: a label taken from the game's own stats screens.
 - `game_label`: the game's own text for the value, where its text table has one.
 - `meaning`: for a hash whose real name is still unknown, what the value holds, worked out from how it behaves across many saves.
+  In `items.tsv` it is Save Garage's description of an outfit piece or one of Lucia's story hair kits: a description, not a name.
 - `source`, `evidence`, `research_round`: how the name was found.
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,424,367 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,432,350 hashes with every name proposed
 for them and where each came from. It merges the public GTA VI name lists (asm512, lynxnathan, tarekmania and
 ahmed605's strings database, openrage's GTA VI archive entry names, script names and settings save field names,
 OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, Vice Viewer VI's name list with each name's
