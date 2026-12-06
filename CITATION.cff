@@ -7,8 +7,9 @@ authors:
     website: "https://github.com/NotHGM"
 abstract: >-
   A lookup table for the 32-bit joaat hashes Grand Theft Auto VI (GTA 6) uses as names: what each hash in a GTA VI
-  story save stands for, how the name was found and how sure it is, a merged index of the community's GTA 6 name lists
-  (MIT, with a separate GPL-3.0 folder for names from GPL sources), and a table of script natives. Plain tab-separated
+  story save stands for, how the name was found and how sure it is, a merged index of names from the game files, Save
+  Garage and the community's GTA 6 name lists (MIT, with a separate GPL-3.0 folder for names from GPL sources), the
+  game's vehicle models, and a table of script natives. Plain tab-separated
   text, one row per hash.
 license: MIT
 repository-code: "https://github.com/NotHGM/gta6-hash-database"

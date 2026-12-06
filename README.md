@@ -7,6 +7,18 @@ community's GTA 6 name lists.
 Everything is plain tab-separated text, sorted, one row per hash, so it works with any tool: grep, a spreadsheet,
 Python or a modding tool.
 
+## Latest update (6 December 2026)
+
+- **The community index is now 1,724,821 hashes, every name from a source we may publish.** Names that only
+  OpenVI-CE's all-rights-reserved list (or lists derived from it) gave are gone: 708,600 hashes. 797,312 hashes those
+  lists also named stay, credited to the clean source that confirms them. See **Provenance** below.
+- **Names from the game files:** 929,620 hashes now carry the `game-files` source, archive entry names each checked
+  against the game's own archive tables.
+- **1,071 new hashes:** 634 from TwistIt's research (credited to someasshole), 434 from Save Garage 1.51.0 and 3 from
+  gta6-explorer.
+- **The game's names for items:** 5,479 items in `items.tsv` now carry the game's own name (was 426).
+- **New `data/game/vehicles.tsv`:** the game's 324 vehicle models with display name and make.
+
 Use it to read GTA 6 save files, name hashes in game data, or check a name before you use it. The save tables come
 from [Save Garage](https://github.com/NotHGM/save-garage), a GTA VI story save editor for PS5, where every name was
 checked against real saves.
@@ -88,7 +100,7 @@ OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMo
 
 `hashes.tsv`: 28,955 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG),
 Neon Tide's vehicle preset ids and VIper's timecycle names. Their GPL licences don't allow them in the MIT index, so
-this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,728 of the hashes aren't in the MIT index.
+this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,731 of the hashes aren't in the MIT index.
 
 ### `data/game/`: game data tables
 
@@ -117,8 +129,8 @@ Most schedule hashes are still unnamed. If you find one, a contribution is welco
 
 | File | What it holds |
 |---|---|
-| `stations.tsv` | The 28 stations, with their keys |
-| `song_names.tsv` | 1,680 song and recording names with their 32-bit and 29-bit hashes (audio uses both) |
+| `stations.tsv` | The 29 stations, with their keys |
+| `song_names.tsv` | 1,681 song and recording names with their 32-bit and 29-bit hashes (audio uses both) |
 | `tracklist.tsv` | The published track list by station |
 
 `data/counts.json` has the size of every table.
@@ -145,6 +157,8 @@ prints both forms.
   name's suffix can be added to a hash without knowing the name.
 - **Decoys:** every search was also run against random hashes. A name is only kept when real hits clearly beat the
   decoy hits.
+- **Game files:** archive entry names read from the game's files, and names found by brute force over them, are kept
+  only when their MurmurHash3 matches the archive's table of contents.
 - **Behaviour:** names and meanings were checked against how each value changes across 20 saves of two playthroughs,
   and against the game's own stats screens on a PS5.
 
