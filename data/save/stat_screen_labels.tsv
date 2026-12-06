@@ -28,7 +28,7 @@ base_hash	base	qualifier_hash	qualifier	owner_hash	owner	game_label
 1ac5ed92	lifetimemoneylost	a20abac2	pocket	5b5eeffe	story000	TOTAL POCKET CASH LOST
 2494118a	sidetaskscompleted	00000000		5b5eeffe	story000	OPTIONAL TASKS COMPLETED
 24f4b38d	stolenvehiclesbymethod	4cea18f5	smashedwindow	5b5eeffe	story000	VEHICLES STOLEN BY BREAKING IN
-24f4b38d	stolenvehiclesbymethod	6a41b3e8		5b5eeffe	story000	KEYS CLONED
+24f4b38d	stolenvehiclesbymethod	6a41b3e8	clonekey	5b5eeffe	story000	KEYS CLONED
 24f4b38d	stolenvehiclesbymethod	c2fd74e5	slimjim	5b5eeffe	story000	VEHICLES STOLEN WITH SLIM JIM
 294bde17	robbedtills	00000000		5b5eeffe	story000	CASH REGISTERS ROBBED
 2984a514	raceswon	5d32a699	vcgroup	5b5eeffe	story000	HIT 'N' RUN VC: RACES WON
@@ -211,9 +211,9 @@ base_hash	base	qualifier_hash	qualifier	owner_hash	owner	game_label
 993c7b64	incapacitations	98787966	swat	5b5eeffe	story000	NOOSE AGENTS INCAPACITATED
 993c7b64	incapacitations	a49e591c	cop	5b5eeffe	story000	COPS INCAPACITATED
 993c7b64	incapacitations	ad7b8c13	military	5b5eeffe	story000	MILITARY INCAPACITATED
-993c7b64	incapacitations	e13e7922		25350e5c	charjason	STEALTH TAKEDOWNS (Jason)
-993c7b64	incapacitations	e13e7922		5b5eeffe	story000	STEALTH TAKEDOWNS
-993c7b64	incapacitations	e13e7922		b3634b85	charlucia	STEALTH TAKEDOWNS (Lucia)
+993c7b64	incapacitations	e13e7922	stealthmeleeortakedown	25350e5c	charjason	STEALTH TAKEDOWNS (Jason)
+993c7b64	incapacitations	e13e7922	stealthmeleeortakedown	5b5eeffe	story000	STEALTH TAKEDOWNS
+993c7b64	incapacitations	e13e7922	stealthmeleeortakedown	b3634b85	charlucia	STEALTH TAKEDOWNS (Lucia)
 9afe26cc	kitscollected	dd245b9c	vehicle	5b5eeffe	story000	STANDOUT VEHICLES FOUND
 9afe26cc	kitscollected	e68a4a98	weapon	5b5eeffe	story000	UNIQUE WEAPON VARIANTS FOUND
 9eee75df	accuracy	82ace2d4	weaponspec_thrown_flashbang_default	5b5eeffe	story000	FLASH GRENADE: ACCURACY
@@ -269,7 +269,7 @@ d3526971	totalprogressmade	336165a1	allgangs	5b5eeffe	story000	GANG OPERATIONS C
 d3526971	totalprogressmade	3568f5fe	shootingrangegoldmedals	5b5eeffe	story000	SHOOTING RANGE GOLD MEDALS
 d3526971	totalprogressmade	3854e2d1	wainklocations	5b5eeffe	story000	WAiNK LOCATIONS SCANNED
 d3526971	totalprogressmade	394a10cc	paydayloanrobbery	5b5eeffe	story000	PAYDAY LOAN JOBS FULLY COMPLETED
-d3526971	totalprogressmade	3c1ff692		5b5eeffe	story000	UNDERWATER DISCOVERIES FOUND | UNDERWATER DISCOVERIES: DISCOVERIES MADE
+d3526971	totalprogressmade	3c1ff692	photoopsexconsunderwaterdiscoveries	5b5eeffe	story000	UNDERWATER DISCOVERIES FOUND | UNDERWATER DISCOVERIES: DISCOVERIES MADE
 d3526971	totalprogressmade	45d2d4c4	soldvehicles	5b5eeffe	story000	VEHICLES FENCED
 d3526971	totalprogressmade	57682bab	basketballhoopalllocations	5b5eeffe	story000	BASKETBALL HOOPS
 d3526971	totalprogressmade	785b43aa	racechallenges	5b5eeffe	story000	RACE CHALLENGE GOLD MEDALS
@@ -282,7 +282,7 @@ d3526971	totalprogressmade	986f9d9b	solddrugs	5b5eeffe	story000	NARCOTICS FENCED
 d3526971	totalprogressmade	9fd5c77f	holdupsrobbery	5b5eeffe	story000	STICK UPS FULLY COMPLETED
 d3526971	totalprogressmade	a1a4b648	challengescompleted	5b5eeffe	story000	CHALLENGES COMPLETED
 d3526971	totalprogressmade	a224761e	booksandmagazines	5b5eeffe	story000	MAGAZINES, BOOKS & COMICS FOUND
-d3526971	totalprogressmade	a49f352b		5b5eeffe	story000	BRET'S TARGET DECKS | BRET VOGEL: TARGET DECKS COMPLETED
+d3526971	totalprogressmade	a49f352b	huntingsetscompleted	5b5eeffe	story000	BRET'S TARGET DECKS | BRET VOGEL: TARGET DECKS COMPLETED
 d3526971	totalprogressmade	ae6e9c22	story	5b5eeffe	story000	STORY COMPLETION
 d3526971	totalprogressmade	d70bb3fc	uniqueraceswon	5b5eeffe	story000	UNIQUE RACES WON
 d3526971	totalprogressmade	da956bab	pool	5b5eeffe	story000	POOL OPPONENTS DEFEATED

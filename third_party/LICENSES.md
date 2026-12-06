@@ -90,7 +90,8 @@ SOFTWARE.
 
 ## ahmed605/GTA6-StringsDatabase
 
-Used in: data/community (ahmed605)
+Used in: data/community (ahmed605): ArchiveItems.txt as of commit 4f50636 (25 November 2026, before OpenVI-CE's list
+was published), and from commit 256bb4d only the names OpenVI-CE's list doesn't have.
 
 ```
 MIT License
@@ -150,7 +151,9 @@ Used in: data/community (openrage), from commit ed23d52 (first merged from 33c0f
 assets/gta6_names/vocabulary.txt; from commit 276a2c8 (first merged from 95131cf): the script field, method, program and type
 names and the script strings in assets/gta6_script_names (names-*.tsv; each row is checked against its hash); and from commits 1a37ec0, 2362bc1 and 9c955cc: the field names of the settings save
 (KNOWN_SETTINGS_FIELD_NAMES in crates/io/or-io/src/gta6/save.rs); and from commit 17dee10 (the repository is now
-ragetools/openrage): the PSO and meta parser names in crates/io/or-io/data/gta6_parser_names.txt. And data/natives
+ragetools/openrage): the PSO and meta parser names in crates/io/or-io/data/gta6_parser_names.txt. From the vocabulary
+and the script name tables, which its own notice says draw on OpenVI-CE's list, only the names OpenVI-CE's list doesn't
+have are used (since 6 December 2026). And data/natives
 (openrage), from commit 04612a7: assets/gta6_script_names/natives-gta6-merged.json (names and namespaces only; the
 parameter types it takes from modpapi/scripthook-vi under CC BY 4.0 are not used here).
 
@@ -180,7 +183,9 @@ SOFTWARE.
 
 ## rpfexplorer/ViceViewerVI
 
-Used in: data/community (viceviewervi): src/names.txt.gz as published on 27 November 2026, each name and its stem.
+Used in: data/community (viceviewervi): src/names.txt.gz as published on 27 November 2026, each name and its stem, but
+only its own rows (strings of the game's executables, parser names, decoded entries): not the rows it marks "Xbox file
+list (OpenVI-CE)", which are OpenVI-CE's list (removed 6 December 2026).
 
 ```
 MIT License
@@ -265,15 +270,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## Nenkai/RPFPackLib
+## 0x000NULL/vicerpf
 
-Used in: data/community (rpfpacklib), from commit b6b0b5c: the names in RPFPackLib.Hashes/hashes.txt that the index
-did not have yet (mostly map tile names such as navmesh and cover regions with their grid position), names only.
+Used in: data/community (vicerpf), from commit 15c4319: two archive names in its source that the archive TOC confirms
+(names only).
 
 ```
 MIT License
 
-Copyright (c) 2026 Nenkai
+Copyright (c) 2026 Ethan Aldrich
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -293,6 +298,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+# Credits without a license text
+
+## TwistIt research (someasshole)
+
+Used in: data/community (twistit), data/save: 634 names from TwistIt's research handoff of 5 December 2026 (stat,
+garment, vehicle part and property names), each checked by joaat against its hash. Credit: **someasshole**, the name its
+author asked for.
 
 # Sources published without a license
 
@@ -333,40 +346,15 @@ Used in: data/community (gta6-text-lang), from commit 932ac7c: the 14,004 text l
 game's text tables (the `label` column of en-US.tsv, each checked to hash to its string key). Names and hashes only;
 none of the game text. The dump itself is credited to CyberLeek. No license file.
 
-# Sources with all rights reserved
+# Sources not used
 
 ## OpenVI-CE-Team/GTA6-StringsDatabase
 
-Used in: data/community (openvi-ce), from commit 8ec34cf: the archive file names in GTA6/ArchiveItems/*.txt, merged by
-lower-case joaat like the other archive name lists. Credit: **OpenVI-CE (GTA6-StringsDatabase)**,
-https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase. Its licence and notice, kept as they ask:
-
-```
-Copyright (c) 2026 OpenVI-CE. All rights reserved.
-
-GTA6-StringsDatabase, including the name lists, hash lists and tools in this repository, is the work of OpenVI-CE.
-Publication on GitHub does not grant a licence to copy, redistribute or reuse this work beyond what
-GitHub's Terms of Service allow, unless OpenVI-CE gives written permission. Any permitted use must credit OpenVI-CE
-and keep the OpenVI-CE notices, as described in NOTICE.
-
-Contributions submitted by pull request may be included in this work under the same terms.
-
-OpenVI-CE is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
-Grand Theft Auto and Grand Theft Auto VI are trademarks of Take-Two Interactive Software, Inc.
-```
-
-```
-GTA6-StringsDatabase
-Copyright (c) 2026 OpenVI-CE. All rights reserved.
-
-This database of Grand Theft Auto VI file names was built and is maintained by OpenVI-CE.
-Source: https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase
-
-Any use, copy, mirror, derivative list, dataset or model output that draws on this data must credit
-"OpenVI-CE (GTA6-StringsDatabase)" and link to the source above. The OpenVI-CE header at the top of each data file
-must be kept.
-```
-
+Its licence reserves all rights, so since 6 December 2026 none of its names are published here on its authority. A
+name that is also in its list stays only when a clean source names it too (the game files, Save Garage, or an
+independent list above), and is credited to that source. The same goes for the lists derived from it: Vice Viewer VI's
+"Xbox file list (OpenVI-CE)" rows, ahmed605's list after 25 November 2026, openrage's vocabulary and script name
+tables, and Nenkai/RPFPackLib (whose names, as a result, are no longer used at all).
 
 # GPL-3.0 sources (data/community-gpl/ only)
 

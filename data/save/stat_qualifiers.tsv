@@ -25,6 +25,7 @@ da5c6966	aleutian_base_spec	confirmed	Aleutian		25		spec-id scheme <model>_base_
 336165a1	allgangs	likely			17		pair crack core x core		all_names.json
 ebabe709	allsets	likely			1		pair crack core x game		all_names.json
 67f5899e	alvinov1_base_spec	confirmed	Alvino V1		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+83bc934e	ambrosiaambienttimetrial	confirmed		Unidentified time trial	2		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 0afacab5	ambrosiagroup	likely			9		pair crack core x core		all_names.json
 b24c4aa7	ambulance2_base_spec	confirmed	Ambulance		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 780f5bbd	ambulance2_police_spec	confirmed	Ambulance (police)		25		spec-id scheme <model>_<variant>_spec (five-star-recomp DOMINATOR9_BASE_SPEC) x DurtyFree vehicles.json models x 20k words; 6.55e6 candidates vs 42 targets + 4…		round4/sources
@@ -37,6 +38,8 @@ aa6dfd06	amloco	likely			3		B39 group crack (GTA VI word pair)		all_names.json
 96a68870	ammo_launched_rpg	confirmed			4		ammo pattern crack		all_names.json
 785b097b	ammo_launched_spear	confirmed			4		ammo pattern crack		all_names.json
 58d8d007	ammo_launched_vehicle_homing	likely			4		runs/nbedit.txt (neighbour edits: one-token edits and common prefix + word of the known names that share the target's stat bases / slot / parent; 3.4e10 candid…	sibling of ammo_launched_homing (Q1326): same four bases and row count, adjacent index (Q1324)	round13/families3
+a1e86d1b	ammo_launched_vehicle_rocket	confirmed		Unidentified ammo type	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+ef63bc28	ammo_launched_vehicle_tank_shell	confirmed		Unidentified ammo type	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 7bcb8955	ammo_marksman	named			4				
 6aa1343f	ammo_mg	named			4				
 9fc5c882	ammo_minigun	named			4				
@@ -114,6 +117,9 @@ a551afd8	avarus_base_spec	confirmed	Avarus		26		spec-id scheme <model>_base_spec
 4251cf75	baller2_base_spec	confirmed	Baller		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 31064503	baller8_base_spec	confirmed	GALLIVANTER BALLER ST-D		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 461cbf3a	bandito_base_spec	confirmed	'77 Bandito		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+6d3e40da	bangforyourbuckstage001	confirmed		First stage	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+7ee3e425	bangforyourbuckstage002	confirmed		Second stage	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+51a189a1	bangforyourbuckstage003	confirmed		Third stage	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 f11a988d	bank_dn_20_sg10608	likely	Fleeca - Downtown		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
 07b6e194	bank_dn_25_sg10867	likely	ShoreFront - Downtown		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
 c55cca6c	bank_dn_27_sg10875	likely	Lombank - Downtown		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
@@ -365,6 +371,7 @@ cfbb35aa	benefac	confirmed			3		GTA V make label BENEFAC		all_names.json
 f210dc75	bfinjection4_base_spec	confirmed	'73 Injection		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 9b943939	bicycle	named			10				
 133b5da6	biff_base_spec	confirmed	Biff		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+332c551b	biggestchain	confirmed		Unidentified Bang For Your Buck kill type	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 e77840dc	bike	named			17				
 9f69e448	bikemodshop_fh_shl_01_sg16424	likely	Ledford Motorcycle Workshop		1		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
 a50a3046	bikemodshop_ss_68_sg16430	likely	Two Wheel Fury Motorsports		1		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
@@ -410,6 +417,7 @@ f8bc36b0	bunkerpuzzle	likely			1		<word>puzzle with 364k English words vs the 12
 b07acd63	burglary	named			3				
 b662c1f3	burrito_base_spec	confirmed	'98 Burrito		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 07ef3140	burrito_police_spec	confirmed	'98 Burrito (police)		25		spec-id scheme <model>_<variant>_spec (five-star-recomp DOMINATOR9_BASE_SPEC) x DurtyFree vehicles.json models x 20k words; 6.55e6 candidates vs 42 targets + 4…		round4/sources
+d1ca1b21	bus2_bank_hiest_spec	confirmed		Unidentified vehicle model	25		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 a5f3f945	bus2_base_spec	confirmed	Bus		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 bdee6695	bus2_dmg_base_spec	confirmed			25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 0515cd38	bus2_frag_base_spec	confirmed			25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -449,6 +457,7 @@ b1b1f166	clarion_base_spec	confirmed	Clarion		25		spec-id scheme <model>_base_sp
 75d5817e	classique	confirmed			3		GTA V make		all_names.json
 61cf93d6	clean	named			4				
 a4329ef5	cliffhanger_base_spec	confirmed	'72 Cliffhanger		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+6a41b3e8	clonekey	confirmed		Key cloning	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 58b28841	closerange	likely			3		asm512 [cracked] 'CloseRange'		all_names.json
 d244e9cb	clothes	named			3				
 c2286f01	clothing	named			1				
@@ -723,6 +732,7 @@ feaa72b4	deli_tw4_26_sg10653	likely	VIVI'S Vegan Deli & Bakery		2		scheme <type>
 3a5131fc	deli_tw7_19_sg11964	likely	Carla's Pantry		2		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
 d1bbe3c5	delistorerobberylocations	confirmed			11		pattern of known sibling atmrobberylocations (same 11 robbery bases); brute force <words>robberylocations with decoys		round2/qualifiers
 43245fb3	delperro	confirmed			3		"round3 families: own text label ""Del Perro"" (label key == qualifier hash); paynsprayed make; truncation list 1,134 candidates, 0 decoy hits"		round3/families
+66d7b9dd	destructiblepinkflamingos	confirmed		Cocaine flamingos or unique playlists	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 2bfe3e58	devanity_base_spec	confirmed	'59 Devanity		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 fc2b16e3	deviant_base_spec	confirmed	'72 Deviant		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 b3b0865a	dibnah_base_spec	confirmed	Dibnah		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -1009,6 +1019,7 @@ cbe26957	drivethru_tw5_05_sg101867	likely	Drive-Thru Speaker		1		scheme <type>_<
 a415fc80	drivingnocrash	likely			1		pair crack core x game		all_names.json
 ed95c41d	droneracesroutescompleted	likely			1		same hash as base 355 (pair crack)		all_names.json
 798a1e3b	drown	named			3				
+1cd62f51	drugabuse	confirmed		Unidentified crime type	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 2f61de50	dualwield	likely			3		rdr3 natives/discoveries subword		all_names.json
 ff991709	dubsta_base_spec	confirmed	Dubsta		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 0a88d5d4	dufflebag	likely			2		substring harvest of GTA VI asset names (3.09e6 strings, 2.7 chance hits expected over all qualifiers); context fit with the equipment group		round4/sources
@@ -1053,6 +1064,7 @@ e1a072e3	execution	named			15
 b9225c23	exercising	named			3				
 dd91088f	explosion	named			9				
 b6ac7163	explosives	named			3				
+85fffaa9	failuretocomply	confirmed		Unidentified crime type	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 aa4896aa	fall	named			6				
 a3855b81	fastfood	likely			3		gta6-explorer/tarekmania subword		all_names.json
 e94367ce	fastfood_ds_11_sg11640	likely	Frank's Waffles		2		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
@@ -1079,6 +1091,8 @@ b2d46cfc	fastfooddrivethru_tw5_11_sg81020	likely	Taco Bomb - Belville		2		scheme
 914a602b	fastfoodjointrobberylocations	confirmed			11		pattern of known sibling atmrobberylocations (same 11 robbery bases); brute force <words>robberylocations with decoys		round2/qualifiers
 377360e3	fathom	named			3				
 577ffc27	fcr_base_spec	confirmed	FCR 1000		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+ec650ccf	fee_charge_base_consumable_menu_001	confirmed		Unidentified food or drink	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+191aa046	fee_charge_club_fast_food_001	confirmed		Unidentified food or drink	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 49a19cb4	fee_counter_drink_beer_bottle_barracho_001	confirmed	Barracho Beer		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 e2066c90	fee_counter_drink_beer_bottle_dignity_001	confirmed	Dignity Lager		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 5432b06b	fee_counter_drink_beer_bottle_dreich_001	confirmed	Dreich Pilsner		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
@@ -1247,6 +1261,7 @@ c592a013	fee_counter_food_hotdog_001	confirmed	Hot Dog		3		fee_<T>_<cat><item><t
 5aa9dde1	fee_counter_food_ice_cream_002	confirmed	Chocolate Chip Ice Cream		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 6400f08f	fee_counter_food_ice_cream_003	confirmed	Vanilla Ice Cream		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 dfd0351d	fee_counter_food_legendary_chicken_sandwich_001	likely	Elusive Chicken Sandwich		3		fee_<T>_<cat><word>_<own words>_NNN with a 1.6k-word brand/venue list in front; 2.7e6 x 112 targets (half decoys), chance 0.08; legendary ~ Elusive		round4/families2
+522e6737	fee_counter_food_mackerel_sandwich_001	confirmed		Unidentified food or drink	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 a0551f2c	fee_counter_food_muffin_001	confirmed	Muffin		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 9d3b8a1d	fee_counter_food_pizza_001	confirmed	Pepperoni Pizza		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
 a0a290f7	fee_counter_food_pizza_002	confirmed	Margherita Pizza		3		fee_<T>_<cat><item><tail> over the label own words; 1.0e5 tests, expected chance 0.0098, 0 decoy hits; fee_<T>_ roots cracked by meet-in-the-middle on shared l…		round4/families2
@@ -1416,6 +1431,7 @@ a42ed8f0	flatdeck_base_spec	confirmed	Flatdeck		25		spec-id scheme <model>_base_
 c70bcaab	flyingbird	likely			4		pair crack core x core		all_names.json
 e391e9e5	focus	named			12				
 a34b1939	food	named			9				
+ae655e02	fooddrinksnacks	confirmed		Food and drink	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 ba460858	foodtruck_dn_05_sg96251	likely	Crust Fund - Downtown		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
 b787221e	foodtruck_dn_05c_sg96253	likely	Claws N' All		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
 db047b4e	foodtruck_dn_05d_sg96250	likely	Aficiona Dough		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
@@ -1463,6 +1479,7 @@ b951228b	ganglocation	likely			1		found twice (core x game, semantic pairs)		all
 90680c90	gauntlet4_base_spec	confirmed	Gauntlet Hellfire		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 672d55bc	gauntlet4_police_spec	confirmed	Gauntlet Hellfire (police)		25		spec-id scheme <model>_<variant>_spec (five-star-recomp DOMINATOR9_BASE_SPEC) x DurtyFree vehicles.json models x 20k words; 6.55e6 candidates vs 42 targets + 4…		round4/sources
 1ca09797	gauntlet5_base_spec	confirmed	'69 Gauntlet Custom		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+f1ce4060	gellhornracewayambienttimetrial	confirmed		Unidentified time trial	2		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 ac802adf	gellhornracewaydragstrip	likely	Drag Strip (Gellhorn Raceway)		2		runs/trials.txt (glued 1-3 tokens of C0654 time-trial words and race venues, 1.29e7 candidates vs the open medal/time qualifiers + 10 decoy sets: 5 real incl. …	"besttime/highestmedal group like mudclubdragstrip; C0654 ""Drag Strip - Time Trial"", ""Gellhorn Raceway"""	round13/families3
 feb8ff99	gellhornracewaygroup	confirmed			9		"round3 families: same run; venue = Gellhorn Raceway (text: ""Gellhorn Raceway Races"", ""- Supercars/Superbikes/Keep It PG"")"		round3/families
 cd08ccee	golfcarthotrod_base_spec	confirmed	'32 Golfer		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -1500,6 +1517,7 @@ ecf8e48b	grouse_base_spec	confirmed	'92 Grouse		25		spec-id scheme <model>_base_
 f78692bf	gut	named			1				
 864b03ae	hair	named			3				
 6cd8740f	hairshop	likely			1		pair crack core x core		all_names.json
+751cc590	hamletambienttimetrial	confirmed		Unidentified time trial	2		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 4f1f599e	hamletbackyardbmx	likely	Backyard BMX (Hamlet)		3		runs/trials.txt (glued 1-3 tokens of C0654 time-trial words and race venues, 1.29e7 candidates vs the open medal/time qualifiers + 10 decoy sets: 5 real incl. …	"bestscore/highestjump/highestmedal group; C0654 ""Backyard BMX""; venue Hamlet"	round13/families3
 688c41e4	hamletboonespeedwaygroup	confirmed			9		"round3 families: same run (3-word product hamlet+boonespeedway+group); venue = Boone Speedway (text: ""Boone Speedway - Elimination Races""), Hamlet is a GTA VI …"		round3/families
 602915c5	hands	named			1				
@@ -1526,6 +1544,7 @@ fb5edf64	hulls	named			3
 4a7f0e41	human	named			17				
 1adcbf33	humans	named			1				
 5864237f	hungry	named			2				
+a49f352b	huntingsetscompleted	confirmed		Bret's target decks	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 530421ba	hustler_base_spec	confirmed	'32 Hustler		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 a7bccf23	hvy	named			3				
 40826429	impaler5_base_spec	confirmed	'95 Impaler SZ		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -1574,11 +1593,13 @@ f5cc1166	jugular_base_spec	confirmed	Jugular		26		spec-id scheme <model>_base_sp
 fa27ef3a	kamacho_base_spec	confirmed	Kamacho		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 2283966d	karin	confirmed			3		GTA V make		all_names.json
 ddab84b2	kayak_base_spec	confirmed	CREST KAYAK		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+5aa3e93d	kentonchartercoins	confirmed		Unidentified fenced item type	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 30b86c1c	kettlebell	confirmed			7		curated exercise vocabulary (130 words, 1-2 word compounds); same bases as named siblings pullup/deadlift/benchpress (totaltime, B75, B136)		round2/qualifiers
 4fad81f3	keycloner	named			2				
 cf0f9a94	kidnapping	named			3				
 cafd1b97	kidnappinglaw	likely			3		pair crack; crime family		all_names.json
 9752184e	kills	named			1				
+5f9717e2	killstreak666extraction	confirmed		Unidentified DeZombifier challenge	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 7f850cc4	kingfishers	named			8				
 af4b186d	kiosk_dn_05_sg97754	likely	Brodies Snack Bar - Downtown		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
 bfb00a6c	kiosk_fh_shl_01_sg102420	likely	Boiled Peanuts Stand		1		scheme <type>_<block>_sg<N> from the 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36; found by scripts/locscan.c (21 accepted ty…		round10/sweep2
@@ -1719,6 +1740,8 @@ af55a8fb	minivan_base_spec	confirmed	Sojourn		25		spec-id scheme <model>_base_sp
 e7c56e9c	misc	named			3				
 ec34dd35	mission_task_grocery_coffee	confirmed	Coffee		3		round 3 cracked text-key family mission_task_grocery_<item> (S0624, 11 labels); this qualifier is that text key	"joaat = ec34dd35, which is both the S0624 text key ""Coffee"" and an open stat qualifier (numconsumed)"	round13/families3
 38bddb8a	mobilityscooter_base_spec	confirmed			25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+e35c2fcd	mode666extraction	confirmed		Unidentified DeZombifier challenge	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+9f9b6344	mode666trustingtheprocessextraction	confirmed		Unidentified DeZombifier challenge	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 5c8bc9a8	modshop	named			4				
 4af2946e	modshop_id_21_sg16439	likely	Vice Auto Customs		1		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
 9acba35c	modshop_nm_05b_sg16427	likely	Vice Vinyl		1		scheme <type>_<block>_sg<N> (round 10's 8 literal keys of ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 (round-10 copy)); found by scripts/r11sc…		round11/locations2
@@ -1736,15 +1759,19 @@ ace947d1	mtl	named			3
 1dcf1743	mudclubairtime	named			3				
 90bfb16a	mudclubdragstrip	likely	Drag Strip - Time Trial		2		runs/nbglue.txt (common prefix/suffix of the known names sharing the target's stat bases + glued game-text phrases; 1.2e9 candidate-target checks, expected cha…	"besttime/highestmedal group with mudclubhillclimb/mudclubswamprun/mudclubairtime; C0654 ""Thrillbilly Mud Club"" and ""Drag Strip - Time Trial"""	round13/families3
 db9cc39d	mudclubhillclimb	named			2				
+5f1c728d	mudclubmudovalambienttimetrial	confirmed		Unidentified time trial	2		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+9caae678	mudclubmxambienttimetrial	confirmed		Unidentified time trial	2		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 51fbd5e3	mudclubswamprun	named			2				
 5d56b571	mugged	named			3				
 ead13a83	mule_base_spec	confirmed	Mule		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+9386ea4c	murabuntagrandem7	confirmed		M7	8		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 2a1d4bf0	murder	named			3				
 66a074ff	murderanimal	likely			3		pair crack; crime family		all_names.json
 c287a3e0	murderlaw	likely			3		pair crack; crime family		all_names.json
 0daecdf6	murderlivestock	likely			3		pair crack; crime family		all_names.json
 ba36579a	muscle	named			8				
 a5fe2a08	musclesands	likely			1		2-word compound vs the 3 unnamed gymused qualifiers (siblings zenith/ajax/venus are gyms)		round2/qualifiers
+69ed6abb	musicmixsets	confirmed		Cocaine flamingos or unique playlists	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 acd7918c	nagasaki	confirmed			3		GTA V make		all_names.json
 0980b953	nails	named			3				
 7a81b84b	neon_base_spec	confirmed	Neon		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -1758,6 +1785,7 @@ f3cca870	nightclub_nm_19_sg12693	likely	Jack of Hearts		1		scheme <type>_<block>
 3c78c80f	nimbus_base_spec	confirmed	Nimbus		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 da4c5b88	nodamagereceived	likely			3		found-name x word crack		all_names.json
 bfd1f25b	nonenemy	likely			15		english word list		all_names.json
+f90bea73	noredrawsextraction	confirmed		Unidentified DeZombifier challenge	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 c1f2e09d	obey	named			3				
 60a6bcea	objects	named			1				
 e70fdae9	ocelot	named			3				
@@ -1773,6 +1801,7 @@ b8d2287f	osprey	named			3
 6646a552	outlaw_base_spec	confirmed	Outlaw		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 15f2f1f8	packages	named			1				
 975cd01f	packer_base_spec	confirmed	Packer		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+2ec269fb	packer_plough_spec	confirmed		Unidentified vehicle model	25		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 e0110567	page1	likely			1		"joaat inversion: B156 qualifiers are one base + 1..11 (1-digit family + 2-digit family share the base); base ""page"" from dictionary search"		round2/qualifiers
 557ca216	page10	likely			1		"joaat inversion: B156 qualifiers are one base + 1..11 (1-digit family + 2-digit family share the base); base ""page"" from dictionary search"		round2/qualifiers
 0fb59689	page11	likely			1		"joaat inversion: B156 qualifiers are one base + 1..11 (1-digit family + 2-digit family share the base); base ""page"" from dictionary search"		round2/qualifiers
@@ -1788,6 +1817,7 @@ a36e0bfe	page9	likely			1		"joaat inversion: B156 qualifiers are one base + 1..1
 b54987a2	paragon_base_spec	confirmed	Paragon		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 73b160ea	parkland_base_spec	confirmed	'71 Parkland		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 0a19a19f	partner	named			1				
+4f233feb	partnerdecoy	confirmed		Unidentified crime type	3		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 1c857fcb	partnerhandholding	confirmed			1		screenshot Screenshot 2026-11-24 134959.png: 'TIME HOLDING HANDS'		screens
 f16fb009	passvehdb	named			10				
 d62c3613	patriot3_base_spec	confirmed	'92 Patriot		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -1828,6 +1858,7 @@ bc06a36a	pegassi	confirmed			3		GTA V make		all_names.json
 55176180	pfister	confirmed			3		GTA V make		all_names.json
 ac7440a2	phantom3_base_spec	confirmed	'81 Phantom Custom		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 1e2d526f	phoenix_base_spec	confirmed	'77 Phoenix		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+3c1ff692	photoopsexconsunderwaterdiscoveries	confirmed		Underwater discoveries	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 6999de87	picador_base_spec	confirmed	'72 Picador		26		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 f6776436	piccia	likely			3		bone_names.txt GTA VI vocabulary		all_names.json
 ee19a961	pickups	named			3				
@@ -1861,6 +1892,7 @@ fbcea1b7	principe	confirmed			3		GTA V make		all_names.json
 ad7b0d61	progen	confirmed			3		GTA V make		all_names.json
 e6657b17	properties	named			3				
 a5c98b7c	prybar	likely			2		pair crack core x game		all_names.json
+0f9c45d3	pullthetriggeryoungins	confirmed		PTT Youngin$	8		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 e5998417	pullup	confirmed			7		tarekmania dictionary; gym family		all_names.json
 c37c2860	pulsebike_base_spec	confirmed	Pulsebike		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 a58725c5	punchingbag	likely			6		new-core x game-word crack		all_names.json
@@ -2093,6 +2125,7 @@ c9034744	stanierg2_taxi_spec	confirmed	Stanier G2 (taxi)		25		spec-id scheme <mo
 9858a1a4	stashbag	likely			15		semantic-qualifier pair crack (0 decoys)		all_names.json
 74a0bcb7	stealth	named			18				
 856288d6	stealthmelee	likely			15		pair crack core x core		all_names.json
+e13e7922	stealthmeleeortakedown	confirmed		Stealth takedown	15		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 1187e909	stealthrunning	likely			9		pair crack core x core		all_names.json
 de7b4163	stockade_base_spec	confirmed	'99 Stockade		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 9e5792e8	stockade_police_spec	confirmed	'99 Stockade (police)		25		spec-id scheme <model>_<variant>_spec (five-star-recomp DOMINATOR9_BASE_SPEC) x DurtyFree vehicles.json models x 20k words; 6.55e6 candidates vs 42 targets + 4…		round4/sources
@@ -2116,6 +2149,7 @@ ce9f7ac0	swift_base_spec	confirmed	Swift		25		spec-id scheme <model>_base_spec (
 2cc46cbe	syntheticslabmissions	likely			3		runs/nbglue.txt (common prefix/suffix of the known names sharing the target's stat bases + glued game-text phrases; 1.2e9 candidate-target checks, expected cha…	"numcompleted group with fencemissions/othermissions/requiredmissions/storymissions (same row count as storymissions); the ""Destroy Synthetics Lab"" side missions in the text"	round13/families3
 9e9cfc9d	taci	named			3				
 9f7edb61	taco_base_spec	confirmed	Taco Van		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+3fa30a63	taco_mrtastyrobbery_spec	confirmed		Unidentified vehicle model	25		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 32ad4ee5	tailgater2_base_spec	confirmed	Tailgater S		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 186b4155	takedown	likely			15		asm512 [cracked] 'Takedown'		all_names.json
 04044647	tank	named			1				
@@ -2165,6 +2199,7 @@ fdff976a	tool_lure_freshwater_small_001	confirmed			1		"round3 families: lure gr
 145128d1	tool_lure_saltwater_large_001	confirmed			1		"round3 families: lure grammar; own text ""Large Saltwater Lure"""		round3/families
 7ade4a3f	tool_lure_saltwater_med_001	confirmed			1		"round3 families: lure grammar; own text ""Medium Saltwater Lure"""		round3/families
 0fd29421	tool_lure_saltwater_small_001	confirmed			1		"round3 families: lure grammar; own text ""Small Saltwater Lure""; inventory slot slotid_tool"		round3/families
+e065dbfb	tool_mobile_phone	confirmed		Unidentified coffee or smoking item	4		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 52233aa7	torlan_base_spec	confirmed	Torlan		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 1acae664	toros_base_spec	confirmed	Toros		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 dbe8d256	total	named			2				
@@ -2185,6 +2220,7 @@ d412c697	trophy	named			1
 e76ba609	trotter_base_spec	confirmed	'95 Trotter		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 388872ff	truffade	confirmed			3		GTA V make		all_names.json
 b9df516f	trunks	named			1				
+0cb9724c	trustingtheprocessextraction	confirmed		Unidentified DeZombifier challenge	1		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 929ff5d0	tuff	named			3				
 aaccf875	tulip2_base_spec	confirmed	'78 Tulip M-100		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
 dc89211e	tulip_base_spec	confirmed	'72 Tulip		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
@@ -2213,7 +2249,9 @@ d425fe2c	vapid	named			3
 dac1fba7	vaultrobbery	likely			3		pair crack; crime family		all_names.json
 5d32a699	vcgroup	likely			9		race-group pattern crack (<x>group)		all_names.json
 c8b1a64a	vectre_base_spec	confirmed	Vectre		25		spec-id scheme <model>_base_spec (ThatRecompDev/five-star-recomp docs/models.md: vehicle lists name spec ids such as DOMINATOR9_BASE_SPEC) x DurtyFree/gta-vi-d…		round4/sources
+4b7a3f97	vehdb	confirmed		Drive-by as driver	10		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 dd245b9c	vehicle	named			31				
+6af53031	vehicle_weaponspec_player_buzzard_default	confirmed		Unidentified weapon	23		someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 2580047f	vehicledestruction	likely			3		pair crack; crime family		all_names.json
 8b5bea39	vehicledestructionlaw	likely			3		found-name x word crack; crime family		all_names.json
 3b6ac10a	vehiclejump	confirmed			5		asm512 [name list] 'VehicleJump'; stunt family		all_names.json
@@ -2570,7 +2608,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 0c2adc23			Discovery category		1				
 0c502675			Stunt: Chain both jumps in the National Park Trail		11				
 0c900c07			Stunt: Land a backflip over the Center Of Praise & Purpose		11				
-0cb9724c				Unidentified DeZombifier challenge	1				
 0cd0cedd			Vodka Tonic		3				
 0cf4860c			Unique kit		1				
 0d0374ef			Hyper Ink		2				
@@ -2583,7 +2620,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 0f51f064			Unique kit		1				
 0f70a7e9			Stunt		7				
 0f8eecb0			Payline Loans 247		1				
-0f9c45d3				PTT Youngin$	8				
 0fd29481			La Villette Rooftop Bar		2				
 0fd3ce15			Vice Vinyl Coquette		1				
 1012b3dc			Tenebrae arcade game		1				
@@ -2624,7 +2660,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 183096fe			Stunt		7				
 18823e2f			Stunt: Land the jump using a law enforcement vehicle with the siren on		11				
 18b1a6f8			Stunt		7				
-191aa046				Unidentified food or drink	3				
 1974a595			Stunt		7				
 19d2340d			Rainbow Ripple L20S		1				
 19f5f481			Stunt		7				
@@ -2642,7 +2677,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 1c76f73b			Merry Berry		2				
 1cb803c7			Stunt		7				
 1cbc0434			Love Fist Youga		1				
-1cd62f51				Unidentified crime type	3				
 1cd960c4			Race		5				
 1ce0eb61			Stunt		7				
 1d44aaa5			Kowaachobee Cafe & Bar		2				
@@ -2714,7 +2748,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 2df90ee6			Race		5				
 2e5cbb26			Unique kit		1				
 2e659782			Timed stunt		8				
-2ec269fb				Unidentified vehicle model	25				
 2ed3e69d			Sarena's Bargain Store		2				
 2ed87c6a			Peppermint Stanier		1				
 2edbc51f			Stunt		7				
@@ -2734,7 +2767,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 32417154			Stunt: Land the jump over a train		11				
 32799967			Lost Mines Souvenirs		2				
 32f90aa2			Discovery category		1				
-332c551b				Unidentified Bang For Your Buck kill type	1				
 332ff582			Stunt		7				
 33660bdf			Stunt: Par Time Beaten		8				
 337847bd			Stunt		7				
@@ -2777,7 +2809,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 3b30477e			Time Jackers Rewind arcade item		1				
 3bc1fa0e			Race		5				
 3bc3e9f7			Unique kit		1				
-3c1ff692				Underwater discoveries	1				
 3c48a423			Hamlet Thrift		2				
 3c75f6cc			Stunt jump		11				
 3cb1207f			Race		5				
@@ -2795,7 +2826,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 3f82b740			Celebration Caddy		1				
 3f8f1b57			Stunt: Chain both jumps from 7777 Ocean Beach to the Nolan Center while listening to Honey FM		11				
 3f95d755			Stunt		7				
-3fa30a63				Unidentified vehicle model	25				
 3fdae70e			Yesteryear Boomazoom		1				
 3ff345a5			Stunt		7				
 400e17fa			Towels & Refreshments		1				
@@ -2852,7 +2882,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 4b1f92f9			Stunt: Par Time Beaten		8				
 4b2d2d9d			Unique kit		1				
 4b79e561			Stunt: Land a front flip		11				
-4b7a3f97				Drive-by as driver	10				
 4b893432			Vice Decor District Stall		1				
 4b9c7fd5			Stunt		7				
 4bb52dd3			Tenebrae arcade game		1				
@@ -2872,7 +2901,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 4e90391d			Tenebrae arcade game		1				
 4ebcb975			Broken Oak Bobcat		1				
 4f1173e1			Stunt		7				
-4f233feb				Unidentified crime type	3				
 4f540df1			Pay 'n' Spray - Hamlet		1				
 4fa68fa3			Discovery category		1				
 50100729			Stunt		7				
@@ -2883,11 +2911,9 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 5116b582			Stunt		7				
 5146cde3			Cold Case L35P		1				
 51657300			Stunt		7				
-51a189a1				Third stage	4				
 51f1da72			Stunt		7				
 51f511dc			Red Apple Orchard Rancher		1				
 520f3da1			Race		5				
-522e6737				Unidentified food or drink	3				
 523d21a6			Stunt		7				
 526c57b9			Turbo Ruiner		1				
 5291df9f			Soup		3				
@@ -2929,7 +2955,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 59bca626			Stunt		7				
 59d4ddb1			Stunt		7				
 5a422dd7			Stunt: Land the jump using a Declasse Burrito		11				
-5aa3e93d				Unidentified fenced item type	1				
 5b7a79e4			Stunt: Land the jump with your partner using a stolen vehicle		11				
 5b8b48c4			ROSITA		3				
 5ba71c65			Black Dragon Maverick		1				
@@ -2950,11 +2975,9 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 5e8ef6cd			Unique kit		1				
 5e98869c			Stunt jump		11				
 5f1b3379			Unique kit		1				
-5f1c728d				Unidentified time trial	2				
 5f3a5be2			Tempesta		1				
 5f3ef66d			Discovery category		1				
 5f8935b4			Frontier Mini Golf		1				
-5f9717e2				Unidentified DeZombifier challenge	1				
 5f9821b1			Stunt		7				
 5fbc2528			Stunt: Par Time Beaten		8				
 601d27c0			Stunt: Chain both jumps from Sixth & Harper to Ocean Beach Plus		11				
@@ -2990,7 +3013,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 66766cdb			Liquor Store		1				
 669041fe					1				
 669d46bc			Springtime Sungrazer		1				
-66d7b9dd				Cocaine flamingos or unique playlists	1				
 67633201			Tequila Soda		3				
 678823fa			Stunt: Par Time Beaten		8				
 67c08f86			Meditation spot		1				
@@ -3003,13 +3025,10 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 69aa2ff2			Aline's Thrift Store		2				
 69cfd0d0			Stunt		7				
 69d07a10			Stunt		7				
-69ed6abb				Cocaine flamingos or unique playlists	1				
 69fddb54			Eager Beaver Express		1				
-6a41b3e8				Key cloning	1				
 6a4c2d08			Thrillbilly Mud Club Merch Stall		2				
 6a65c8fa			Black Bear Cafe		2				
 6a8f503d			Shining Sea Squalo		1				
-6af53031				Unidentified weapon	23				
 6b1d9c99			247 - Ocean Beach		1				
 6b2283c9			The Good Dough Bagel Co. - Downtown		1				
 6bab5a75			Stunt		7				
@@ -3019,7 +3038,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 6c8a9ad5			The Sweetie Pie Cafe		2				
 6d2f22dc			Camo Caddy		1				
 6d387e11			Stunt jump		11				
-6d3e40da				First stage	4				
 6d56f11b			Stunt		7				
 6d686ade			Seashell Boomazoom		1				
 6d7f58cb			Jamaican Patty		3				
@@ -3060,7 +3078,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 74d4c27a			Unique kit		1				
 74de4e70			Stunt		7				
 74fc6096			Lagoon Schafter		1				
-751cc590				Unidentified time trial	2				
 752a6268			Stunt: Land the jump in the LPL parking lot		11				
 7563e914			Xero Food Mart - Buckskin Swamp		1				
 75b418f5			Stunt: Land the jump using a yellow taxi		11				
@@ -3117,7 +3134,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 7e808a37			Stunt		7				
 7e8e1a62			Lombank - Bayside		1				
 7ec36336			Dogfight FCR		1				
-7ee3e425				Second stage	4				
 7f0ba314			Stunt jump		11				
 7f3252b7			Kowaachobee Airboat		1				
 7f7dc726			Unique kit		1				
@@ -3150,7 +3166,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 838385b4			Stunt		7				
 83939bd0			Burger Stall		1				
 83b4e4c6			Stunt: Par Time Beaten		8				
-83bc934e				Unidentified time trial	2				
 83e87480			Lot6		2				
 83f4ec0b			Stunt		7				
 84d429ac			Stunt		7				
@@ -3158,7 +3173,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 85458502			Stunt jump group		2				
 85690151			Discovery category		1				
 85d18b51			Stunt: Land the jump with your partner using a stolen vehicle		11				
-85fffaa9				Unidentified crime type	3				
 863e76c7			Righto Cash & Carry		1				
 866a9e0c			Stunt		7				
 867e1133			Tactical Caddy		1				
@@ -3222,7 +3236,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 92853ecf			Sweet Releaf		1				
 92ec799f			Stunt jump		11				
 933828f9			Race		5				
-9386ea4c				M7	8				
 93b474d6			Stunt		7				
 93d47bc9			Stunt		7				
 944b917c			Stunt: Land the jump using a stolen vehicle		11				
@@ -3260,7 +3273,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 9c38a86b			Thrillbilly Mud Club Bar		2				
 9c5a4c65			Tenebrae arcade game		1				
 9c63a76d			Stunt jump		11				
-9caae678				Unidentified time trial	2				
 9cfd1970			Ocean Pearl CB69		1				
 9d21f05d			La Cabine		2				
 9d2d2556			Dante's Vitello		1				
@@ -3279,7 +3291,6 @@ bee6131d	zombieb_base_spec	confirmed	Zombie Bobber		26		spec-id scheme <model>_b
 9f0fc47c			Unique kit		1				
 9f3a1d68			The Hog House Bar		2				
 9f7b5075			Ambrosia Raceway Park Bar		2				
-9f9b6344				Unidentified DeZombifier challenge	1				
 9f9d5ccd			Chumbox Seafood		1				
 9fbb8d0f			Cotton Candy Devanity		1				
 9fcfcdb7			Timed stunt		8				
@@ -3294,7 +3305,6 @@ a17a84c9			Stunt: Land the jump on Interstate 97		11
 a18dfe8c			Rideout Customs		1				
 a1d16713			Stunt: Land the jump using a Vapid Marshall		11				
 a1e55f8e			Tenebrae arcade game		1				
-a1e86d1b				Unidentified ammo type	4				
 a1fa81f9			Meteor Duster		1				
 a2181f36			Unique kit		1				
 a2af9359			Unique kit		1				
@@ -3304,7 +3314,6 @@ a3088621			Meditation spot		1
 a3a46531			Stunt		7				
 a3a6e7c7			La Medusa		2				
 a48faacf			Jamaican Patty		3				
-a49f352b				Bret's target decks	1				
 a4c5cb84			Stunt		7				
 a506a081			Collectible set		1				
 a50cdd12			Hotel Valetta Poolside Bar		2				
@@ -3360,7 +3369,6 @@ adbd45ed			Unique kit		1
 adeae663			Discovery category		1				
 adfa3106			Stunt: Land the jump using a vehicle from the Pickups category		11				
 ae2f6d34			Finns Reclaimer		1				
-ae655e02				Food and drink	3				
 ae8b9add			Nate's Bar		2				
 aec7c278			Stunt: Land the jump on West Royale Street		11				
 aefb8ba2			Stunt		7				
@@ -3550,7 +3558,6 @@ d146b65b			Dale's Shopwell		1
 d14b81ab			Stunt: Land the jump using a yellow taxi		11				
 d18f5b9a			Stunt group		1				
 d192446b			Stunt jump		11				
-d1ca1b21				Unidentified vehicle model	25				
 d1e5c2cd				Unidentified Tenebrae Lux puzzle	1				
 d1f3fab5			Stunt jump		11				
 d1f68892			Stunt: Land the jump using a stolen vehicle		11				
@@ -3617,9 +3624,7 @@ df13d6ac			Stunt: Land the jump over a train using a law enforcement vehicle		11
 df26d810			Tenebrae arcade game		1				
 dfb782a4			Xero Food Mart - Waning Sands		1				
 dfed72ca			Stunt		7				
-e065dbfb				Unidentified coffee or smoking item	4				
 e083e71f			Unique kit		1				
-e13e7922				Stealth takedown	15				
 e16e9528			Stunt: Land the jump on the opposite train tracks		11				
 e1a4f886			Ghost Cruiser		1				
 e2244e3d			Stunt: Chain both jumps in the National Park Trail		11				
@@ -3627,7 +3632,6 @@ e24ba0d2			Stunt jump		11
 e265a47d			Alderney Joe's - Salton		1				
 e2b74c00			Race		5				
 e3229ce3			Mojito Tempesta		1				
-e35c2fcd				Unidentified DeZombifier challenge	1				
 e3842ff1			Stunt		7				
 e3c3b1db			Stunt		7				
 e41c3216			Stunt		7				
@@ -3663,7 +3667,6 @@ eb670059			Stunt		7
 eb73d48f			Dragonfly Volatus		1				
 ebc5ec72			Stunt: Land the jump going over 112kph and land a backflip		11				
 ec0dafbb			Unique kit		1				
-ec650ccf				Unidentified food or drink	3				
 ec6dd54a			Millionaire BMX		1				
 ecd5c9f9			Race		5				
 ecf905f1			Tequesta East Bar		2				
@@ -3681,7 +3684,6 @@ eec4fc57			Thrillbilly Mud Club Drinks Tent		2
 ef0aedec			Stunt		7				
 ef14f6d4			Tenebrae arcade game		1				
 ef59988d			Kosher Jerky		3				
-ef63bc28				Unidentified ammo type	4				
 ef6c7c1e			Stunt: Land the jump using a Grotti Cheetah while listening to Vice City FM		11				
 ef89c2af			Stunt		7				
 f043d880			Unique kit		1				
@@ -3691,7 +3693,6 @@ f07b85e8			Timed stunt		8
 f1133594			Nola - Ocean Beach		2				
 f13a3748			Citrus Ganado		1				
 f1508669			Unique kit		1				
-f1ce4060				Unidentified time trial	2				
 f1e8faa4			Stunt		7				
 f1f006bd			Stunt jump group		2				
 f2756387			Stunt		7				
@@ -3724,7 +3725,6 @@ f8008cf3			Stunt: Par Time Beaten		8
 f84f55df			Crystal Beach Club Outdoor Bar		2				
 f8a90741			Unique kit		1				
 f8b13f4b			Flower Child Woodland		1				
-f90bea73				Unidentified DeZombifier challenge	1				
 f97f47ca			Stunt: Land your jump over a boat		11				
 f9da6b9d			Unique kit		1				
 f9f87031			Stunt jump		11				

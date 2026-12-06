@@ -2,7 +2,8 @@
 
 Grand Theft Auto VI (GTA 6) stores names as 32-bit joaat hashes: stats, items, vehicles, missions, save keys, radio
 songs. This repository is a lookup table for them. It covers what each hash in a GTA VI story save stands for, how the
-name was found and how sure it is, and one merged index of 2.43 million hashes from the community's GTA 6 name lists.
+name was found and how sure it is, and one merged index of 1.72 million hashes from the game files, Save Garage and the
+community's GTA 6 name lists.
 Everything is plain tab-separated text, sorted, one row per hash, so it works with any tool: grep, a spreadsheet,
 Python or a modding tool.
 
@@ -18,10 +19,10 @@ Every hash that appears in a PS5 story save, named or not, with the evidence for
 
 | File | What it holds | Named |
 |---|---|---|
-| `stat_bases.tsv` | Stat names, the first part of a stat key such as `lifetimemoneyearned` | 316 of 386 |
-| `stat_qualifiers.tsv` | Stat qualifiers: weapons, vehicles, places, activities, game modes | 2,507 of 3,763 (another 1,191 have the game's label, 62 a description) |
-| `stat_owners.tsv` | Stat owners: the total, Lucia, Jason, missions, gang operations, arcade games | 233 of 239 |
-| `items.tsv`, `slots.tsv` | Inventory item and slot IDs, including wardrobe, hair, tattoo, nail and outfit-kit items | 5,727 of 6,014 (another 122 have a meaning) and 554 of 586 |
+| `stat_bases.tsv` | Stat names, the first part of a stat key such as `lifetimemoneyearned` | 342 of 386 |
+| `stat_qualifiers.tsv` | Stat qualifiers: weapons, vehicles, places, activities, game modes | 2,546 of 3,763 (another 1,191 have the game's label, 23 a description) |
+| `stat_owners.tsv` | Stat owners: the total, Lucia, Jason, missions, gang operations, arcade games | 235 of 239 |
+| `items.tsv`, `slots.tsv` | Inventory item and slot IDs, including wardrobe, hair, tattoo, nail and outfit-kit items | 5,750 of 6,016 (another 122 have a meaning; 5,479 have the game's name for the item) and 554 of 586 |
 | `sections.tsv`, `json_keys.tsv` | The save's own sections and JSON keys (hashed as written, not lower-cased) | 65 of 82 and 613 of 843 |
 | `stat_screen_labels.tsv` | Whole stat rows and what the game's stats screens call them | 393 rows |
 | `text_ids.tsv` | IDs that are the key of their own on-screen text (discovery entries, radio stations, text messages, unlockables), and the clothing shops' style and colour labels (`clothing_style_NNNN`, `clothing_color_variant_NNNN`); the 158 vehicle names and the 3,348 shop labels also carry the name that hashes to them | 4,041 |
@@ -46,15 +47,34 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 2,432,350 hashes with every name proposed
-for them and where each came from. It merges the public GTA VI name lists (asm512, lynxnathan, tarekmania and
-ahmed605's strings database, openrage's GTA VI archive entry names, script names and settings save field names,
-OpenVI-CE's GTA6-StringsDatabase of archive file names, `openvi-ce`, Vice Viewer VI's name list with each name's
-stem, `viceviewervi`, and the archive names in Nenkai's RPFPackLib that the others lack, `rpfpacklib`, and the RPF9 asset paths HolyRoses's gta6-explorer recovered, `gta6explorer`), the radio track categories and DJ speech categories of CherryXIV's GTA VI Radio Simulator
-(`radiosim`), the text label names recovered in psviethoa's gta6-text-lang (`gta6-text-lang`, dumped by CyberLeek), the
-names in DurtyFree's GTA VI data dumps (`durtyfree`, with its 210,645 model names) and in Zia-ullah-khan's car spawn maps
-(`zia-ullah-khan`), and the names verified above (`save-garage`). A hash can have several names. When one of them
-comes from `save-garage`, that name has been checked against real saves.
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 1,724,821 hashes with every name proposed
+for them and where each came from. It merges:
+
+- `game-files`: archive entry names read from the game files (Xbox Series 1.0.2.1) by our own runs, or found by our own
+  brute force over them, each checked by MurmurHash3 (name64) against the archive's table of contents, plus the
+  game's vehicle model names (929,620 hashes);
+- `save-garage`: the names verified above and every name Save Garage 1.51.0 resolves a save value to;
+- `twistit`: 634 names from TwistIt's research, credited to someasshole, each checked by joaat;
+- the public GTA VI name lists: asm512, lynxnathan, tarekmania, ahmed605's strings database as of 25 November 2026
+  and its later names that OpenVI-CE doesn't have (`ahmed605`), openrage's settings save field names, parser names and
+  the script and archive names OpenVI-CE doesn't have (`openrage`), Vice Viewer VI's own names from the game's
+  executables and decoded entries, with each name's stem (`viceviewervi`), the RPF9 asset paths HolyRoses's
+  gta6-explorer recovered (`gta6explorer`) and two names from 0x000NULL's vicerpf (`vicerpf`);
+- the radio track categories and DJ speech categories of CherryXIV's GTA VI Radio Simulator (`radiosim`), the text
+  label names recovered in psviethoa's gta6-text-lang (`gta6-text-lang`, dumped by CyberLeek), the names in DurtyFree's
+  GTA VI data dumps (`durtyfree`, with its 210,645 model names) and in Zia-ullah-khan's car spawn maps
+  (`zia-ullah-khan`).
+
+A hash can have several names. When one of them comes from `save-garage`, that name has been checked against real
+saves; one from `game-files` is in the game's own files.
+
+**Provenance.** The names come from hash-verified sources we may publish. OpenVI-CE's GTA6-StringsDatabase reserves
+all rights, so out of respect for its licence the index no longer carries its names, nor those of lists derived from it
+(Vice Viewer VI's "Xbox file list (OpenVI-CE)" rows, ahmed605's list after 25 November, openrage's vocabulary,
+RPFPackLib), unless a clean source (the game files, Save Garage, an independent list) names them too. The 6 December
+2026 update removed 708,600 hashes (and 280 more names from hashes that stay), kept 797,312 hashes those lists had
+named under the clean source that confirms them, and added 1,071 new hashes (634 from TwistIt, 434 from Save Garage
+1.51.0, 3 from gta6-explorer).
 
 ### `data/natives/`: script natives
 
@@ -75,7 +95,10 @@ this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,728 of the hashes 
 `game_data.tsv` lists 4,743 hashes from the game's metadata tables, as dumped by DurtyFree: peds, vehicles, weapons,
 ammo, pickups, animal tunings, ped capsules and navigation, doors, vehicle colours and plates, weapon accuracies and
 damage modifiers. A name is given only when it hashes to the row's hash (887 rows). The other 3,856 hashes are still
-unnamed: `other_names` shows any name the community index proposes for them (2,200 rows).
+unnamed: `other_names` shows any name the community index proposes for them (760 rows).
+
+`vehicles.tsv` lists the game's 324 vehicle models, read from the game files: model hash, model name (joaat checked),
+and the game's English display name and make (294 have one).
 
 ### `data/traffic/`: traffic and car spawns
 
@@ -146,16 +169,15 @@ Found a new name or a wrong one? Add it to a file in `contributions/` and open a
 ## License
 
 MIT (`LICENSE`) for this repository's own work. The asm512, lynxnathan, tarekmania, ahmed605, openrage, Vice Viewer
-VI, GTA VI Radio Simulator and RPFPackLib name lists and the radio catalog are MIT licensed too; their license texts are in `third_party/LICENSES.md`.
+VI, GTA VI Radio Simulator, gta6-explorer and vicerpf name lists and the radio catalog are MIT licensed too; their license texts are in `third_party/LICENSES.md`.
 
 DurtyFree's GTA VI data dumps, Zia-ullah-khan's car spawn maps, Cuebert's gta6-save-editor (three save field names),
 OnlyMoisties' native table and psviethoa's gta6-text-lang (text label names) are published without a license. Only their names, hashes and tables are used here, each marked with its source, and
 the MIT license here does not cover them. If you wrote one of them and want it taken out or credited differently, open
 an issue.
 
-The `openvi-ce` names come from **OpenVI-CE (GTA6-StringsDatabase)**,
-https://github.com/OpenVI-CE-Team/GTA6-StringsDatabase, credited as its README and NOTICE ask; its notice is kept in
-`third_party/LICENSES.md`. Its licence reserves all rights, and the MIT license here does not cover those names.
+No names from OpenVI-CE's GTA6-StringsDatabase (all rights reserved) are published here on its authority: see
+**Provenance** above.
 
 `data/community-gpl/` is GPL-3.0 (its own `LICENSE`), for the names from SixNG, Two-Play/openRAGE, tarekmania's
 confirmed layer, Neon Tide and VIper.

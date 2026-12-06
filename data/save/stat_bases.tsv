@@ -9,15 +9,18 @@ bb21d69f	attackedby	confirmed			244	int32	screenshot Screenshot 2026-11-24 13563
 fcca8b27	autosaved	likely			1	int32	pair crack core x game		all_names.json
 889ddb3d	averageaccuracy	likely			1	float	pair crack core x core		all_names.json
 1bddb906	averagespeed	confirmed			1	float	RDR2 stat base STAT_BASE_ID_AVERAGE_SPEED glued; same hash as civilians_sp (true collision)	the value is a float that wanders between ~44 and ~49 across saves (an average), not a civilian count	round2/stats_core
+7b4b28be	bankmoneymax	confirmed			1	int64	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 7aee1fa5	bankvaultrobbed	likely			1	u32	base core triple crack; corroborated: same hash is completion component Q3580		all_names.json
 6c7628d0	bestcompletiontime	likely			143	int64	base core triple crack; sibling of challengecompletedbits		all_names.json
 28c2ae44	bestscore	likely			143	bool/int32/u32	pair crack core x game		all_names.json
 8a04ad88	besttime	likely			120	int32/int64	pair crack core x core		all_names.json
 e5cfc0c8	biggestcaught	likely			36	float	pair crack core x game		all_names.json
 051410db	biggestcaughtid	likely			1	u32	found-name x word crack (noisy run)		all_names.json
+09198816	brokefourthwall	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 53f5b035	buffs	inferred			12	int32	label from the game's stats screens		
 d47646d8	bullseyes	confirmed			42	int32	in-game text label 'Bullseyes' (psviethoa/gta6-text-en raw_american.tsv) glued		round2/stats_core
 91f9a755	busted	named			1	int32			
+52e54a72	cabinetswithtopscore	confirmed			1	int32	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 69eea188	caloriesconsumed	likely			1	int32	base stem x word crack		all_names.json
 eff35cf2	carjackings	named			3	u32			
 647a7788	cashwon	likely			47	u32	pair crack core x core; race family		all_names.json
@@ -25,7 +28,12 @@ eff35cf2	carjackings	named			3	u32
 3a59f353	challengecompletedbits	likely			143	u8	base core2 pair crack		all_names.json
 a1a4b648	challengescompleted	confirmed			10	bool/int32	pair crack core x core; same hash is qualifier 3341		all_names.json
 10b73976	challengesunlocked	likely			14	u32	pair crack core x core		all_names.json
+7b383fb1	chronoscollected	confirmed			1	int32	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 362e5b2f	completed	named			5	bool			
+27b68360	completeinonelifenooptionaltuc	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+abaacd47	completepastusingonlypistol	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+35818f7b	completestagedespitekillingalldoes	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+1f82b353	completestagewith100percentaccuracy	confirmed			3	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 f4950d43	completewithin20minutes	confirmed			1	bool	grammar from in-game challenge label 'Complete In Under 20 Minutes' (7.9e3 candidates)		round2/stats_core
 6a3259ea	completewithoutfailingpuzzle	confirmed			1	bool	in-game text label 'Complete Without Failing a Puzzle' glued (stop-word dropped)		round2/stats_core
 9164bfef	completionstate	likely			439	u8	pair crack core x game		all_names.json
@@ -33,6 +41,7 @@ f4950d43	completewithin20minutes	confirmed			1	bool	grammar from in-game challen
 2be39f79	cosmetics	named			5	u8			
 1a10279d	coursecompleted	likely			5	bool	pair crack core x game		all_names.json
 8278f5c3	cratesdiscovered	likely			1	int32	pair crack core x core		all_names.json
+1e0053aa	creditseen	confirmed			33	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 29bf0dee	currentlevel	likely			8	int32	asm512 names.tsv [cracked] 'CurrentLevel'		all_names.json
 48757301	damagedealt	likely			93	float	pair crack core x game		all_names.json
 1f53c8ef	damagereceived	likely			91	float	pair crack core x game		all_names.json
@@ -41,6 +50,7 @@ c17af4b3	deaths	named			123	int32/u32
 b10e5aad	destroyedvehiclesrepaired	confirmed			1	int32	screenshot Screenshot 2026-11-24 135010.png: 'DESTROYED VEHICLES REPAIRED'		screens
 257db572	diedinmission	likely			1	int32	base core triple crack		all_names.json
 03b84cfa	discoverablesfound	likely			1	u32	base stem x word crack		all_names.json
+0f4a0603	discoveredmapregion	confirmed		Region visited	52	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 f917e217	dismembered	named			4	int32			
 d27ac355	dist	named			390	float			
 2315af12	distdriving	confirmed			27	float	pair crack core x core; vehicle-type family		all_names.json
@@ -50,7 +60,9 @@ d27ac355	dist	named			390	float
 86022ec8	driveduration	likely			644	int64	pair crack core x core		all_names.json
 a628b460	droneracesfound	likely			1	u8	pair crack core x core		all_names.json
 ed95c41d	droneracesroutescompleted	likely			1	int32	base core2 pair crack; same hash is qualifier 3218		all_names.json
+ccede0ac	earngradebusingonlyrifle	confirmed			3	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 9bf9d562	endseen	likely			1	bool	pair crack core x game		all_names.json
+b47f2eae	entereddoortobeyond	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 60d17e5d	evadedwantedlevel	likely			21	int32	base stem x word crack; pairs with reachedwantedlevel		all_names.json
 89230bdc	exitedvehicles	likely			1	int32	pair crack core x game		all_names.json
 aaac6cc5	exploded	named			4	int32			
@@ -69,6 +81,7 @@ ea5d9ff6	fastestspeed	likely			720	float	pair crack core x game		all_names.json
 1d053f1f	firstpersoncamtimems	confirmed			1	int64	RDR2 stat base FIRST_PERSON_CAM_TIME + 'ms' (grammar over 748 RDR2 base names x unit suffixes, 2.2e5 candidates)		round2/stats_core
 1235c045	firstplacereached	likely			6	u32	3-word label-vocabulary search (noisy run); coherent race phrase		round2/stats_core
 66593d26	found	named			417	bool			
+81ec0283	fullchallengecompleted	confirmed			3	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 0583da02	furthestkill	likely			93	float	pair crack core x game		all_names.json
 52927b07	gamescompleted	likely			6	int32	pair crack core x game		all_names.json
 7d58eafe	gameslost	likely			3	int32	pair crack core x game		all_names.json
@@ -104,6 +117,8 @@ b06021eb	holdups	named			3	u32
 2a038a8b	hotwired	likely			1	u32	GTA V natives token 'hotwired'; single-word pass		all_names.json
 2e2b4701	huntinganimalssold	likely			246	u32	base core triple crack; corroborated by uniquehuntinganimalssold (B344)		all_names.json
 f11e63c6	huntingcashcollected	likely			246	int64	base core triple crack; sibling of huntinganimalssold		all_names.json
+84bc7e6c	huntingmostsoldanimalspecies	confirmed			1	u32	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+a49f352b	huntingsetscompleted	confirmed		Target decks completed	2	u32	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 993c7b64	incapacitations	confirmed			141	int32	screenshot Screenshot 2026-11-24 135156.png: 'CIVILIANS INCAPACITATED'; screenshot Screenshot 2026-11-24 135201.png: 'WEAPON INCAPACITATIONS'; screenshot Scree…		screens
 9752184e	kills	named			1080	int32			
 b72095e7	killsknockoutsorincapacitations	confirmed			53	int32	small grammar (4.1e3 candidates, chance ~6e-5) after killsorknockouts; values are >= killsorknockouts in every row		round2/stats_core
@@ -136,6 +151,7 @@ a34c03a5	longesttimeinwantedlevel	likely			21	int64	wantedlevel-anchored triple 
 c53cd33b	looted	named			8	int32			
 3d76f5fa	manualsaved	likely			1	int32	pair crack core x game		all_names.json
 a5efe1c5	maxairtime	likely			397	int64	pair crack core x core		all_names.json
+a74bee3d	meditatedatspot	confirmed		Meditation spot completed	18	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 8366e723	meleecounters	likely			3	int32	pair crack core x game		all_names.json
 dc68e96e	minorityreport	likely			1	u32	RDR2 stat base STAT_BASE_ID_MINORITY_REPORT glued		round2/stats_core
 c55381f8	misses	named			3	int32			
@@ -152,6 +168,8 @@ b2b08393	moneyownednowstash	likely			2	int64	found-name x word crack; moneyowned
 526c347a	mostspinsinonejump	confirmed			1	int32	GTA V stat MOST_SPINS_IN_ONE_JUMP (mpstatssetup.xml) glued; pair with mostflipsinonejump		round2/stats_core
 8c7af024	nearmisses	likely			1	int32	single-word pass (english/GTA vocabulary)		all_names.json
 0d80c549	notebookpagediscovered	confirmed			11	bool	grammar from in-game label 'Notebook Pages Discovered' (singular per-item form)		round2/stats_core
+57e18f3a	numarcadegametypescompleted	confirmed		Video games completed	1	u8	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
+40af8eca	numarcadegametypesstarted	confirmed		Video games played	1	u8	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 b6cff7dd	numbercrashes	confirmed			9	u32	pair crack core x core; vehicle-type family		all_names.json
 845acae3	numcollected	likely			5	u32	pair crack core x core		all_names.json
 2c89e9c5	numcompleted	likely			21	int32	pair crack core x core		all_names.json
@@ -163,6 +181,7 @@ ad7c68e4	numitemsimpounded	confirmed			3	u32	grammar from in-game label 'Impound
 46a44d9d	numitemsrecovered	likely			3	u32	direct test of a small item/loss grammar		round2/stats_core
 bc5bfe69	numleveldowns	confirmed			8	int32	screenshot Screenshot 2026-11-24 135334.png: 'TIMES WEIGHT LOST'		screens
 6a2101ee	numlevelups	confirmed			8	int32	screenshot Screenshot 2026-11-24 135334.png: 'STRENGTH LEVELED UP'; screenshot Screenshot 2026-11-24 135334.png: 'CARDIO LEVELED UP'; screenshot Screenshot 202…		screens
+61f97681	nummessagesinabottlefound	confirmed			1	u8	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 a10a1181	nummods	likely			414	int32/u32	tarekmania dictionary (GTA V 'numMods'); single-word pass		all_names.json
 1b53d367	numnegativetemperamentevents	confirmed			3	u32	in-game stat label 'Negative Temperament Events' + 'num' (label-variant pass over UI text table 0898)		round2/stats_core
 2bd4360b	numownedpurchased	likely			90	u8	base core2 pair crack		all_names.json
@@ -206,6 +225,7 @@ c535bad5	racescompleted	confirmed			47	u32	pair crack core x core; race family		
 793dfa4a	racesplayed	confirmed			47	u32	pair crack core x core; race family		all_names.json
 2984a514	raceswon	confirmed			50	u32	pair crack core x core; race family		all_names.json
 e118b47e	rank	named			8	int32			
+8b6a3776	reachdatavaultandreturntoslums	confirmed			1	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 f0be0038	reachedwantedlevel	likely			21	int32	base stem x word crack; pairs with evadedwantedlevel		all_names.json
 dbf11358	recentscore	likely			42	int32	pair crack core x game		all_names.json
 8939ab04	recognitionlost	likely			5	int32	pair crack core x game		all_names.json
@@ -226,6 +246,7 @@ f70a8f87	routescompleted	likely			14	u8	pair crack core x game		all_names.json
 2946182e	screenwidth	confirmed			1	u32	tarekmania dictionary / rage-tools-vi meta 'ScreenWidth'		all_names.json
 f7ad66c4	secretscompleted	likely			1	u32	base stem x word crack		all_names.json
 62f052c0	selfdamagereceived	likely			3	float	found-name x word crack (noisy run); sibling of damagereceived		all_names.json
+7d03fcf4	shadowcreaturesighting	confirmed		Shadow creature sighting witnessed	20	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 a740f858	shootingrangebronzemedals	confirmed			23	u32	anchor x word crack; medal family with silver/gold		all_names.json
 44e36b1d	shootingrangechallengesunlocked	likely			1	u32	base core2 pair crack		all_names.json
 b39d03a1	shootingrangecoursesunlocked	likely			3	u32	shootingrange x word pair crack		all_names.json
@@ -244,7 +265,9 @@ be779349	spendvehicles	likely			322	int64	pair crack core x core		all_names.json
 3e05e88b	spendweaponmods	likely			90	int64	base core triple crack (noisy run); exact weapon counterpart of spendvehiclemods		all_names.json
 a7f4ef5e	spendweapons	likely			90	int64	pair crack core x core		all_names.json
 5f3b331d	stagecompleted	likely			3	bool	pair crack core x game		all_names.json
+42c73302	stagecompletewithhighestgrade	confirmed			3	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 0ecb9857	stagescompleted	likely			1	int32	pair crack core x game		all_names.json
+561cf308	stagescompletedwithhighestgrade	confirmed			1	int32	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 d7a1767d	started	named			5	bool			
 18a68431	stolen	named			332	int32			
 a6528e58	stolendestroyed	likely			323	int32	pair crack core x core		all_names.json
@@ -261,6 +284,7 @@ bc49b00d	stuntsattempted	confirmed			5	u32	pair crack core x game; stunts family
 5ed90554	successfulhits	likely			55	int32	pair crack core x game		all_names.json
 d358a521	suicides	named			3	int32			
 403de8e8	survivedfreefalls	confirmed			1	int32	RDR2 stat base STAT_BASE_ID_SURVIVED_FREEFALLS glued		round2/stats_core
+fcc85334	tablecompleted	confirmed			17	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 e562f0fa	taskscompleted	likely			2	int32	pair crack core x core		all_names.json
 d971ee40	thirdpersoncamtimems	confirmed			1	int64	RDR2 stat base THIRD_PERSON_CAM_TIME + 'ms'		round2/stats_core
 f72929bf	throws	named			3	int32			
@@ -279,6 +303,7 @@ d0a17c70	timescancelled	likely			42	u32	pair crack core x game		all_names.json
 86c74bd6	timescheated	likely			1	int32	pair crack core x core		all_names.json
 6fb7dc51	timescompleted	likely			42	u32	pair crack core x core		all_names.json
 8f831c79	timesentered	likely			45	int32	pair crack core x game		all_names.json
+9859ee21	timespentinslow	confirmed			1	int64	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 50cc08d9	timesreloaded	likely			1	u32	base stem x word crack		all_names.json
 42528a8e	timesscored	likely			3	u32	base stem x word crack		all_names.json
 89ed7597	timetraveling	likely			322	int64	screenshot Screenshot 2026-11-24 135407.png: 'TIME DRIVEN'; screenshot Screenshot 2026-11-24 135419.png: 'TIME FLOWN'		screens
@@ -315,64 +340,40 @@ b8c33c74	vehiclesincapacitated	likely			1	int32	pair crack core x game		all_name
 aca35019	weaponaccuracy	likely			3	float	asm512/rage-tools-vi/tarekmania 'WeaponAccuracy'		all_names.json
 7023075a	weaponswitches	likely			1	u32	pair crack core x game		all_names.json
 8c509200	windowsbroken	confirmed			1	int32	RDR2 stat base STAT_BASE_ID_WINDOWS_BROKEN glued		round2/stats_core
+95e6fabe	zonecompleted	confirmed			7	bool	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 02076db6					2	int32			
-09198816					1	bool			
 09544ec5					1	int32			
 0b275ac6					1	float			
 0e3a164e				Gang operation item taken	176	bool			
-0f4a0603				Region visited	52	bool			
 1558568c					1	int64			
-1e0053aa					33	bool			
-1f82b353					3	bool			
 2395b4b5				Owned at some point	322	u32			
-27b68360					1	bool			
 29dd3497				Greatest height above the ground	130	float			
 2f267fd9				Most spent in one shop visit	7	int64			
 2fd044fc					3	u32			
-35818f7b					1	bool			
 39bd984e				Kills by a fall	3	u32			
-40af8eca				Video games played	1	u8			
-42c73302					3	bool			
 487f1411					1	int32			
 4a9631c8					1	int32			
-52e54a72					1	int32			
 53ccc733					2	int32			
-561cf308					1	int32			
-57e18f3a				Video games completed	1	u8			
 583ca5b2					1	int32			
 5bf45fbe					1	int64			
 5e3a0c18					1	int32			
 6112a557				Gang operation item (name id)	176	u32			
 61dddef7					1	int64			
-61f97681					1	u8			
 68ea5b9f					7	bool			
 6d8621f6					3	u32			
 6e19e974					1	u32			
 73cb6c05					1	int32			
 7772c949					2	u32			
-7b383fb1					1	int32			
-7b4b28be					1	int64			
-7d03fcf4				Shadow creature sighting witnessed	20	bool			
-81ec0283					3	bool			
 846c4e99					1	int32			
-84bc7e6c					1	u32			
 85209c63				Robbery locations fully hit	23	u32			
 87217f52				Crimes reported	153	int32			
-8b6a3776					1	bool			
 8c2fc9fc				Fish caught with lure	6	int32			
 933144c4					3	int32			
-95e6fabe					7	bool			
-9859ee21					1	int64			
-a49f352b				Target decks completed	2	u32			
 a53d61fe				Drive-by shooting time	2	int64			
-a74bee3d				Meditation spot completed	18	bool			
 ab0e57f4					1	int64			
-abaacd47					1	bool			
 b081d810					3	int32			
-b47f2eae					1	bool			
 baf4b822				Items bought at shops	7	u32			
 cc1794f6				Wanted level evaded	7	u32			
-ccede0ac					3	bool			
 cd0f9ad5					1	u32			
 d00e0ce4					3	u32			
 d5a6fb7a				Money spent at shops	7	int64			
@@ -384,4 +385,3 @@ ed878848					1	float
 ed945a73					1	int32			
 f9493ff6					1	int64			
 fc9aa40d					1	int32			
-fcc85334					17	bool			

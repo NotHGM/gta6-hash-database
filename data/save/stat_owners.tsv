@@ -70,6 +70,7 @@ b5c5cbea	clb_video	likely	Cooties				owner prefix crack: strand prefix x suffix 
 a3bc7019	collehunttut	confirmed	Veteran Hunted				GTA VI archive item list		round2/stats_core
 9a55e5d9	com_add_rival	confirmed					ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36, path component of 'anim/cinematic/anim/com_add_rival' and 'anim/cinematic/animscene/com_add_rival…		round10/sweep2
 ce6ef82c	com_cbo_cbint	confirmed	Boobie Time				GTA VI archive items (com_cbo_cbintau)		round2/stats_core
+88230f98	com_cubn_intr	confirmed		Mission (not identified)			someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 4f235ee9	com_deal_intr	confirmed	Tyrone				GTA VI archive items (com_deal_intrau)		round2/stats_core
 11609837	com_dlr_cook	confirmed	Spin on This				GTA VI archive items (com_dlr_cookau)		round2/stats_core
 04914e8d	com_dlr_miss	confirmed	Here, Kitty Kitty				GTA VI archive items (com_dlr_missau)		round2/stats_core
@@ -160,6 +161,7 @@ db75c0b2	dinogolf	likely					pair crack core x game		all_names.json
 1fc6d6c0	downtown	named							
 085bcaec	draperisland	confirmed					direct place-name test (drone courses 'Draper Island Terminal', 'Draper Refinery East/West')		round2/stats_core
 7031448e	dunk	named							
+7fc09fac	frontcriminalbarbershopdrugs	confirmed		Gang operation: barbershop front			someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 fb08eb6e	frontcriminalcigarimport	likely					same grammar run; site from ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 lines 'frontcigarimport', 'fro_criminal_cigar_import', 'psp_front_ciga…		round10/sweep2
 ca5c31e9	frontcriminalexoticanimals	likely					same grammar run; site from ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 lines 'frontexoticanimals', 'psp_fronts_criminalexoticanimals', 'fro_e…		round10/sweep2
 aac2bafb	frontcriminalgasstationmeth	likely					same grammar run; site from ahmed605/GTA6-StringsDatabase ArchiveItems.txt @4f5063688a36 lines 'frontgasstationmeth', 'fro_gasme_gasstationmeth', 'psp_front_ga…		round10/sweep2
@@ -233,8 +235,6 @@ a305bf01	withpartner	likely					pair crack core x game		all_names.json
 99b6b6dc	withpartnerfreeroam	confirmed					screenshot Screenshot 2026-11-24 134959.png: 'TIME PLAYED TOGETHER'		screens
 0907ba2d	yasmani	confirmed					GTABase/Bloxodes Strangers & Freaks list (character Yasmani); direct name test		round2/stats_core
 16bd7fc3				Mission (not identified)					
-7fc09fac				Gang operation: barbershop front					
-88230f98				Mission (not identified)					
 b01fe699				Mission (not identified)					
 e6902700				Gang operation (not identified)					
 e8c384c1				Mission (not identified)					
