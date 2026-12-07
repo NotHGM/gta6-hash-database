@@ -238,6 +238,7 @@ hash	names	sources
 0009c9e4	v_res_cctv	tarekmania
 0009d505	n08_w01_009_hd.#dr	game-files
 0009f637	n12_w14_88	ahmed605,game-files
+000a0f1d	slotid_vmod_picador_base_bumper_r	game-files
 000a1021	n20_w04_011_slod_children3.#bdr	game-files
 000a23e9	s08_w16_003_slod_children0.#bdr	game-files
 000a2599	n19_w03_9	ahmed605,game-files
@@ -529,6 +530,7 @@ hash	names	sources
 0014db31	n08_e01_028_hd	ahmed605,durtyfree,game-files
 0014dcbb	DLC_MP_X17_F_SPECIAL_9_0	tarekmania
 0014dff1	n07_w18_72.#bn	game-files
+0014e145	vehiclemod_cmn_stwheel_lr_12	game-files
 0014f159	ds_02_7	ahmed605,game-files
 0014f457	VGO2_LIV_0	tarekmania
 0014f496	s13_w07_placement_instances_med_hd_3	game-files
@@ -591,6 +593,7 @@ hash	names	sources
 001727f7	nb_13b_build_010_b_swimmingpool.#dr	game-files
 001729c8	ap_rail_metroa_metbox_01	ahmed605,durtyfree,game-files
 00172b64	ambient@scenarios@creatures@land@mammal@fox@drink@react_look@exit	ahmed605,durtyfree,game-files
+00173458	vehiclemod_tulip2_exhaust_mu_15	game-files
 00173590	prop_am_utilitypole_02d_batch_slod	ahmed605,durtyfree,game-files
 0017366e	tr_wky_cable_tr_wky_occl_spline01_11.#dr	viceviewervi
 00174abd	n03_e01_002_slod_children3.#bdr	game-files
@@ -626,6 +629,7 @@ hash	names	sources
 00181356	dn_27b_instances_med_2	ahmed605
 00181ae2	INSULT_PED_FAT_CONV14_PART2	tarekmania
 00181c1c	n17_w03_005_hd	ahmed605,durtyfree,game-files
+00182c52	vehiclemod_esskey_fuel_tank_allbk_01	game-files
 001838cb	prop_am_napkin_paper_ck_01a	ahmed605,durtyfree,game-files
 0018454e	AG_SUR_GEAR_ALL_COLLECTED2_05	gta6-text-lang
 001860c2	phone/app_weather/controls/app_weather_forecast_panel	ahmed605,game-files,viceviewervi
@@ -673,6 +677,7 @@ hash	names	sources
 001a5de7	TINTPALETTE	tarekmania
 001a5fa7	nb_lel_02_instances_med_hd_6	ahmed605
 001a6142	DLC_MP_VAL2_M_PHEAD_0_8	tarekmania
+001a61f6	VEH_NAME_55	save-garage
 001a70f1	prop_am_sign_tw7_05_vacationhboats_01a.#ft	game-files
 001a7166	CWanted__Tunables__WantedLevel:	tarekmania
 001a7704	navmesh[198][358]	ahmed605,game-files
@@ -992,6 +997,7 @@ hash	names	sources
 0025b7ae	tMP_TAG_PASSIVE_MODE	tarekmania
 0025cd5c	m25_2_prop_m52_art_dove_01c	tarekmania
 0025dea7	buccaneer_exhaust_mu_18	ahmed605,durtyfree,game-files
+0025e64a	vehiclemod_toros_roof_scoop_histr_13	game-files
 0025ed0d	n20_w03_014_slod_children.#dd	ahmed605
 0025fc12	cin@rob_death_mcs1_discover_robber_p2_pr1a1_t01_x1-5	ahmed605,game-files
 00260b8f	sb_17_sb_build3_jt_lightmap_01.#dr	game-files
@@ -1059,6 +1065,7 @@ hash	names	sources
 0028a3b6	s14_w13_012_slod_children0	ahmed605
 0028aa14	n08_e05_018_hd.#dr	game-files
 0028b542	n11_w10_019_lod	durtyfree
+0028befd	vehiclemod_nimbe_rear_extras_scootbk_01	game-files
 0028ce5c	cin@csc_eco_whale_int_p1_0f0a1_t03_x1-6	ahmed605,game-files
 0028d4f3	tw10_rail_track_01d.#dr	game-files
 0028db86	n05_e05_18	ahmed605,game-files
@@ -1344,6 +1351,7 @@ hash	names	sources
 0033ad21	Prefab_Am_Bridge_01b_LOD | prefab_am_bridge_01b_lod	ahmed605,durtyfree,game-files
 0033aef6	prop_am_rail_points_01a.#ft	game-files
 0033b066	packer_dmg_tool_box_l_02_mid	ahmed605,game-files
+0033b143	vehiclemod_sentinelclassic2_bumf_offr_04a	game-files
 0033b341	helmetbaseball_mr1_000_regular_ws00_full+hi	game-files
 0033bced	tr_psb_01_watergatea_01_dtl	ahmed605,durtyfree,game-files
 0033be9d	w_smg_adb_01_receiver_01_hi.#ft	game-files
@@ -1395,6 +1403,7 @@ hash	names	sources
 00356837	ma_mar03_cab1b_ma_mar_03_ec	ahmed605,durtyfree,game-files
 003572a5	s12_w16_038_hd	ahmed605,durtyfree,game-files
 0035759d	xEDC31475	tarekmania
+00357d07	vehiclemod_rim_industrial_011	game-files
 003586f6	nb_45b_am_e_water_scum_algae_gen_a_90_cln	ahmed605,durtyfree,game-files
 00358911	mIF	tarekmania
 00359e32	n05_w15_002_lod	durtyfree
@@ -1934,6 +1943,7 @@ hash	names	sources
 004ac6f1	story000_8015	ahmed605
 004acbf9	n06_e05_39	ahmed605,game-files
 004ad0c5	MicrophoneSettingsReference	tarekmania
+004ad7c3	vehiclemod_futo_diffuser_histr_24	game-files
 004adce8	n06_e05_021_hd	ahmed605,durtyfree,game-files
 004ae01e	w_smg_bzi_01_pgrip_01_mid	ahmed605,game-files
 004ae215	s15_w06_14.#bn	game-files
@@ -2701,6 +2711,7 @@ hash	names	sources
 0065d72b	x7D479AAB	tarekmania
 0065f590	FBI1_AZAD	tarekmania
 0065f60b	PBJE_AHAB	tarekmania
+00661426	slotid_vmod_mambagt_base_exhaust	game-files
 00661e36	n03_e07_001_slod_children0.#bdr	game-files
 0066256a	DeepWaterModDepth	lynxnathan,tarekmania
 006628eb	lo_pen_01_82.#bn	game-files
@@ -2746,6 +2757,7 @@ hash	names	sources
 0067a8ed	dn03b_clb_1_gfa_bar_artwork_02.#dr	game-files
 0067ac40	weaponType	tarekmania
 0067b905	story000_1918	ahmed605
+0067bc45	vehiclemod_cmn_stwheel_mu_07	game-files
 0067c9f2	n07_w10_011_slod_children1.#bdr	game-files
 0067d6c6	int_grg_2_residential_decals.#dr	game-files
 0067e0d7	_SET_VEHICLE_ROOF_LIVERY	tarekmania
@@ -3093,6 +3105,7 @@ hash	names	sources
 007517c2	ma_mar_05_grain_silo.#dr	game-files
 00751d25	n06_w10_placement_instances_long_hd_7	game-files
 0075295b	s05_w15_16	ahmed605,game-files
+00752fe6	vehiclemod_bison3800_bullbar_offr_01c	game-files
 0075385c	s03_e02_11.#bn	game-files
 007544b6	tw4_14_4	ahmed605,game-files
 007546eb	navmesh[177][325]	ahmed605,game-files
@@ -3149,6 +3162,7 @@ hash	names	sources
 0077015e	ambient@scenarios@stand@weedwacker@ground@male_a@average@idles@idle_lo	ahmed605,durtyfree,game-files
 00771f7e	ScanningCondition	openrage
 0077260a	fh_shl06_str_2_set_3_partition_01.#dr	game-files
+007745ce	slotid_vmod_cheetah2_base_exhaust	game-files
 00775f17	requiredmissions	save-garage
 007765ed	CHATC_AHAB	tarekmania
 00776ee2	EXP_TAG_STICKYBOMB	durtyfree,tarekmania
@@ -3247,6 +3261,7 @@ hash	names	sources
 007b0763	s09_w01_003_slod_children3	game-files
 007b0a35	mybrothertaughtme_1	tarekmania
 007b0a43	n08_w13_017_hd.#dr	game-files
+007b0d05	basketball_kellycounty	save-garage
 007b0e40	sb1_cable_twist_21	ahmed605,durtyfree,game-files
 007b1001	SP_REPLAY_VIDEO_SCORE_	tarekmania
 007b16dd	s10_w06_004_hd.#dr	game-files
@@ -3290,6 +3305,7 @@ hash	names	sources
 007bfc55	n13_w13_25_waterveg.#dr	game-files
 007c011c	s04_w05_032_hd.#dr	game-files
 007c0486	lo_rtrk_04_instances_15	ahmed605
+007c32fa	slotid_vmod_woodland_base_exhaust	game-files
 007c36a8	Connection	tarekmania
 007c3985	n11_w14_59	ahmed605,game-files
 007c3aa3	tr_mari_05_pipes_02	ahmed605,durtyfree,game-files
@@ -3666,6 +3682,7 @@ hash	names	sources
 008955fe	DLC_MP_FIXER_F_PHEAD_1_5	tarekmania
 008959f4	story000_14861	ahmed605
 00895c54	blitz	tarekmania
+00896490	vehiclemod_bobcatxl_dmg_mod_bonnet_001	game-files
 00896dd6	ex_p_mp_door_apart_doorbrown01	tarekmania
 00897030	garment_s01_basebottomssports_fr1_005_008	save-garage
 00897513	ma_sps_01_instances_med_20	ahmed605
@@ -3818,6 +3835,7 @@ hash	names	sources
 008ee72a	ambient@scenarios@lite@stand@joh@makeitrain@near@female_a@average@idles@idle_med	ahmed605,durtyfree,game-files
 008ef1af	WEED_BFAC	tarekmania
 008ef27d	garment_s01_brasports_fr1_006_007	save-garage
+008ef6c3	vehiclemod_rim_street_029	game-files
 008ef762	n16_w03_009_slod_children2	game-files
 008f3492	n03_w04_placement_instances_long_hd_3	game-files
 008f44f3	n02_w01_055_hd.#dr	game-files
@@ -4026,6 +4044,7 @@ hash	names	sources
 0097b905	cin@clb_deal_mcs2_meet_dealer_p1_t04	ahmed605,durtyfree,game-files
 0097c4ec	x0AE73D8DF3A762B2	tarekmania
 0097c961	nb_01d_1_geo_carehome02_wall.#dr	game-files
+0097d018	vehiclemod_vamos_induction_hrmu_blower_05a	game-files
 0097e17a	core_8710	ahmed605
 0097eb42	prefab_am_roof_snipespot_04b	ahmed605,durtyfree,game-files
 0097ec32	gameplay@locomotion@male_type@personality@gymbro@agitated@back_away@stance_neutral	ahmed605,durtyfree,game-files
@@ -4199,6 +4218,7 @@ hash	names	sources
 009db1e7	DLC_MP_X22_M_PRIGHT_WRIST_2_11	tarekmania
 009db614	k6d	tarekmania
 009dbd4f	prefab_am_sign_exitonly1_d1_01a	ahmed605,durtyfree,game-files
+009dccdc	VEH_LAST_NAME_41	save-garage
 009dd15d	SP_F_LOWR_9_9	tarekmania
 009de476	n07_w06_placement_instances_med_28	game-files
 009df029	int_trl_5_gfa_bespoke_h16	ahmed605
@@ -4331,6 +4351,7 @@ hash	names	sources
 00a29199	ss_66_slod_children	ahmed605
 00a2a123	clothing_color_variant_2211	save-garage
 00a2a6d6	n14_w13_002_slod_children0	game-files
+00a2b720	vehiclemod_vectre_roof_att_histr_mnt_04	game-files
 00a2ba20	tw2_11_hse_1_gfa_bespoke3	ahmed605
 00a2d0b4	RelativeAngleLeft	asm512
 00a2d808	CTaskNMDrunk	tarekmania
@@ -4380,6 +4401,7 @@ hash	names	sources
 00a46ed1	attachmentslotdata	viceviewervi
 00a47868	n11_w12_006_slod_children2.#bdr	game-files
 00a4872e	n09_w13_040_hd	ahmed605,durtyfree,game-files
+00a4af59	vehiclemod_sandkingxt_bumr_offr_09	game-files
 00a4b1bd	s07_w08_5.#bn	game-files
 00a4b542	gameplay@vehicles@military@in_seat@mini_tank@default@front_left@normal@shuffles@to_front_right	ahmed605,durtyfree,game-files
 00a4b7d1	ambient@scenarios@stand@dance@latin@low@female_a@average@react_look@active_look	ahmed605,durtyfree,game-files
@@ -4470,6 +4492,7 @@ hash	names	sources
 00a7efcf	garment_s01_shoessneakers_fr1_057_008	save-garage
 00a7f3f5	n11_w13_placement_instances_med_50	game-files
 00a7f6c0	dn28_off1b_main_area_details_02b2	ahmed605,durtyfree,game-files
+00a8011b	vehiclemod_emerus_roof_att_histr_mnt_07	game-files
 00a8016e	male_pos_c_trans_p1_weed_to_p1_ashtray	tarekmania
 00a809ed	ds_07b_base_front_railing_13.#dr	game-files
 00a80e9e	MEFL_AMAE	tarekmania
@@ -5131,6 +5154,7 @@ hash	names	sources
 00c24dd0	story000_6630	ahmed605
 00c25125	Alles | alles	tarekmania
 00c25305	nb_lel_02b_50	ahmed605,game-files
+00c2568b	slotid_vmod_cavalcade3_base_diffuser	game-files
 00c26a5e	tMARKER_NUM_9	tarekmania
 00c2710f	nm_09_instances_0	ahmed605
 00c274b4	n09_w17_51	ahmed605,game-files
@@ -5911,6 +5935,7 @@ hash	names	sources
 00e129ab	n03_e02_35	ahmed605,game-files
 00e12fd5	grasspivotpositiontables	viceviewervi
 00e136a1	prop_am_shelves_floating_01b_batchlod	ahmed605,durtyfree,game-files
+00e14518	vehiclemod_devanity_dmg_mod_bumper_r_002	game-files
 00e1456c	DLC_MP_SMUG_F_BERD_7_8	tarekmania
 00e146fc	n08_w17_24	ahmed605,game-files
 00e15a74	int_con_1_gfa_s37	ahmed605
@@ -6634,6 +6659,7 @@ hash	names	sources
 00fd83a8	csb_isldj_00_dual	tarekmania
 00fd9316	char_bipedbounds_female_tshirtcrewneck_fr1_035_slim_cc_un_short_full.#ft	game-files
 00fd94b1	lo_slv_01_guildeline_22	ahmed605,durtyfree,game-files
+00fd99bf	unlock_racing_gellhorn_raceyway	save-garage
 00fdd96b	nb_16_instances_long_hd_2	ahmed605
 00fddae4	DLC_MP_LOW_M_PHEAD_1_3	tarekmania
 00fde492	s05_e06_029_hd	ahmed605,durtyfree,game-files
@@ -7257,6 +7283,7 @@ hash	names	sources
 0114ad39	dn_34_fi06.#dr	game-files
 0114b379	IEND	tarekmania
 0114c445	levels/americas/interiors/instanced/int_plg_interiors.rpf	viceviewervi
+0114c5a8	slotid_vmod_devanity_base_intakes	game-files
 0114d263	prefab_am_fence_security_01	ahmed605,durtyfree,game-files
 0114e03e	n03_w18_036_hd.#dr	game-files
 0114e6b2	n10_w13_22_waterveg.#dr	game-files
@@ -7291,6 +7318,7 @@ hash	names	sources
 01165b24	L6rE	tarekmania
 01165cd0	s11_w09_placement_instances_med_hd_2	game-files
 01166164	POSITION | Position | position	asm512,lynxnathan,tarekmania,viceviewervi
+01167181	vehiclemod_sentinelclassic2_diffuser_histr_23	game-files
 01167dd1	xBB77E9CD	tarekmania
 01167e14	tw2_21_building_01_details	ahmed605,durtyfree,game-files
 01167ec7	ListContextEditSeparator	tarekmania
@@ -7371,6 +7399,7 @@ hash	names	sources
 01196c2e	navmesh[239][247]	ahmed605,game-files
 0119735d	prop_barrachneon	tarekmania
 011980b1	firetruk2_mid	ahmed605,game-files
+01198fa1	vehiclemod_buffalo_diffuser_histr_22	game-files
 0119a2f3	garment_s01_bootslogger_mr1_000_007	save-garage
 0119a545	SP_F_EYES_2_3	tarekmania
 0119a5ec	ma_cfm02_hse_1_gfa_b_room_ma_cfm021b0_lp.#dr	game-files
@@ -7384,6 +7413,7 @@ hash	names	sources
 0119e854	prop_am_candy_disp_01b_batchlod	ahmed605,durtyfree,game-files
 0119e892	gameplay@ai_combat@cop_m@shortarm@cover@high_left@injured@stance_lw@enter@idle_trans@from_lw@rh_1h	ahmed605,durtyfree,game-files,viceviewervi
 0119ed76	gameplay@locomotion@male_generic@drunk@standing@happy@low_drunk@idle@stance_left@var	ahmed605,durtyfree,game-files
+0119f7dd	vehiclemod_rim_street_027	game-files
 011a0730	terrain_low_poly_collisions_64	ahmed605
 011a0a88	gameplay@creatures@air@mammal@bat@land@dead	ahmed605,durtyfree,game-files,viceviewervi
 011a0b89	lo_rtrk_04_instances_9	ahmed605
@@ -7785,6 +7815,7 @@ hash	names	sources
 0129870f	tw3_04_water_slod2	ahmed605,durtyfree,game-files
 01298eb8	ky_46_building_08_dtl	ahmed605,durtyfree,game-files
 0129937b	n08_e01_placement_instances_med_14	game-files
+0129aafa	slotid_vmod_vectre_base_towing	game-files
 0129c39b	scr_gr_bunk_drill_spark	tarekmania
 0129c4c8	n01_w16_002_slod_children0.#bdr	game-files
 0129d31f	navmesh[292][182]	ahmed605,game-files
@@ -7915,6 +7946,7 @@ hash	names	sources
 012ede34	glassSize	lynxnathan,tarekmania
 012ef8a3	fThrustFallOff	lynxnathan,tarekmania
 012eff29	SearchTextRadio	tarekmania
+012f0284	vehiclemod_alvinov1_mudguard_r_allbk_04	game-files
 012f03e7	s12_w13_003_slod_children3	ahmed605
 012f2b3b	s03_w15_010_slod_children1.#bdr	game-files
 012f36ee	NETWORK_HAS_SC_MEMBERSHIP_INFO	tarekmania
@@ -8027,6 +8059,7 @@ hash	names	sources
 0132d8cd	leadout_pap_3_rcm_beverly	tarekmania
 0132e75c	tw10_02b_3.#bn	game-files
 0132eb03	drivethru_nb_lel01_sg101853	game-files,save-garage,viceviewervi
+0132ffe0	vehiclemod_sandking_4dr_tb_acc_offr_12	game-files
 01331c4b	n11_w06_018_hd.#dr	game-files
 01333160	ambient@scenarios@stand@eat@handheldfood@sandwich@female_a@average@idles@idle_lo	ahmed605,durtyfree,game-files
 01333e81	ma_ssf_01_bbd_slod_children	ahmed605
@@ -8037,6 +8070,7 @@ hash	names	sources
 01335fc0	s04_w15_32.#bn	game-files
 01336c6a	s08_w13_004_slod_children1	game-files
 01336c73	ss15_lok1b_stairwell_2_geo	ahmed605,durtyfree,game-files
+0133810a	vehiclemod_buccaneer_dmg_mod_bumper_f_002	game-files
 0133830b	gameplay@vehicles@bicycle@in_seat@bmx@default@front@normal@idle_variations@moving@stand@cruise@right_stance	durtyfree,game-files
 01338471	garment_s01_brabikini_fr1_016_001	save-garage
 0133868e	nm36_gas_1_gf_gs_mdnlc_01	ahmed605,durtyfree,game-files
@@ -8165,6 +8199,7 @@ hash	names	sources
 0137cd76	NET_GAMESERVER_BASKET_IS_ACTIVE	tarekmania
 0137d602	int_con_3_gfa_bespoke_a41	ahmed605
 0137ebb2	UPGRADE_BUNKER	tarekmania
+0137ecc3	vehiclemod_bobcatxl_roof_att_offr_sml_11	game-files
 0137f19a	int_toi_1_gfa_bespoke_d7	ahmed605,game-files
 0137f27c	nb_47_plot06_wall_details.#dr	game-files
 0137fa40	gameplay@grapple@unarmed@chr_lucia@front_beatdown_pt3@loco_attacker	ahmed605,durtyfree,game-files
@@ -8327,6 +8362,7 @@ hash	names	sources
 013d6538	DLC_MP_VWD_F_PLEFT_WRIST_2_0	tarekmania
 013d6e82	clothing_style_1566	save-garage
 013d9c9f	gameplay@vehicles@car@exit@van@default@front_right@npc_anger@door@stand	ahmed605,durtyfree,game-files
+013da802	vehiclemod_dominator_intakes_mu_02b	game-files
 013db406	nb43_whs_1_gfb_wh_utllx_01	ahmed605,durtyfree,game-files
 013dba29	n17_w01_015_slod_children3	game-files
 013dbf6b	exp_grd_grenade_lod	tarekmania
@@ -8467,6 +8503,7 @@ hash	names	sources
 0142392a	JumpLandSoundInterior	tarekmania
 01424382	prop_am_ceilinglight_02a	ahmed605,durtyfree,game-files,viceviewervi
 01424be8	Normalmap4	tarekmania
+01425095	slotid_vmod_schutzen_base_livery	game-files
 01425395	Qqs	tarekmania
 0142597f	cmn_lights_truckbed_spotlight_02a.#ft	game-files
 01425d9f	idle_turn_left_very_fast	tarekmania
@@ -8629,6 +8666,7 @@ hash	names	sources
 01490d84	vk_02_ground_02_coastal_wall	ahmed605,durtyfree,game-files
 01491517	s13_w06_8.#bn	game-files
 0149179f	cin@bil_motel_int_p1_pr1_t04-36	ahmed605,game-files
+014924a8	vehiclemod_double_sprocket_allbk_09	game-files
 01493c4d	rancher_dmg_mod_bumper_r_002_hi	ahmed605,game-files
 01493ea2	sea_tr_gameshapes/sea_city_01_cship_med_int3_misc_gameshapes	ahmed605
 01494945	tw7_04_whs_1_gfa_wh_susp_detail	ahmed605,durtyfree,game-files
@@ -9300,6 +9338,7 @@ hash	names	sources
 016295c0	n06_w03_23.#bn	game-files
 0162a4d4	CMGMAndCondition	asm512
 0162b41b	n09_w05_placement_instances_long_hd_7	game-files
+0162b78f	vehiclemod_rim_highend_009	game-files
 0162bd2f	ap_02g_instances_med_8	ahmed605
 0162bdf1	REBU2_AAAA	tarekmania
 0162df8a	double_exhaust_allbk_03.#ft	game-files
@@ -9332,8 +9371,10 @@ hash	names	sources
 0163f39e	TRV3_CKAI	tarekmania
 0163f430	s08_w16_003_hd	ahmed605,durtyfree,game-files
 0163f588	mint_widget_inv_m_gilet	ahmed605,durtyfree,game-files
+01640667	vehiclemod_cmn_aerial_offr_04	game-files
 01640b06	am_veh_propsets	ahmed605,viceviewervi
 0164183f	prop_am_coctel_cinco_de_blotto_box_01a.#ft	game-files
+01641a35	vehiclemod_sultan_splitter_histr_21	game-files
 01641fe6	props/furniture/am_ornaments_metadata	ahmed605
 01642bd2	fCurrentPixelsBlendBandLocation	tarekmania
 01643459	hi@dn_32c_2.#bn	game-files
@@ -9462,6 +9503,7 @@ hash	names	sources
 0168e001	Unexpectedly	tarekmania
 0168ede8	windor_lm1	tarekmania
 0168f010	veg_hedge_f_10m_02.#ft	game-files
+01691d74	vehiclemod_stallion_spoiler_mu_01	game-files
 01692be5	FPMT_AMAA	tarekmania
 01692d0c	dn_33b_building_fakeint_04	ahmed605,durtyfree,game-files
 01694b6a	RootMotionPosition	tarekmania
@@ -9544,6 +9586,7 @@ hash	names	sources
 016cd005	SpeedForMinBrace	asm512
 016cdfc5	FNFL_AMAG	tarekmania
 016d0a2e	sb_40_stowerbase_hd_shell.#dr	game-files
+016d229f	unlock_arcade_bang_for_your_buck_unlocked	save-garage
 016d2aa8	ss_40_trailer_01_burnt_slod.#dr	game-files
 016d3c3a	n01_w15_43	ahmed605,game-files
 016d3fbd	n17_w11_58.#bn	game-files
@@ -10098,6 +10141,7 @@ hash	names	sources
 0181b356	gameplay@combat@generic@normal@stand@thrown_projectile@aim@lf_rh_throw_fullbody@item_lightweight@walk	ahmed605,durtyfree,game-files
 0181c295	nb_17_water_slod4.#dr	game-files
 0181cbc1	n03_w05_placement_instances_med_67	game-files
+0181d2b5	vehiclemod_dorado_skidplate_offr_10	game-files
 0181d8f9	prop_am_bin_04e_batch_slod	ahmed605,durtyfree,game-files
 0181db48	m24_1_prop_m24_1_carrier_docklight_01	tarekmania
 0181dcaf	sit_idle_06_joint	tarekmania
@@ -10199,6 +10243,7 @@ hash	names	sources
 018587fe	DLC_MP_BUSI_F_JBIB5_1	tarekmania
 01858fb8	n13_e02_9.#bn	game-files
 018591b0	prefab_am_sculpture_more_01_lod.#dr	game-files
+01859948	slotid_vmod_sugoi_base_spoiler	game-files
 01859a94	lo_pen_occl_strm_0	ahmed605
 0185a4b0	s04_w03_30.#bn	game-files
 0185ae94	DLC_MP_IE_M_LEGS_1_1	tarekmania
@@ -10344,6 +10389,7 @@ hash	names	sources
 018b370f	FactionID	asm512,openrage,save-garage
 018b3b2e	drill_right_idle_door	tarekmania
 018b430d	n04_w05_043_hd	ahmed605,durtyfree,game-files
+018b4449	vehiclemod_reclaimerclassic_roof_att_offr_xsml_11	game-files
 018b45d6	tw4_01b_0.#bn	game-files
 018b502f	Prop_Am_Sofa_BK04_01a | prop_am_sofa_bk04_01a	ahmed605,durtyfree,game-files,viceviewervi
 018b57eb	b_cr_nt_27	viceviewervi
@@ -10848,6 +10894,7 @@ hash	names	sources
 019db7a1	s05_w07_005_slod_children0	game-files
 019dbb5f	convo_trevor_mybrother_5	tarekmania
 019dd1d2	veg_pot_bucket_flwr_01	ahmed605,durtyfree,game-files
+019dd241	vehiclemod_walton_exhaust_offr_12	game-files
 019dd305	story000_11067	ahmed605
 019dd843	Deceleration	lynxnathan,tarekmania
 019ddd48	CTaskMoveAroundCoverPoints	tarekmania
@@ -11100,6 +11147,7 @@ hash	names	sources
 01a765bb	x697FC008	tarekmania
 01a76cb1	s12_w06_placement_instances_med_25	game-files
 01a76edb	DLC_MP_XMAS3_F_JBIB_1_12	tarekmania
+01a77080	vehiclemod_lowline_diffuser_histr_24	game-files
 01a77eb8	POLICE_PURSUIT_DRIVEN_DRUNK	tarekmania
 01a79130	tw10_04_stp1b_ceiling_tiles	ahmed605,durtyfree,game-files
 01a7a3a9	crm_dog_maltese_m_00_fur_head_badgroom_00_head	ahmed605
@@ -11693,6 +11741,7 @@ hash	names	sources
 01bd5742	ky_24_ec_lostplanememorial.#dr	game-files
 01bd593c	tw7_17_am_e_water_scum_algae_gen_thick_c_lod_cln	ahmed605,durtyfree,game-files
 01bd6137	head_fr1_asi_013_m_eyes_full+hi	game-files
+01bd66fa	vehiclemod_avarus_fuel_tank_chopbk_03	game-files
 01bd7951	n01_e02_placement_instances_med_25	game-files
 01bd88bc	BodyRaw	asm512,openrage
 01bd9260	followerCount	openrage
@@ -11786,6 +11835,7 @@ hash	names	sources
 01c15ca2	s04_w15_010_hd.#dr	game-files
 01c164e8	n18_w06_013_slod_children2	game-files
 01c17b80	dlc_h4_se_safe_codes_room_music	tarekmania
+01c186b8	vehiclemod_penumbra_roof_att_histr_mnt_06	game-files
 01c18ad4	s14_w04_29.#bn	game-files
 01c19760	s16_w11_058_hd.#dr	game-files
 01c1ad2a	s02_w08_059_hd.#dr	game-files
@@ -11906,6 +11956,7 @@ hash	names	sources
 01c63e63	s09_w12_003_slod_children.#dd	ahmed605
 01c6520e	lo_int1_03_1	ahmed605,game-files
 01c6540c	n05_w16_035_hd.#dr	game-files
+01c6550b	vehiclemod_vstr_splitter_histr_03	game-files
 01c6588e	story000_11276	ahmed605
 01c65e1f	n01_w07_011_slod_children2	game-files
 01c675fb	property_bil_penthouse	save-garage
@@ -11933,6 +11984,7 @@ hash	names	sources
 01c72d1a	sea_city_01_instances_med_0	ahmed605
 01c73a13	tr_wky_02_instances_med_18	ahmed605
 01c74280	garment_s01_shadescateye_fr1_003_003_066	save-garage
+01c743eb	vehiclemod_vitello_spoiler_histr_16	game-files
 01c75fe1	n04_w20_012_slod_children.#dd	ahmed605
 01c76126	bus2_dmg_dmg_window_quarter_lf.#ft	game-files
 01c77173	n08_w05_16_waterveg	ahmed605,durtyfree,game-files
@@ -12001,6 +12053,7 @@ hash	names	sources
 01c9a378	n03_w06_009_slod	durtyfree
 01c9a5f8	rebel_tb_acc_offr_01_light_spot_mnt_x2.#ft	game-files
 01c9ab75	ld_girl_a_song_a_p2	tarekmania
+01c9b547	vehiclemod_asterope2_roof_att_retro_sml_08	game-files
 01c9bc58	FH3A_AYAA	tarekmania
 01c9e4a8	dn26_rfa_1_rtb_cd_utlhx_02.#dr	game-files
 01c9e698	ScenarioChainNodeIndexTextBox	tarekmania
@@ -12391,6 +12444,7 @@ hash	names	sources
 01d83872	ACTIVATE_FRONTEND_MENU	tarekmania
 01d846b1	n07_w12_011_hd	ahmed605,durtyfree,game-files
 01d84bb2	n13_w11_39	ahmed605,game-files
+01d84f61	slotid_vmod_meritlx_base_bumper_r	game-files
 01d84fc9	hasOffroadLink	tarekmania
 01d85ec9	cin@ant_intro_int_p5_t02-5	ahmed605,game-files
 01d87e8f	vi_03_0.#bn	game-files
@@ -12736,6 +12790,7 @@ hash	names	sources
 01e589e4	n07_w19_044_hd.#dr	game-files
 01e58bff	vk_01_road_2layer_e2_extended_lod	durtyfree
 01e59801	s12_w11_009_slod_children1	game-files
+01e5a264	vehiclemod_lectro_mudguard_f_sprtbk_05	game-files
 01e5b37e	tw7_05_slod_children4.#bdr	game-files
 01e5c124	n17_w10_064_hd.#dr	game-files
 01e5ca5b	n18_w02_004_slod_children2	game-files
@@ -12952,6 +13007,7 @@ hash	names	sources
 01eda571	s09_w13_008_lod	durtyfree
 01eda845	rage__fwuiMapTileSetConstructionData	asm512
 01eda8e2	sum_yacht_refproxy	tarekmania
+01edac61	vehiclemod_slamvan_bumper_r_00	game-files
 01edb206	s03_w05_12.#bn	game-files
 01edbddb	prop_am_fence_metal_res_09c.#ft	game-files
 01edcefa	cine@leadout@mtl_check@int	durtyfree,game-files
@@ -13214,6 +13270,7 @@ hash	names	sources
 01f7ec2e	chavosxs_exhaust_l_histr_19_hi	ahmed605,game-files
 01f7f0c2	tw10_07_instances_med_lod_0	ahmed605
 01f7f8c8	ColorTemperature	openrage
+01f7fcd4	vehiclemod_riata_skidplate_offr_01	game-files
 01f80681	FAM3_CWAA	tarekmania
 01f80905	nb_24_seawall_02_railing_01.#dr	game-files
 01f80c1e	tulip_platedirt_r_hi	ahmed605,game-files
@@ -13374,6 +13431,7 @@ hash	names	sources
 01fde686	Initialize	asm512,openrage,tarekmania
 01fde805	sb_52_building_detail.#dr	game-files
 01fdee87	prop_am_scrap_car_fender_01f	ahmed605,durtyfree,game-files
+01fdf1c8	vehiclemod_tulip_nplate_derby_01	game-files
 01fdf2b1	FCMF_DQAI	tarekmania
 01fdfc23	gta_v	tarekmania
 01fe03cd	s05_w15_018_hd.#dr	game-files
@@ -13695,6 +13753,7 @@ hash	names	sources
 020ab57a	TimeSpentInVehicle	lynxnathan,tarekmania
 020ac667	n10_w02_placement_instances_45	game-files
 020ac8e5	lo_rtrk_03_slod_a_children7.#bdr	game-files
+020aca68	vehiclemod_rim_offroad_010	game-files
 020ad10b	sp_prologue_debris	tarekmania
 020ad218	v_barbers_v_38_barberrm	tarekmania
 020adfd4	sb_52_instances_med_lod_6	ahmed605
@@ -14006,6 +14065,7 @@ hash	names	sources
 0217d043	reaction_terrible_var02_seat1	tarekmania
 0217d488	americasstory000/com_cbn_bnkgb	ahmed605
 0217d68a	velocitymaptex	tarekmania
+0217f709	slotid_vmod_vectre_base_exhaust	game-files
 0217fb8b	Avioneta	tarekmania
 02180731	ap_03_double_shed_08_dtl	ahmed605,durtyfree,game-files
 02181133	nb_nrb_01_infeed.#dr	game-files
@@ -14092,6 +14152,7 @@ hash	names	sources
 021ae76f	riata_mod_exhaustpipe_hi.#ft	game-files
 021b0414	sn_15_shop_01	ahmed605,durtyfree,game-files
 021b1d22	ent_ray_pro_tree_crash	tarekmania
+021b26a9	vehiclemod_dorado_bumr_offr_04	game-files
 021b2978	crm_cat_feral_m_00_fur_body_long_00_tail	ahmed605
 021b2d85	n09_w15_placement_instances_7	game-files
 021b2f60	gameplay@vehicles@car@exit@standard@default@rear_left@normal@special@drive_by@exterior@bwd	ahmed605,durtyfree,game-files
@@ -14427,6 +14488,7 @@ hash	names	sources
 022765ad	prop_am_door_shorefront_01a_r_batchlod.#dr	game-files
 022770f4	core_2002	ahmed605
 02277558	char_bipedbounds_male_pantswingsuit_mr1_000_regular_mw_long_full	ahmed605,durtyfree,game-files
+022777ac	vehiclemod_buffalo_spoiler_histr_18	game-files
 022779bf	JumpVault	asm512
 0227a10a	tw4_18_policestation_details.#dr	game-files
 0227a1d9	boardroom_listen_loop_m_d	tarekmania
@@ -14820,6 +14882,7 @@ hash	names	sources
 0236a0ca	prop_am_excon_photo_secrelm_01a	ahmed605,durtyfree,game-files
 0236af37	collision_headwear_hat_brimfull.#ft	game-files
 0236b2b2	po_01c_instances_long_2	ahmed605
+0236bf85	vehiclemod_schafters_diffuser_histr_01	game-files
 0236c31f	PM_SCR_CONTROLS	gta6-text-lang
 0236c90c	PathNodeLinkFlags22CheckBox	tarekmania
 0236ca06	core_4452	ahmed605
@@ -14933,6 +14996,7 @@ hash	names	sources
 023b369d	n03_w04_010_slod_children3	game-files
 023b37d7	gameplay@combat@generic@normal@stand@loco@normal@neutral@long_gun@1h_retention@rh@walk	ahmed605,durtyfree,game-files
 023b57df	minmaxheight/tile_24_32	game-files
+023b5b29	vehiclemod_phoenix_int_cage_histr_03	game-files
 023b64e2	cin@fbk_stry000_intro_raul_at_dock_t00-3	ahmed605,game-files
 023b8caa	DLC_MP_BUSI_M_JBIB3_4	tarekmania
 023bb7df	n01_w15_016_slod_children1.#bdr	game-files
@@ -15498,6 +15562,7 @@ hash	names	sources
 02508fe6	s01_w15_063_hd.#dr	game-files
 02509029	levels/americas/map/terrain/n05_e01_n08_e04/n06_e01	ahmed605,game-files
 025096a4	OwnsInfo	tarekmania
+0250a70b	vehiclemod_blista2_spoiler_histr_39	game-files
 0250a85e	ambient@scenarios@creatures@land@mammal@dog@medium@dog_eat_bowl@idle	ahmed605,durtyfree,game-files
 0250b2f4	n01_e07_058_hd	ahmed605,durtyfree,game-files
 0250b45f	nb_48_maintenance_02.#dr	game-files
@@ -15680,6 +15745,7 @@ hash	names	sources
 0256d022	ss_17_main_c.#dr	game-files
 0256ee91	objectBehindVictim	tarekmania
 0256f099	PROG_VEHICLES_UNIQUE_BLING_13	gta6-text-lang
+0256fba6	vehiclemod_manchez_fuel_tank_offrbk_01	game-files
 0256fe2e	ambient@scenarios@lean@counter@female_a@average@react_look@active_look@loop	ahmed605,durtyfree,game-files
 02570072	cin@bil_pent_mcs10_high_stop_p2m1_t02-13	ahmed605,game-files
 025701ba	n06_w17_0.#bn	game-files
@@ -15947,6 +16013,7 @@ hash	names	sources
 026133cd	localLoopEndTime	asm512
 026139dc	tanktopcasual_mr1_000_slim_un_cull_00+lo	game-files
 02615eb2	windsor2_bumr_offr_01_mid.#ft	game-files
+02616115	vehiclemod_walton_exhaust_offr_01	game-files
 02616948	CeilingLodLevel	openrage
 02618d5c	char_bipedbounds_male_jackets_regular_long_trench.#ft	game-files
 02619451	prop_am_fencetech_wood_12_3m	ahmed605,durtyfree,game-files
@@ -16453,6 +16520,7 @@ hash	names	sources
 0274173c	TargetingThreatModifier	lynxnathan,tarekmania
 02741f90	n17_w06_008_slod_children2.#bdr	game-files
 027428ae	ss_rail_metroa_track08_b_railing	ahmed605,durtyfree,game-files
+0274393a	vehiclemod_gauntlet5_bumf_offr_04a	game-files
 02743f20	IOM_ANY_BUTTON	asm512,lynxnathan,tarekmania
 02744428	int_bct_6_gfa_bespoke_k2	ahmed605
 0274452a	StartConditionId	asm512
@@ -17039,6 +17107,7 @@ hash	names	sources
 028c3d9b	crb_parrot_macawscarlet_m_00_scapulars_00	ahmed605,durtyfree,game-files
 028c3edd	D_D:0Pp_d	tarekmania
 028c428e	ambient@scenarios@characters@jason@itemuse@sit@armchair@lhandonarmrest@male_a@average@base@lod	ahmed605,durtyfree,game-files
+028c4cf6	vehiclemod_kamacho_exhaust_offr_08	game-files
 028c57b8	n15_w03_13	ahmed605,game-files
 028c6839	AP08_STR_3_GFA | ap08_str_3_gfa	ahmed605,game-files,viceviewervi
 028c6cd6	n04_w04_063_hd.#dr	game-files
@@ -17457,8 +17526,10 @@ hash	names	sources
 029ba0a1	DLC_MP_STUNT_F_LEGS_3_1	tarekmania
 029bae90	n04_w12_placement_instances_med_1	game-files
 029bbf82	MasterVersion	save-garage
+029bc201	vehiclemod_aphid_handlebars_offrbk_05	game-files
 029bc30e	n05_w08_046_hd	ahmed605,durtyfree,game-files
 029bd2e1	n10_w01_7	ahmed605,game-files
+029bdd06	vehiclemod_stallion_bumf_01	game-files
 029be2fb	REDR2_BSAA	tarekmania
 029be6bd	s02_w18_009_slod_children.#dd	ahmed605
 029bee43	varIndex	tarekmania
@@ -17918,6 +17989,7 @@ hash	names	sources
 02abc458	map/terrain/n01_w05_n04_w08/n03_w05	ahmed605
 02abcc12	s14_w01_16	ahmed605,game-files
 02abe7c3	crm_squirrel_grayeastern_m_00_fur_body_short_00_tail	game-files
+02abf0a8	vehiclemod_cmn_plaque_lr_short_02	game-files
 02abf98a	T1M1_HAAG	tarekmania
 02abff05	n09_w14_009_slod_children0	game-files
 02ac09ed	FBIS1_BQAW	tarekmania
@@ -18131,6 +18203,7 @@ hash	names	sources
 02b37bb4	li_dance_crowd_09_v2_female	tarekmania
 02b3915a	s10_w02_008_slod_children0.#bdr	game-files
 02b391f2	x606E4D3E3CCCF3EB	tarekmania
+02b3962c	vehiclemod_vamos_bumf_01	game-files
 02b39856	hc_cs_club_vip_guest_head_mr1_cau_000_m_eyes	ahmed605,durtyfree,game-files
 02b39b1c	s03_w01_17.#bn	game-files
 02b3b084	LodLevel:	tarekmania
@@ -18345,6 +18418,7 @@ hash	names	sources
 02bb9a94	ig_7_m_dinghy_f_sniping	tarekmania
 02bba6b3	ShadowComputeCoordinatesTransform	tarekmania
 02bbafc1	prop_fncwood_04a	tarekmania
+02bbb9ca	vehiclemod_manana_bumf_offr_04a	game-files
 02bbbdbb	sn_38_housesa_014.#dr	game-files
 02bbc506	n09_e04_034_hd	ahmed605,durtyfree,game-files
 02bbcca1	gameplay@vehicles@flyers@align@plane@seaplane@rear_right@normal@swim	ahmed605,durtyfree,game-files
@@ -18424,6 +18498,7 @@ hash	names	sources
 02bf31e2	DLC_MP_GR_F_TORSO_24_10	tarekmania
 02bf3c04	n18_w08_002_slod_children1.#bdr	game-files
 02bf40d5	s01_w02_035_hd	ahmed605,game-files
+02bf43da	slotid_vmod_coquette_base_bumper_f	game-files
 02bf44c9	w_lr_hauners_01_receiver_01_mid.#ft	game-files
 02bf5217	po01_ter_conc_r_sign_01	ahmed605,durtyfree,game-files
 02bf7ca7	sn_17_am_e_frozen_door_blocker_cln	ahmed605,durtyfree,game-files
@@ -19038,6 +19113,7 @@ hash	names	sources
 02d608f2	n07_e04_015_slod_children3.#bdr	game-files
 02d60f44	bogan_roof_att_histr_mnt_06	ahmed605,durtyfree,game-files
 02d6167a	prop_ex_random_g_tr	tarekmania
+02d61f2f	slotid_vmod_tulip_base_towing	game-files
 02d632d2	laying	tarekmania
 02d63988	MP_corona_heist_night	tarekmania
 02d63d3d	n14_w13_014_slod_children2	game-files
@@ -19121,6 +19197,7 @@ hash	names	sources
 02d94ad1	bil_pick_mcs3_law_apprehend_player_p1a4_t01	ahmed605
 02d94e39	szf	tarekmania
 02d95bda	DLC_MP_GR_M_JBIB_18_7	tarekmania
+02d967c2	vehiclemod_cmn_stwheel_lr_01	game-files
 02d97038	int_grg_11_gfa_bespoke_k2	ahmed605
 02d979d8	id_rail_track_05_b_lod	ahmed605,game-files
 02d98455	TorqueDuration	openrage
@@ -19269,6 +19346,7 @@ hash	names	sources
 02de6234	s05_e06_017_hd	ahmed605,durtyfree,game-files
 02de6b3c	x33B0B007	tarekmania
 02de6d18	s05_w09_007_slod_children0.#bdr	game-files
+02de6d2f	vehiclemod_sungrazer_dmg_mod_bumper_f_002	game-files
 02de7b76	Crate_Destroy_Remote	tarekmania
 02de87fd	CompAccsComboBox	tarekmania
 02de9e00	sb_31_slod_children1	game-files
@@ -19475,6 +19553,7 @@ hash	names	sources
 02e59fc9	SET_GAMEPLAY_HINT_FOV	tarekmania
 02e5a3ec	n09_w16_03_waterveg_slod_children.#dd	ahmed605
 02e5a636	T12:16:53Z	tarekmania
+02e5a792	vehiclemod_riata_tb_acc_offr_03	game-files
 02e5b65e	n11_w13_014_slod_children3.#bdr	game-files
 02e5b741	char_bipedbounds_female_jackets_regular_long.#ft	game-files
 02e5ba20	ss_rail_metroa_metbox_03	ahmed605,durtyfree,game-files
@@ -19597,6 +19676,7 @@ hash	names	sources
 02e9c56a	DLC_MP_SMUG_F_BERD_8_6	tarekmania
 02e9c60d	s07_w04_placement_instances_med_49	game-files
 02e9c7d5	TXM1_ANAA	tarekmania
+02e9cc08	slotid_vmod_greta_base_skirt_splitter	game-files
 02e9cc81	n09_w05_2	ahmed605,game-files
 02e9cf8f	gameplay@traversal@generic@jump@swim@normal@stand@feet_first@run@high	ahmed605,durtyfree,game-files,viceviewervi
 02e9e382	n19_w10_045_hd	ahmed605,durtyfree,game-files
@@ -19640,6 +19720,7 @@ hash	names	sources
 02eb7c9c	ma_sqr_road_bridge_05_metb_slod.#dr	game-files
 02eb82c4	des_prologue_door	tarekmania
 02eb978d	s11_w04_013_slod_children	ahmed605
+02eb9b56	vehiclemod_bison900_skidplate_offr_11	game-files
 02eb9d9f	s10_w04_12	ahmed605,game-files
 02eba226	prop_am_gym_treadmill_01a	ahmed605,durtyfree,game-files
 02ebaf93	n06_w10_13.#bn	game-files
@@ -19922,6 +20003,7 @@ hash	names	sources
 02f66c6a	missfbi2_driveby	tarekmania
 02f675f5	DLC_MP_BIKER_M_JBIB_3_1	tarekmania
 02f67754	s13_w17_033_hd.#dr	game-files
+02f67bc8	vehiclemod_double_exhaust_allbk_09	game-files
 02f68114	tw10_07	ahmed605,game-files,viceviewervi
 02f68709	rim_lowrider_039_hi.#dr	game-files
 02f689e9	core_11541	ahmed605
@@ -19967,6 +20049,7 @@ hash	names	sources
 02f81cb8	floating	tarekmania
 02f824f9	n03_w14_006_slod_children0	game-files
 02f8596e	FileTable	lynxnathan,tarekmania
+02f8679d	vehiclemod_gauntlet4_bumr_offr_01	game-files
 02f86838	devanity_roof_att_retro_med_06_hi	ahmed605,game-files
 02f86b7e	sb_48_am_e_picnicshelter_01_lod_cln	ahmed605,durtyfree,game-files
 02f8748a	n04_w20_056_hd	ahmed605,durtyfree,game-files
@@ -20008,6 +20091,7 @@ hash	names	sources
 02f9fc4e	lo_spl_05_gas_stationmec_dtl.#dr	game-files
 02fa000c	n04_w12_011_slod_children3.#bdr	game-files
 02fa0137	gameplay@locomotion@male_generic@normal@crouching@walk_slow@slope@shallow_up	ahmed605,durtyfree,game-files
+02fa02fa	vehiclemod_rim_lowrider_037	game-files
 02fa03e0	ma_ssf_03_instances_long_13	ahmed605
 02fa1034	lo_lkl_rail_bridgetruss_01b_dtl_2.#dr	game-files
 02fa2633	n05_w02_placement_instances_27	game-files
@@ -20102,6 +20186,7 @@ hash	names	sources
 02fd8558	DH2B_FKAA	tarekmania
 02fd8ca1	n12_w02_4	ahmed605,game-files
 02fd9090	s03_w07_003_slod_children.#dd	ahmed605
+02fd9d06	vehiclemod_penumbra_bumf_offr_04	game-files
 02fda287	lo_dhl_03_bbd_05b	ahmed605,durtyfree,game-files
 02fdbe86	id23d_arm1b_armoury_container.#dr	game-files
 02fddce4	xE5F6 | xe5f6	tarekmania
@@ -20518,6 +20603,7 @@ hash	names	sources
 030d7b13	ds_21_2.#bn	game-files
 030d7f9a	lo_rcy_01_24	ahmed605,game-files
 030d92d3	lo_rvr_04_water_fh_rvr_01c_019_slod_children.#dd	ahmed605
+030da968	slotid_vmod_dubsta_base_skirt_splitter	game-files
 030dad2e	ky_32_18	ahmed605,game-files
 030db4cc	ds_09_structure_2b0_04.#dr	game-files
 030db7c5	s06_w01_053_hd.#dr	game-files
@@ -20571,6 +20657,7 @@ hash	names	sources
 030ff3b0	int_shp_3	ahmed605,game-files
 030ff691	prop_am_door_com_18b_r_batchlod.#dr	game-files
 030ffdad	rim_uni_10_alloy_005_hi	ahmed605,game-files
+031000e6	vehiclemod_rim_lowrider_014	game-files
 031006c1	char_bipedbounds_male_shirtcasual_mr1_038_loose_c_oc_un_short_full	ahmed605,durtyfree,game-files
 03100a62	s05_e03_3	ahmed605,game-files
 0310463a	tw7_30_building_02_open	ahmed605,durtyfree,game-files
@@ -20712,6 +20799,7 @@ hash	names	sources
 0315868f	bison4_bumf_offr_10_mid	ahmed605,game-files
 0315908b	x7D8F26A1	tarekmania
 031590a9	id_fw_01_block_l01	ahmed605,game-files
+031591ed	vehiclemod_rim_lowrider_003	game-files
 03159f30	tw2_01_6.#bn	game-files
 0315a903	prefab_am_subs_frame_01c.#dr	game-files
 0315aa3b	DLC_MP_LTS_M_HAND_5_7	tarekmania
@@ -20785,6 +20873,7 @@ hash	names	sources
 0317ff8f	n02_w02_14.#bn	game-files
 0318027c	ambient@iteminteraction@generic@handswaps@med@cupped	ahmed605,durtyfree,game-files
 03180537	DLC_MP_SUM2_F_JBIB_14_1	tarekmania
+03180790	vehiclemod_yosemite1500_roof_att_offr_sml_05b	game-files
 03181cac	enter_michael	tarekmania
 03182797	int_grg_12_gfa_c4	ahmed605,game-files
 0318308a	s04_w10_0	ahmed605,game-files
@@ -20980,6 +21069,7 @@ hash	names	sources
 031fda55	ma_sqr_08_57	ahmed605,game-files
 031fe2db	GPUFlushTimeUpDown	tarekmania
 031fe65e	n13_w15_005_slod_children1	game-files
+03200121	vehiclemod_akane_spoiler_02	game-files
 03200135	ncolor:	tarekmania
 032001eb	FAM3_EQAB	tarekmania
 03200a42	MTHIF_RESERVED_24	asm512
@@ -21264,6 +21354,7 @@ hash	names	sources
 032aa56f	pr_dlc_biker_cash_warehouse_machinery_01	tarekmania
 032ab058	dn28_off1b_main_area_details_02e.#dr	game-files
 032ab493	tCPED_RESET_FLAG_CannotBeTargeted	tarekmania
+032abf7e	slotid_vmod_vitello_base_spoiler	game-files
 032ac3fa	ma_sps_06_slod_children0	game-files
 032ae327	CAIJob	openrage
 032afb46	s03_w13_010_slod_children0.#bdr	game-files
@@ -21290,6 +21381,7 @@ hash	names	sources
 032b9326	sum_mpapyacht_plug2	tarekmania
 032b945a	truckbeds_box_fridge_01.#ft	game-files
 032b98b8	prop_am_sign_rushwoodlogging_02a_batchlod	ahmed605,durtyfree,game-files
+032ba2b9	slotid_vmod_baller2_base_skirt_splitter	game-files
 032ba3cb	ss_55_car_dealer_c_structure01.#dr	game-files
 032ba43d	ds09_apt_1_override	ahmed605
 032bbe7f	Target_Hit_Head_Red	tarekmania
@@ -21361,6 +21453,7 @@ hash	names	sources
 032dfaf5	DLC_MP_BUSI_M_TEETH1_4	tarekmania
 032dfd4f	s16_w16_025_lod	durtyfree
 032dff40	s12_w10_046_hd.#dr	game-files
+032e03ed	vehiclemod_emperor_induction_hrmu_blower_04a	game-files
 032e0a5a	FMM_EAAC	tarekmania
 032e1164	nm_stripclub_dancer_1	openrage
 032e18ff	vi08_man1b_Basm_lounge_Furn_01_Cloth | vi08_man1b_basm_lounge_furn_01_cloth	ahmed605,durtyfree,game-files
@@ -21432,6 +21525,7 @@ hash	names	sources
 03309c33	CS_SteveHains	tarekmania
 03309df6	GOOD_4_U.awc | good_4_u.awc	ahmed605,gta6explorer
 03309e58	haircornrows_mr1_003_curly_l05_non_sb_n_full	ahmed605,durtyfree,game-files,viceviewervi
+0330a1e4	vehiclemod_sandkingxt_exhaust_offr_10	game-files
 0330a613	DistSquaredThresholdMovingToCrowdRoundPos	lynxnathan,tarekmania
 0330a633	bumpersNeedToCollideWithMap	lynxnathan,tarekmania
 0330b011	Zeros | zeros	openrage,tarekmania
@@ -21595,6 +21689,7 @@ hash	names	sources
 0336d75d	CcwQQ_G_	tarekmania
 0336da93	n02_w02_001_hd.#dr	game-files
 0336e3e2	int_pns_1_gfa_bespoke_b15	ahmed605
+0336e986	vehiclemod_furia_splitter_histr_15	game-files
 0336eba1	prop_am_cart_dock_02a_batchlod.#dr	game-files
 0336ef91	tw3_06_instances_0	ahmed605
 0336f6f1	head_fr1_cau_154_m_full+lo	game-files
@@ -21634,6 +21729,7 @@ hash	names	sources
 03380683	WCD_SMG_CLIP1	tarekmania
 03380dde	lo_fts_04_14.#bn	game-files
 03380f29	AG_PAG_CALENDAR_OCT20_02	gta6-text-lang
+03382c60	vehiclemod_willard_spoiler_02	game-files
 033830ac	vk_cable_vk_spline_27.#dr	game-files
 033839ca	spr_ss_47.#mt	ahmed605
 03383f57	NETWORK_MARK_TRANSITION_GAMER_AS_FULLY_JOINED	tarekmania
@@ -22071,6 +22167,7 @@ hash	names	sources
 034a2f42	n02_w07_88	ahmed605,game-files
 034a2f94	mint_widget_inv_f_pants_leather.#dr	game-files
 034a3083	n01_e07_005_slod_children1.#bdr	game-files
+034a32d6	slotid_vmod_asterope2_base_splitter	game-files
 034a496b	declasse500_lights_roof_offr_bar_med_mnt_x1	ahmed605,durtyfree,game-files
 034a4fc1	navmesh[194][222]	ahmed605,game-files
 034a51e6	bZbeb	tarekmania
@@ -22094,6 +22191,7 @@ hash	names	sources
 034b182f	FBI5A_NLAA	tarekmania
 034b1c28	s14_w07_001_slod_children	ahmed605
 034b240f	w_ammo_50cal_rifle_01_d01_hi.#ft	game-files
+034b2ac3	slotid_vmod_carbonrs_base_seats	game-files
 034b3b6b	credits_line_theme_title	viceviewervi
 034b4574	mint_am_terminus_point_01	ahmed605,durtyfree,game-files
 034b4964	ClipRateMax	asm512
@@ -22121,6 +22219,7 @@ hash	names	sources
 034c0558	clown_idle_0	tarekmania
 034c07bf	SHEX	tarekmania
 034c07e9	n01_w05_009_slod_children2.#bdr	game-files
+034c0a1b	vehiclemod_cmn_aerial_offr_01	game-files
 034c0f2e	gameplay@interaction_prop@throw@med_propane_tank@default@rh	ahmed605,durtyfree,game-files
 034c11a2	K1_jb	tarekmania
 034c1662	n09_w17_007_slod_children1	game-files
@@ -22289,6 +22388,7 @@ hash	names	sources
 03520607	tw2_06_instances_med_6	ahmed605
 0352114f	movie_prop	tarekmania
 035215b2	ky_33_am_e_trailer12_dtl_cln	ahmed605,durtyfree,game-files
+035222a2	vehiclemod_rim_muscle_020	game-files
 0352296b	cin@coa_ship_int_p2_t07-30	ahmed605,game-files
 03522de1	xC8BC6461E629BEAA	tarekmania
 035264a8	n05_w10_019_hd.#dr	game-files
@@ -22309,6 +22409,7 @@ hash	names	sources
 0352eb34	REBU2_BVAC	tarekmania
 0352f222	rumpo_int_rusty_heavy_overlay_hi.#ft	game-files
 0352fc91	n12_w06_63	ahmed605,game-files
+03530624	vehiclemod_bison3800_exhaust_offr_05	game-files
 0353131c	DLC_MP_X17_M_SPECIAL_1_22	tarekmania
 035317e3	prop_mp_ramp_03_tu	tarekmania
 035323a6	SystemManufacturer	tarekmania
@@ -22642,6 +22743,7 @@ hash	names	sources
 03604755	DLC_MP_VWD_F_JBIB_6_2	tarekmania
 03604a17	v_ilev_fa_warddoorr	tarekmania
 03604ef1	n13_w02_010_slod_children0.#bdr	game-files
+036054b4	VEH_NAME_9	save-garage
 03607ced	ANIML_BKAG	tarekmania
 03608636	ss_63_house_01_dtl.#dr	game-files
 0360a41f	s12_w02_039_hd	ahmed605,durtyfree,game-files
@@ -23093,6 +23195,7 @@ hash	names	sources
 03729b59	ds_24_house_03.#dr	game-files
 03729d1f	s13_w05_placement_instances_long_hd_0	game-files
 0372aa20	AViReplayInterface	tarekmania
+0372b36e	vehiclemod_vitello_roof_att_histr_mnt_01	game-files
 0372b474	cut_xm3_impact_dust	tarekmania
 0372b543	ma_sqr_cable_pylon_cable_mesh_507.#dr	game-files
 0372d3c1	navmesh[290][252]	ahmed605,game-files
@@ -23368,6 +23471,7 @@ hash	names	sources
 037d0181	tw2_06_building_20_det.#dr	game-files
 037d0304	s03_e06_014_slod_children0	game-files
 037d076f	cin@collehunt_mcs2_tutorial_outro_p1_t05-19	ahmed605,game-files,viceviewervi
+037d0c60	vehiclemod_jugular_roof_scoop_histr_01	game-files
 037d1adf	sungrazer_induction_hrmu_carb_01_x2.#ft	game-files
 037d2053	rock_group_coast_03d_batch_slod	ahmed605,durtyfree,game-files
 037d3048	m_exit_03_paleto_bay_ped_d	tarekmania
@@ -23383,6 +23487,7 @@ hash	names	sources
 037d8cd0	A_M_M_Skidrow_01_p	tarekmania
 037d948e	n04_e07_029_hd.#dr	game-files
 037d9882	n13_w08_49.#bn	game-files
+037d995a	vehiclemod_stallion_intakes_hrmu_vstack_x2_02	game-files
 037dad8e	v_24_lgb_mesh_sideboard_em	tarekmania
 037db4f9	Expressions	asm512,openrage,tarekmania
 037db6e8	s15_w18_0.#bn	game-files
@@ -23795,6 +23900,7 @@ hash	names	sources
 038cf466	vi_13_am_e_water_scum_algae_gen_thick_b_lod_cln.#dr	game-files
 038cfa96	exceeding	tarekmania
 038cfeb1	TW10_09_Motel_HD_09_Cloth | tw10_09_motel_hd_09_cloth	ahmed605,durtyfree,game-files
+038d0e92	vehiclemod_transgressor_intakes_hrmu_filter_06	game-files
 038d101d	lo_spl07_gas_1_gf_cd_1_shl.#dr	game-files
 038d2a05	s14_w15_003_lod	durtyfree
 038d2f5a	DLC_MP_SMUG_M_PHEAD_4_4	tarekmania
@@ -24804,6 +24910,7 @@ hash	names	sources
 03b2e83a	navmesh[163][295]	ahmed605,game-files
 03b2e987	VGFxTextAllocator	tarekmania
 03b2fc41	tw3_27_dustcollector_c.#dr	game-files
+03b2fd34	vehiclemod_walton_skidplate_offr_08	game-files
 03b315ff	mint_door_20b_m55_xx_b.#dr	game-files
 03b31e94	n13_w04_004_slod_children3	game-files
 03b34ae6	FF0F1021	tarekmania
@@ -26206,6 +26313,7 @@ hash	names	sources
 03e79347	s09_w11_014_slod_children3.#bdr	game-files
 03e793a1	w_sr_shrewsbury_01_receiver_01	ahmed605,durtyfree,game-files
 03e7ab60	IntensityFlickerMax	asm512,lynxnathan,tarekmania
+03e7afb3	slotid_vmod_dorado_base_towing	game-files
 03e7baf0	necklacebead_fr1_007_regular_ws04_full	ahmed605,durtyfree,game-files
 03e7c30c	s12_w16_41.#bn	game-files
 03e7c45e	DLC_MP_SUM_M_JBIB_6_5	tarekmania
@@ -26388,6 +26496,7 @@ hash	names	sources
 03ee479f	n05_w05_003_slod_children3.#bdr	game-files
 03ee4f6b	meritlx_bonnet_01_hi.#ft	game-files
 03ee538f	cin@mny_party_mcs2_elevator_idea_p2_t00-9	ahmed605,game-files
+03ee5853	vehiclemod_stallion_dmg_mod_bumper_f_002	game-files
 03ee59f7	reaction_great_var02_seat4_facial	tarekmania
 03ee639b	gameplay@locomotion@male_generic@cautious@stand@walk_slow@stance_r_w	ahmed605,durtyfree,game-files
 03ee7175	cin@clb_meet_ext_p2_pr1_t04-17	ahmed605,game-files
@@ -26413,6 +26522,7 @@ hash	names	sources
 03ef61d2	compounds/s4srecordingstudio/s4s_recording_studio_gang_member_9	openrage
 03ef6739	ActivationTime	openrage,viceviewervi
 03ef7188	s09_w07_103.#bn	game-files
+03ef80e8	vehiclemod_rim_street_038	game-files
 03ef84e7	veg_bush_birdofparadise_med_01.#mt	game-files
 03ef8b8d	n13_w03_placement_instances_med_34	game-files
 03ef8fb5	s01_w11_031_hd	ahmed605,durtyfree,game-files
@@ -26999,6 +27109,7 @@ hash	names	sources
 0405788b	Balancing	tarekmania
 04057a37	n07_w20_030_hd.#dr	game-files
 04058729	s08_w09_060_lod	durtyfree
+040588cb	garment_masksdust_fr1_000_002_001	save-garage
 04058f9a	n05_w10_23	ahmed605,game-files
 0405ce03	loadComponent	tarekmania
 0405d1cf	Prop_Am_Garden_Flag_01a | prop_am_garden_flag_01a	ahmed605,durtyfree,game-files
@@ -27081,6 +27192,7 @@ hash	names	sources
 0409b401	sb_08_instances_long_lod_2	ahmed605
 0409b4c7	n06_w04_placement_instances_med_7	game-files
 0409c2a3	x1C491717107431C7	tarekmania
+0409c72f	vehiclemod_phoenix_splitter_02	game-files
 0409cb9b	ds23_jwl_1_wkshp_decals	ahmed605,durtyfree,game-files
 0409cce3	BokehDepthBlurHalfRes	tarekmania
 0409d787	YOSEMITE3 | yosemite3	tarekmania
@@ -27352,6 +27464,7 @@ hash	names	sources
 04139e6f	oB4wtg	tarekmania
 0413a32f	w_ar_duke_01_pgrip_02_mid.#ft	game-files
 0413abdd	n03_w07_002_slod_children3	game-files
+0413bfe0	vehiclemod_windsor2_bumr_offr_01	game-files
 0413ce7d	DetailDensity2Sampler:	tarekmania
 0413e72c	BombCam01	tarekmania
 0413f15c	ma_ssf_05_dustyroad_02_d.#dr	game-files
@@ -27509,6 +27622,7 @@ hash	names	sources
 04196b99	lo_rvr_04_water_fh_rvr_1sa_006_slod_children.#dd	ahmed605
 041973a3	TOUR_CHAT	tarekmania
 0419928d	Falc	tarekmania
+04199a57	vehiclemod_tulip_dmg_mod_bumper_f_002	game-files
 04199d28	s17_w08_010_slod_children1	game-files
 0419a61d	tw2_20_pol1b_sallyportm_damage_01.#dr	game-files
 0419af1b	s11_w12_011_slod_children1.#bdr	game-files
@@ -27740,6 +27854,7 @@ hash	names	sources
 0422604e	ds_33_instances_med_2	ahmed605
 042260df	neon_lights_roof_offr_bar_xsml_mnt_x2_hi.#ft	game-files
 04227182	fMoveResZ	lynxnathan,tarekmania
+04227898	slotid_vmod_drafter_base_livery	game-files
 04227b8a	vk_01_building_03_ladderproxy_02	ahmed605,durtyfree,game-files
 04227e00	int_con_1_gfa_d43	ahmed605
 0422a165	tw5_02_water_slod_children	ahmed605
@@ -27825,6 +27940,7 @@ hash	names	sources
 04253e93	navmesh[162][212]	ahmed605,game-files
 04254544	s09_e01_041_hd	ahmed605,durtyfree,game-files
 04254555	ambient@scenarios@creatures@land@mammal@deer@drink@idle	ahmed605,durtyfree,game-files
+04254628	vehiclemod_rim_retro_021	game-files
 04255af4	KickbackOverrideTiming	lynxnathan,tarekmania
 04255ccc	vi_06_am_e_vi_building_01_cln.#dr	game-files
 04256859	prop_am_flag_rt_gellhorn_int_raceway_02a_batchlod.#dr	game-files
@@ -28019,6 +28135,7 @@ hash	names	sources
 042c2022	MaxBreathStateChangeExhaustedToIdleFromHigh	tarekmania
 042c20e1	s05_w05_14	ahmed605,game-files
 042c3c23	navmesh[252][222]	ahmed605,game-files
+042c4042	vehiclemod_elegy_diffuser_histr_04	game-files
 042c4054	pavement_nodes2846.#mt	ahmed605
 042c49ce	S_M_M_CIASec_01_p	tarekmania
 042c56f5	declasse500_spoiler_mu_18_hi	ahmed605,game-files
@@ -28370,6 +28487,7 @@ hash	names	sources
 043a210c	s12_w01_014_hd	ahmed605,durtyfree,game-files
 043a25a5	sMotionTaskData	lynxnathan,tarekmania
 043a2a30	mint_aircon_ceiling_02a_batchlod.#dr	game-files
+043a32cf	slotid_vmod_bison1800_base_lights_roof	game-files
 043a345a	tw5_12_ec_sculptedshrub_bunny.#dr	game-files
 043a34dd	IsGen9	tarekmania
 043a3733	SMALL_CRASH	tarekmania
@@ -28636,6 +28754,7 @@ hash	names	sources
 0443b4f4	Declasse500 | declasse500	ahmed605,durtyfree,game-files,viceviewervi
 0443b51e	anim/cinematic/anim/csc_trh_plane	ahmed605,game-files
 0443bd98	s11_w08_016_slod_children1	game-files
+0443c3fd	vehiclemod_cmn_stwheel_mu_08	game-files
 0443ca0d	core_14538	ahmed605
 0443cc90	tw2_16_str_slod	durtyfree
 0443d732	s07_w05_002_slod_children3.#bdr	game-files
@@ -28757,6 +28876,7 @@ hash	names	sources
 0447dfd4	CM_PROPON	tarekmania
 0447e9cb	int_grg_6_gfa_bespoke_d4	ahmed605,game-files
 0447eb62	tCPED_RESET_FLAG_VisemeAnimsBlocked	tarekmania
+0447f4a5	vehiclemod_rim_uni_00_classic_011	game-files
 0447f842	radius2:	tarekmania
 0447fa14	n15_e01_016_slod_children1	game-files
 0447fa18	gameplay@combat@generic@normal@stand@hip_1h_close@handgun@outro	ahmed605,durtyfree,game-files,viceviewervi
@@ -28838,6 +28958,7 @@ hash	names	sources
 044ad543	bison_roof_att_offr_sml_mnt_09_hi.#ft	game-files
 044ad559	DLC_MP_STUNT_F_PHEAD_6_9	tarekmania
 044ad8ce	tw7_08_fishhouse.#dr	game-files
+044ae6fc	slotid_vmod_bison_base_bumper_f	game-files
 044aeda9	s14_w10_014_slod_children	ahmed605
 044af684	pr_xm3_dlc_int_04_xm3_topoff_left_beepy_stuff_01	tarekmania
 044af83e	VEH_EXHAUST_16	durtyfree
@@ -29315,6 +29436,7 @@ hash	names	sources
 045bceaa	lo_spl_cable_lo_spl_occl_mesh_01_25.#dr	game-files
 045be210	sn_01c_23	ahmed605,game-files
 045bed26	s05_w09_s08_w12_lod_bvh	viceviewervi
+045bedf3	vehiclemod_dominator9_intakes_mu_03	game-files
 045bf5ee	gameplay@ai_combat@gang_m@smg_compact@cover@low_left@high_int@stance_lw@1m@oneshot_-60@rh_2h	ahmed605,durtyfree,game-files
 045bf771	navmesh[265][306]	ahmed605,game-files
 045c0cfb	n08_w16_18	ahmed605,game-files
@@ -29869,6 +29991,7 @@ hash	names	sources
 04709426	head_fr1_afr_054_m_eyes_full+lo	game-files
 047099f1	INPUT_PHOTO_MODE_DOF_DOWN_ONLY	durtyfree
 04709d69	ma_mar_01_west_gate_03	ahmed605,durtyfree,game-files
+0470a3ae	vehiclemod_arcturus_bumf_offr_04	game-files
 0470c7cb	vK7tD	tarekmania
 0470cec8	n12_e02_slod2_children.#dd	ahmed605
 0470d7bb	lo_lkl_03_8	ahmed605,game-files
@@ -30014,6 +30137,7 @@ hash	names	sources
 0476466d	DLC_MP_ARENA_M_LEGS_4_18	tarekmania
 04765925	TOW_IEAA	tarekmania
 04765ea6	DLC_MP_BUSINESS_M_HAT0_4	tarekmania
+04765f78	vehiclemod_italirsx_spoiler_histr_13	game-files
 0476607d	ky_35_instances_long_hd_0	ahmed605
 04766657	n09_w01_placement_instances_long_lod_11	game-files
 04766760	n04_w05_placement_instances_med_72	game-files
@@ -30143,6 +30267,7 @@ hash	names	sources
 047bdcef	lo_rtrk_03_metb_20a	ahmed605,durtyfree,game-files
 047be6fe	dn_32c_instances_long_0	ahmed605
 047bf791	n07_w09_placement_instances_med_39	game-files
+047bfe21	slotid_vmod_dorado_base_bumper_r	game-files
 047c0e6b	VCEventNetworkEntityDamage	tarekmania
 047c13c2	s08_w13_slod2_children	ahmed605
 047c29ae	hi@dn_32b_0	game-files
@@ -30680,11 +30805,13 @@ hash	names	sources
 0490d2c7	s08_e02_016_slod_children0	game-files
 0490d751	dn_17_structure_01_05_cloth.#dr	game-files
 0490deb3	color_objective	openrage
+0490f4f9	vehiclemod_bobcatxl_roof_att_offr_mnt_05	game-files
 0490f759	gameplay@locomotion@female_generic@drunk@standing_heels@generic@low_drunk@run_stop	ahmed605,durtyfree,game-files,viceviewervi
 0490fa61	IG_BallasOG	tarekmania
 0490fc75	BarConstraint:	tarekmania
 04911b36	GetCSID	tarekmania
 04911e44	cs_danny_shirtcasual_mr1_000_regular_h_oc_tu_short_full	ahmed605,durtyfree,game-files
+04912531	garment_masksnovelty_mr1_048_002_001	save-garage
 04912ae3	ToolbarNewButton_ButtonClick	tarekmania
 04912e2b	ma_sqr_03_instances_long_lod_16	ahmed605
 0491381a	AUfwBoxStreamerInterfaceNew	tarekmania
@@ -30777,6 +30904,7 @@ hash	names	sources
 04949b40	n08_e03_30	ahmed605,game-files
 04949ef8	FIN_2_SAVE_MICHAEL	tarekmania
 0494b780	ThrowProjectileClipSetId	lynxnathan,tarekmania
+0494bb05	vehiclemod_coquette_bumr_offr_02	game-files
 0494bb36	n01_w07_placement_instances_16	game-files
 0494bf3a	n03_w03_04_waterveg_slod_children	ahmed605
 0494c857	A_F_Y_Beach_01_p	tarekmania
@@ -30848,6 +30976,7 @@ hash	names	sources
 0497c5f4	StringList	openrage
 0497d2ec	fh_shl_01_gar2a_a_01_cloth.#dr	game-files
 0497d507	s01_w17_028_hd	ahmed605,durtyfree,game-files
+0497d96a	vehiclemod_vstr_splitter_histr_17	game-files
 0497e6a2	blista2_bumf_canards_l_histr_10	ahmed605,durtyfree,game-files
 0497e93c	additive_0	tarekmania
 04980277	cmn_lights_roof_boat_floodlight_04a	ahmed605,durtyfree,game-files
@@ -31357,6 +31486,7 @@ hash	names	sources
 04aa6c42	Harmony	tarekmania
 04aa72e5	GroupMemoryBarrierWithGroupSync	tarekmania
 04aa78b1	s06_w06_044_hd	ahmed605,durtyfree,game-files
+04aa7e54	vehiclemod_bison1800_bumf_offr_12	game-files
 04aa8ca5	n07_e05_011_slod_children	ahmed605
 04aaa8d9	prop_am_box_cardboard_21a.#ft	game-files
 04aadcf6	ec_container_drugtrip_endpath_03_slod_children0	game-files
@@ -31413,6 +31543,7 @@ hash	names	sources
 04ad0b5e	nb_23_instances_med_5	ahmed605
 04ad0dab	n12_w01_013_slod_children0	game-files
 04ad1cdb	int_hse_2_gfa_a5	ahmed605,game-files
+04ad2640	vehiclemod_rim_muscle_036	game-files
 04ad2ed7	sn34_hsp1b_rm_n_wg_lby_shl_nrstn_lp.#dr	game-files
 04ad2fc6	exp_air_vehicle	tarekmania
 04ad327b	int_con_1_gfa_na40	ahmed605
@@ -31927,6 +32058,7 @@ hash	names	sources
 04c02724	s07_e01_001_slod_children0	game-files
 04c028e4	DLC_MP_GR_F_PHEAD_4_4	tarekmania
 04c03efb	AVsnPartyEventEnterGame	tarekmania
+04c057f8	vehiclemod_mambagt_exhaust_04	game-files
 04c05db5	tulip2_dmg_window_lr_mid.#ft	game-files
 04c060d8	x2930C1AB	tarekmania
 04c06d44	navmesh[226][192]	ahmed605,game-files
@@ -32276,6 +32408,7 @@ hash	names	sources
 04ce3e06	n04_e05_012_slod_children3.#bdr	game-files
 04ce40c8	n11_w13_19.#bn	game-files
 04ce4a48	ky_32b_instances_long_hd_0	ahmed605
+04ce4cc9	vehiclemod_walton_bumr_offr_01	game-files
 04ce4d66	sb_01b_build4e_01_fountain.#dr	game-files
 04ce5149	label100	tarekmania
 04ce68ac	DOMINATOR | Dominator | dominator	ahmed605,durtyfree,game-files,tarekmania,viceviewervi
@@ -32594,6 +32727,7 @@ hash	names	sources
 04d97aa1	BoundCylinder	tarekmania
 04d98640	navmesh[257][322]	ahmed605,game-files
 04d98a89	_SET_ENABLE_SCUBA_GEAR_LIGHT	tarekmania
+04d9954c	vehiclemod_bison900_bumf_offr_04a	game-files
 04d9a7a1	navmesh[293][180]	ahmed605,game-files
 04d9aa3a	Snowmen_Colllectible_Sounds	tarekmania
 04d9bccf	s15_w05_057_lod	durtyfree
@@ -32957,6 +33091,7 @@ hash	names	sources
 04e85d97	MET1_ACAA	tarekmania
 04e86ebe	TREVOR1_TRAILER_PARK_MAIN_TRAILER_RADIO_02	tarekmania
 04e8757a	n04_w20_003_hd	ahmed605,durtyfree,game-files
+04e875ef	vehiclemod_blista2_roof_att_histr_mnt_08	game-files
 04e87cee	fh_shl_06_mines_slod_children1.#bdr	game-files
 04e87ecb	lo_slv_01_instances_med_hd_22	ahmed605
 04e88359	prop_am_aircon_s_07a_batch_slod.#dr	game-files
@@ -33095,6 +33230,7 @@ hash	names	sources
 04ee4cd5	INPUT_PREV_CAMERA	asm512,openrage
 04ee57b3	AGENCY_H_1_FOLLOW_ON_FOOT	tarekmania
 04ee58bf	STNodeTypeColor	tarekmania
+04ee5b9b	vehiclemod_buffalo6_towbar_offr_04	game-files
 04ee74a3	SC_COMMUNITY_EVENT_GET_EXTRA_DATA_INT	tarekmania
 04ee8470	int_hse_4_gfa_bth_1_Renovation | int_hse_4_gfa_bth_1_renovation	ahmed605,durtyfree,game-files
 04ee9702	n16_w05_051_hd	ahmed605,durtyfree,game-files
@@ -33352,6 +33488,7 @@ hash	names	sources
 04f845b4	CTaskVehicleCruiseBoat	tarekmania
 04f84850	DLC_MP_TUNER_F_BERD_1_3	tarekmania
 04f8488e	cin@air_train_mcs13_posing_p1_t01-2	ahmed605,game-files
+04f86b55	vehiclemod_vigero3_wheeliebar_mu_03	game-files
 04f86ec0	n11_w07_007_slod_children3	game-files
 04f87e04	paragon_bumf_offr_04a_mid	ahmed605,game-files
 04f8878c	FAMF_CMAA	tarekmania
@@ -33499,6 +33636,7 @@ hash	names	sources
 04fe0902	navmesh[203][317]	ahmed605,game-files
 04fe1d12	PAGE_DOWN	tarekmania
 04fe1de5	le_z_sb01_pillar_01_bw_scroll_01	ahmed605,durtyfree,game-files
+04fe24df	vehiclemod_sugoi_spoiler_histr_08	game-files
 04fe2bfb	DLC_MP_BIKER_F_SPECIAL_5_6	tarekmania
 04fe3f95	ma_mar_05_culverts_04.#dr	game-files
 04fe4273	garment_s01_lightssports_mr1_000_001	save-garage
@@ -33590,6 +33728,7 @@ hash	names	sources
 050229e7	ds_15_building_01_pipes01_dtl02	ahmed605,durtyfree,game-files
 05023f8f	HAS_PEDHEADSHOT_IMG_UPLOAD_FAILED	tarekmania
 05025ec6	cin@bil_confr_int_p1a1_t01-2	ahmed605,game-files
+05026c58	slotid_vmod_transgressor_base_bonnet	game-files
 05027004	AUD_CLOSE_DEEP_NARROW_SLOW	openrage
 05027794	LAYOUT_VAN_ROOSEVELT2	tarekmania
 050285c4	rO4g	tarekmania
@@ -33701,6 +33840,7 @@ hash	names	sources
 0506bc43	ds07_rfa_4_rta_ut_utlhx_01.#dr	game-files
 0506bcf8	n03_w06_placement_instances_26	game-files
 0506c229	s02_w12_77.#bn	game-files
+0506dd46	vehiclemod_mesa_skidplate_offr_04	game-files
 0506e6fe	DLC_MP_FIXER_M_LEGS_1_1	tarekmania
 0506eb5d	prefab_am_sign_apl_a3_01a.#dr	game-files
 0506edfb	b_pl_nt_05	viceviewervi
@@ -34195,6 +34335,7 @@ hash	names	sources
 051964ff	CVehicleModelInfo	tarekmania
 0519676c	id_08b_instances_long_hd_7	ahmed605
 05196aa6	n02_w06_43	ahmed605,game-files
+05197088	VEH_NAME_15	save-garage
 05197628	nm_01b_plaza_shops_cazzotto	ahmed605,durtyfree,game-files
 051976db	gameplay@locomotion@male_generic@normal@standing@step@100cm@a45	ahmed605,durtyfree,game-files
 05197939	n07_w17_placement_instances_long_6	game-files
@@ -34280,6 +34421,7 @@ hash	names	sources
 051be495	LOCATION_VICEPRINT_NAME	gta6-text-lang
 051bea54	prop_am_box_cardboard_bighouse_stack_01a_batchlod.#dr	game-files
 051beea0	SP_M_LOWR_5_10	tarekmania
+051bf35b	slotid_vmod_walton_base_skidplate	game-files
 051c0664	cover_bandito	ahmed605
 051c06ee	veg_bush_ivy_bo_lush_square_btm_01_batchlod	ahmed605,durtyfree,game-files
 051c0744	n05_e04_016_slod_children	ahmed605
@@ -34893,6 +35035,7 @@ hash	names	sources
 0531a6f2	s11_w09_048_hd	ahmed605,durtyfree,game-files
 0531b910	nm_30_theater_fakeint_01.#dr	game-files
 0531bd34	s14_w08_placement_instances_long_6	game-files
+0531c43b	slotid_vmod_jubilee_base_bumper_r	game-files
 0531cd47	n18_w09_40	ahmed605,game-files
 0531d157	s01_w05_placement_instances_med_36	game-files
 0531d53c	prop_am_com_drugs_meth_cellerica_01a	ahmed605,durtyfree,game-files
@@ -34957,6 +35100,7 @@ hash	names	sources
 05345ed3	navmesh[247][240]	ahmed605,game-files
 05346616	animscene_breakout_stance	ahmed605,durtyfree,game-files,viceviewervi
 053469ce	n08_w12_37.#bn	game-files
+05347245	vehiclemod_baller2_roof_att_retro_lrg_04	game-files
 053472ac	prop_am_pathlight_15a	ahmed605,durtyfree,game-files,viceviewervi
 05347b12	iz_m23_2_dlc_int_casinobase_storage_room	tarekmania
 0534880c	_PropertyGrid	tarekmania
@@ -35440,6 +35584,7 @@ hash	names	sources
 0546788c	ped_a_pour_multi_drunk_male_bottle	tarekmania
 054678a1	n01_e04_048_hd.#dr	game-files
 054684c4	nb_lel_04_instances_med_lod_0	ahmed605
+0546853a	vehiclemod_buffalo6_roof_att_histr_16	game-files
 05468cc5	core_9017	ahmed605
 05468dbe	n14_e01_007_slod_children.#dd	ahmed605
 054694cb	s14_w05_placement_instances_med_14	game-files
@@ -35637,6 +35782,7 @@ hash	names	sources
 054d577d	VEH_MISC_2	asm512
 054d69b1	n09_w09_46.#bn	game-files
 054d7b43	allocs	tarekmania
+054d7f4c	vehiclemod_cliffhanger_sumpguard_allbk_04	game-files
 054d8b7c	prop_am_railcar_box_03b_batch_slod	ahmed605,durtyfree,game-files
 054d9666	garment_s01_shadesaviators_mr1_002_002	save-garage
 054d9eff	n13_w02_009_slod_children	ahmed605
@@ -36270,6 +36416,7 @@ hash	names	sources
 05657659	X736	tarekmania
 05658b92	s06_e05_010_slod_children3	game-files
 056593ce	STEERINGWHEEL	tarekmania
+05659944	vehiclemod_blazer4_handlebars_quadbk_01	game-files
 0565a4b3	montagnepu_bumr_offr_01_dangle_mount_01.#ft	game-files
 0565b3eb	CDay	asm512,openrage
 0565b91e	prop_am_crate_wood_07a.#ft	game-files
@@ -36591,6 +36738,7 @@ hash	names	sources
 0570e70b	lr_cs6_04_interior_4_v_guardtower_milo_	tarekmania
 0570e990	s14_e04_047_hd.#dr	game-files
 0570eb39	s11_w07_34	ahmed605,game-files
+0571146a	vehiclemod_walton_bullbar_offr_01d	game-files
 05711d13	n17_w06_008_hd.#dr	game-files
 05712b64	n02_w10_054_hd	ahmed605,durtyfree,game-files
 057137cf	s03_w10_82	ahmed605,game-files
@@ -37007,6 +37155,7 @@ hash	names	sources
 0582862f	NT_INV_DIFFERENT_PROFILE_PRESENCE	tarekmania
 05828ed6	dn_ac10_maude_mcs_5_003_test	tarekmania
 05828f22	DLC_MP_PILOT_F_HAND_9_17	tarekmania
+058290f7	slotid_vmod_chino_base_intakes	game-files
 05829892	floyd_fellpackage_mainaction_dockworker3	tarekmania
 0582a398	n14_w05_042_hd	ahmed605,game-files
 0582b602	s04_e01_013_hd.#dr	game-files
@@ -37592,6 +37741,7 @@ hash	names	sources
 05987eca	s04_e01_010_hd.#dr	game-files
 05987fbc	NipAttackMinTimeInFleeThreshold	asm512
 05988b17	core_5791	ahmed605
+05988c2a	slotid_vmod_sfb1000_base_exhaust	game-files
 05989139	ambient@scenarios@shared@lying@ground@onfront@female_a@stand_exit	ahmed605,durtyfree,game-files
 0598a5be	lo_spl_01_15	ahmed605,game-files
 0598b869	s03_w10_005_slod_children1	game-files
@@ -37657,6 +37807,7 @@ hash	names	sources
 059b5d9e	hellion_bumf_offr_17_mid	ahmed605,game-files
 059b6a05	ClearOnly	asm512,openrage
 059b6efe	x2497C4717C8B881E	tarekmania
+059b8881	vehiclemod_pmp700_spoiler_02	game-files
 059ba9c2	n07_e02_43.#bn	game-files
 059bb7ed	SP_M_LOWR_2_13	tarekmania
 059bc20e	xs_propint4_waste_10_statues	tarekmania
@@ -37918,6 +38069,7 @@ hash	names	sources
 05a611b8	FBIS1_BRAA	tarekmania
 05a61603	bk_02_condo_01_pool.#dr	game-files
 05a61a12	scripted@story@air_bus@ig3_film_crew_arrives	durtyfree,game-files
+05a62561	slotid_weaponmod_tacrifle_marksman_trigger_adv	save-garage
 05a62753	cin@csc_eco_frack_ext_p3_t05	ahmed605,durtyfree,game-files
 05a62a42	v_61_hal_over_decal_shit	tarekmania
 05a6423f	vi_15_instances_long_hd_1	ahmed605
@@ -38438,6 +38590,7 @@ hash	names	sources
 05b89bca	VFXGROUP_DIRT_SOIL	openrage
 05b8a49d	n02_w11_051_hd	ahmed605,durtyfree,game-files
 05b8b235	ambient@scenarios@sit@bench@attable@female_b@average@react_look@active_look@loop	ahmed605,durtyfree,game-files
+05b8b3d0	vehiclemod_carbonrs_mudguard_f_sprtbk_03	game-files
 05b8b5be	bil_pent_outro_008	ahmed605,game-files
 05b8b966	adjust_step_90l	tarekmania
 05b8c75e	lo_spl_03_silo_03_platform	ahmed605,durtyfree,game-files
@@ -38742,6 +38895,7 @@ hash	names	sources
 05c443e4	prop_am_chair_wood_08b	ahmed605,durtyfree,game-files
 05c4499c	SitToStandPedalMaxRate	lynxnathan,tarekmania
 05c456a6	LocationTextBox	tarekmania
+05c45b46	vehiclemod_dorado_skidplate_offr_12	game-files
 05c45f25	n08_w03_placement_instances_long_14	game-files
 05c4742d	deviant_towbar_offr_mnt_03	ahmed605,durtyfree,game-files
 05c4767d	lo_afm_05_instances_long_lod_44	ahmed605
@@ -38875,6 +39029,7 @@ hash	names	sources
 05c983e0	DLC_MP_H3_F_JBIB_13_15	tarekmania
 05c98708	tw3_03_slod_children8.#bdr	game-files
 05c998f3	nb_17_wall_01	ahmed605,game-files
+05c99ae4	vehiclemod_primo_bumr_offr_01	game-files
 05c9a918	end_idle	tarekmania
 05c9aee8	n03_w01_placement_instances_med_26	game-files
 05c9b0e2	n04_w09_placement_instances_long_lod_23	game-files
@@ -38970,6 +39125,7 @@ hash	names	sources
 05ccbb3a	lo_spl_08_instances_long_hd_5	ahmed605
 05ccc14b	nb_01c_50.#bn	game-files
 05ccf77e	baller8_exhaust_lr_histr_42_mid.#ft	game-files
+05cd120a	vehiclemod_hermes_intakes_hrmu_filter_02	game-files
 05cd150b	navmesh[205][243]	ahmed605,game-files
 05cd1734	int_lok_3_gfa_bespoke_b	ahmed605,game-files
 05cd2e0d	lo_lowlands/lo_mwb/lo_mwb_occl_metadata	ahmed605
@@ -39009,6 +39165,7 @@ hash	names	sources
 05cee6e8	ambient@scenarios@lean@wall@back@drink@drunk@male_a@average@idles@idle_lo	ahmed605,durtyfree,game-files
 05cee7b3	story000_14372	ahmed605
 05cee8c3	story000_13845	ahmed605
+05cef04c	slotid_vmod_declasse500_base_intakes	game-files
 05cefb89	coverregion[258][293]	ahmed605,game-files
 05cf09dd	cin@air_final_mcs1_swap_outfit_rs1_p1_t05-10	ahmed605,game-files
 05cf17d4	s04_w02_007_slod_children.#dd	ahmed605
@@ -39266,6 +39423,7 @@ hash	names	sources
 05d8842c	nm06d_off_1_rt1_cd_rsfhx_01.#dr	game-files
 05d88b57	s09_w07_3	ahmed605,game-files
 05d894c8	s08_e02_011_slod_children2	game-files
+05d8954b	vehiclemod_dominator7_induction_hrmu_01	game-files
 05d89728	s12_w01_23	ahmed605,game-files
 05d8aaa7	bk_04_int_skyg_rampfloor_pillars_dd_slod_children	ahmed605
 05d8accd	U9J4	tarekmania
@@ -39522,6 +39680,7 @@ hash	names	sources
 05e26a0a	DLC_MP_GR_M_LEGS_1_13	tarekmania
 05e2800b	TASK_GOTO_ENTITY_AIMING	tarekmania
 05e28328	ap_02g_1.#bn	game-files
+05e28376	vehiclemod_impaler5_spoiler_mu_02	game-files
 05e28bd2	s14_w10_placement_instances_long_2	game-files
 05e29706	environment/island_01/fh_foothills/fh_sdf/fh_sdf_merged	ahmed605
 05e2988c	int_pns_1_gfa_bespoke_e20	ahmed605
@@ -39677,6 +39836,7 @@ hash	names	sources
 05e921ad	gameplay@interaction_ped@intimidation@on_ass_tough@loco@walk_start_hunker@pa	ahmed605,durtyfree,game-files
 05e92452	montagnexl_sidestep_l_offr_08_mid.#ft	game-files
 05e928b6	lo_int1_03_am_e_tower_lattice_03b_top_cln	durtyfree,game-files
+05e930ea	vehiclemod_tulip_intakes_hrmu_vstack_x1_01	game-files
 05e93d8b	Prop_Am_LSD_Hotplate_01a | prop_am_lsd_hotplate_01a	ahmed605,durtyfree,game-files
 05e9440a	prefab_am_sign_exittop_c1_14a	ahmed605,durtyfree,game-files
 05e94877	DLC_MP_IE_F_BERD_4_2	tarekmania
@@ -39725,6 +39885,7 @@ hash	names	sources
 05eb12a8	DLC_MP_AR_F_SPECIAL_0_1	tarekmania
 05eb1317	ko	openrage
 05eb22c0	DLC_MP_STUNT_M_PHEAD_3_0	tarekmania
+05eb3eb1	slotid_vmod_landstalker2_base_bonnet	game-files
 05eb4b70	ma_cnw_cable_ma_cnw_occl_splines_2	ahmed605,durtyfree,game-files
 05eb7d4e	cam_ig8_vault_explosive_plant_b	tarekmania
 05eb7eee	n09_w17_52	ahmed605,game-files
@@ -39946,6 +40107,7 @@ hash	names	sources
 05f39571	esskey_forks_allbk_03_mid.#ft	game-files
 05f39c37	gameplay@ai_combat@gang_m@shortarm@base@standing@confront@belt_back@unholstering@stance_n@rh_1h@high_int@walk	ahmed605,durtyfree,game-files
 05f3a12a	DLC_MP_HEIST_F_BERD_14_23	tarekmania
+05f3a644	vehiclemod_jubilee_towbar_offr_04	game-files
 05f3a9c8	Zelador	tarekmania
 05f3aa55	americas/vegetation/palms/palmetto	ahmed605
 05f3b56c	HEAVY_RAIN_	tarekmania
@@ -40079,6 +40241,7 @@ hash	names	sources
 05f8adf3	ma_sfm_02_frm_ind_airp_22_03_cloth.#dr	game-files
 05f8baa9	coverregion[208][259]	ahmed605,game-files
 05f8c194	DLC_MP_HEIST_M_BERD_16_6	tarekmania
+05f8cacb	vehiclemod_tailgater2_spoiler_01	game-files
 05f8d696	FCMF_DAAA	tarekmania
 05f8d880	veg_pot_flwr_arrng_med_04_wall.#mt	game-files
 05f8decb	dominatorclassic_drag_chute_mu_02_hi	ahmed605,game-files
@@ -40476,6 +40639,7 @@ hash	names	sources
 0607cf61	nb_07_instances_3	ahmed605
 0607d819	ma_cnw_02_constuction_1_cloth.#dr	game-files
 0607d8b1	bk_04_pent_balcb_floor_des_slod_children	ahmed605
+0607e4b6	vehiclemod_rumpo_aerial_lr_mnt_02	game-files
 0607eabd	n17_w09_28.#bn	game-files
 0607ef15	DLC_MP_X22_F_SPECIAL_0_18	tarekmania
 0607f8c8	s11_w08_005_slod_children3.#bdr	game-files
@@ -40763,6 +40927,7 @@ hash	names	sources
 06121f0e	toast_skinny_enter	viceviewervi
 0612238d	xCFDBDF5AE59BA0F4	tarekmania
 0612273c	kGmz	tarekmania
+06123d21	vehiclemod_cliffhanger_fairing_r_offrbk_01	game-files
 06124511	ma_mar_04_117	ahmed605,game-files
 06125109	s13_w15_014_slod_children1	ahmed605
 0612520a	navmesh[160][225]	ahmed605,game-files
@@ -41048,6 +41213,7 @@ hash	names	sources
 061d451d	tw10_05b_clt_1_gf_Bunting_03_cloth | tw10_05b_clt_1_gf_bunting_03_cloth	ahmed605,durtyfree,game-files
 061d53e1	DLC_MP_H3_F_LEGS_4_9	tarekmania
 061d5cad	spinreadyidle_to_spinningidle_high	tarekmania
+061d6b66	vehiclemod_dominatorclassic_spoiler_mu_11	game-files
 061d7634	shouldInForceModifier	asm512
 061d776a	mule_dmg_windscreen_r_mid.#ft	game-files
 061d7a67	n13_w12_009_slod_children1.#bdr	game-files
@@ -41399,6 +41565,7 @@ hash	names	sources
 062aa2df	n08_e03_027_hd.#dr	game-files
 062ab42a	s06_w03_placement_instances_long_19	game-files
 062abd8b	fr36_skirt_split_l_histr_20_hi.#ft	game-files
+062acb4b	vehiclemod_rim_retro_014	game-files
 062af355	DLC_MP_APA_M_JBIB_10_3	tarekmania
 062af7a9	n04_e07_025_hd	ahmed605,durtyfree,game-files
 062b2a6c	ky_49_instances_med_11	ahmed605
@@ -41425,6 +41592,7 @@ hash	names	sources
 062be456	LUXE_SWEAT	tarekmania
 062c0325	nightblade2_mirror_l_allbk_04_mid	ahmed605,game-files
 062c079f	idle_m_camera	tarekmania
+062c0a44	vehiclemod_deviant_dmg_mod_bonnet_001	game-files
 062c0ce6	story000_14016	ahmed605
 062c1547	DLC_MP_X17_M_BERD_11_20	tarekmania
 062c2743	vk_05_instances_8	ahmed605
@@ -41459,6 +41627,7 @@ hash	names	sources
 062d65c7	prop_am_ammo_box_03c_batchlod	ahmed605,durtyfree,game-files
 062d68f8	gameplay@vehicles@flyers@jack@heli@cargobob@default@front_right@normal@shuffle_jack_dead@to_front_left	durtyfree,game-files
 062d7a57	tw4_02_4.#bn	game-files
+062d8282	vehiclemod_astron_bonnet_03	game-files
 062d9eaa	ma_mar_05_cwp3_secrethatch_02.#dr	game-files
 062da083	prop_am_grocery_soda_pack_01a	ahmed605,durtyfree,game-files
 062db4b2	PitchInvert	tarekmania
@@ -41522,6 +41691,7 @@ hash	names	sources
 062fd38c	nb_cable_nb_standard_14.#dr	game-files
 062fd9e5	AVCModifyVehicleLockWorldStateDataEvent	tarekmania
 062fe2b1	BS2B_BFAA	tarekmania
+062ff891	unlock_story000_drone_racing_payment_port_gellhorn_paid	save-garage
 062ff971	NETWORK_GET_ACTIVITY_PLAYER_NUM	tarekmania
 06300199	ma_cnw_01_6.#bn	game-files
 0630101f	GET_PED_USING_VEHICLE_DOOR	tarekmania
@@ -41804,6 +41974,7 @@ hash	names	sources
 063b2e65	n02_w07_009_slod_children2	game-files
 063b3052	n05_e02_027_hd.#dr	game-files
 063b388f	DLC_MP_SUM_M_SPECIAL_3_12	tarekmania
+063b5546	vehiclemod_jubilee_roof_att_histr_mnt_08	game-files
 063b5923	cmn_lights_roof_spotlight_05d	ahmed605,durtyfree,game-files
 063b6051	IfQKAAL0CQAL9AYAAf8D9BYAAf8P9BUAAfQB8wGSAW0B8gH0Af8FAAv0BAAB9AG8ARMLbQEUAfQBAA70	tarekmania
 063b6d69	x0B9C7FC2	tarekmania
@@ -42008,6 +42179,7 @@ hash	names	sources
 06439139	mp_smg_int01_han_yellow	tarekmania
 064391d4	CAR_1_BIKE_PASS_THE_LOST	tarekmania
 06439ab7	s07_w02_007_slod_children.#dd	ahmed605
+06439d66	vehiclemod_riataclassic_dmg_mod_bonnet_002	game-files
 0643a272	PassCount	tarekmania
 0643af07	prop_am_drinkable_strawberidaiquiri_02a	ahmed605,durtyfree,game-files
 0643d638	lo_afm_05_mud_merch_trailer_slod_children.#dd	ahmed605
@@ -42783,6 +42955,7 @@ hash	names	sources
 0663bca2	ds_15b_carpark_sprinklers_dtl_01.#dr	game-files
 0663bcd9	n01_w14_029_hd	ahmed605,durtyfree,game-files
 0663c0cb	n02_w08_011_slod_children0	game-files
+0663c1be	vehiclemod_rim_motorbike_sports_004	game-files
 0663c3e7	nb24_off_1_gf_gf_shl	ahmed605,durtyfree,game-files
 0663c52f	sb_30_bridge_gh_ladder_guard.#dr	game-files
 0663d1ea	Ytyp	tarekmania
@@ -43026,6 +43199,7 @@ hash	names	sources
 066c1986	FCFT_DMAM	tarekmania
 066c2520	ap_02_2.#bn	game-files
 066c27b7	s15_e03_027_hd	ahmed605,durtyfree,game-files
+066c3b78	vehiclemod_deviant_bumf_offr_04a	game-files
 066c42dc	CarryingEntity	asm512
 066c60ac	lo_rcy_02_bbd_01_slod_children1	game-files
 066c64ca	m24_2_int_01_static_dressing	tarekmania
@@ -43639,6 +43813,7 @@ hash	names	sources
 0684e319	cin@csc_mom_flip_mcs1_gangthreat_p2_t02-4	ahmed605,game-files
 0684f8b3	fh_shl_03_instances_long_lod_22	ahmed605
 06850631	gameplay@interaction_prop@pickup@sml_item_robbery@partial@stand@longarm@aim_2hr@lh@duffle@mid	ahmed605,durtyfree,game-files
+068508ca	vehiclemod_deviant_dmg_mod_bumper_f_002	game-files
 068510fd	male_h_trans_d	tarekmania
 068514c6	dn_06_structure_01_fakeint_03	ahmed605,durtyfree,game-files
 06851f22	DLC_MP_FIXER_F_JBIB_13_1	tarekmania
@@ -43919,6 +44094,7 @@ hash	names	sources
 06901972	stt_prop_stunt_bblock_huge_04	tarekmania
 06904f39	AH3B_RVAA	tarekmania
 06905072	id23d_whs_1_decal_store_room_02.#dr	game-files
+069053ec	slotid_vmod_baller2_base_roof_attachments	game-files
 069066d5	navmesh[229][350]	ahmed605,game-files
 06906852	s13_w12_placement_instances_med_20	game-files
 06906b31	sea_tr_01_treasure_ship_aftermath	ahmed605
@@ -44498,6 +44674,7 @@ hash	names	sources
 06a603b1	sb_31_instances_long_hd_3	ahmed605
 06a60cd7	InitialCooldown	asm512
 06a61062	TowedVehicleBlendInSpringConstant	asm512
+06a613b8	vehiclemod_hermes_intakes_hrmu_filter_04	game-files
 06a619a0	REMOVE_DECALS_IN_RANGE	tarekmania
 06a61ae8	int_con_1_gfa_m39.#bdr	ahmed605
 06a61f0b	A_M_O_SOUCENT_03_BLACK_FULL_01	tarekmania
@@ -45224,6 +45401,7 @@ hash	names	sources
 06c16eac	nb_tpk_05_instances_long_lod_20	ahmed605
 06c18b74	sb_road_vi_bridge_h1.#dr	game-files
 06c18dd2	ma_sqr_04_15	ahmed605,game-files
+06c193af	vehiclemod_rebel_bumf_offr_04	game-files
 06c194b2	VIRTUAL_KEYBOARD_PROFANITY_RESULT_SAME_STRING	asm512
 06c198bf	nb_lel_02_gokarttrack_slod_children4.#bdr	game-files
 06c1a062	s04_w05_placement_instances_long_16	game-files
@@ -45278,6 +45456,7 @@ hash	names	sources
 06c33ab2	lcflags	tarekmania
 06c33ce7	lo_rcy_03_csbridge05_seawalla	ahmed605,durtyfree,game-files
 06c34897	s11_w14_004_slod_children0	ahmed605
+06c34fe2	slotid_vmod_animus_base_bumper_f	game-files
 06c35575	DLC | DlC | dlc	tarekmania
 06c37a37	ma_sqr_03_warehsconveyor04_scaffolding_d	ahmed605,durtyfree,game-files
 06c388b2	ASBB_RESERVED_29	asm512
@@ -45546,6 +45725,7 @@ hash	names	sources
 06cd56df	nb_24_am_e_water_scum_algae_gen_b_cln	ahmed605,durtyfree,game-files
 06cd5a58	dlcspecialraces_amp	tarekmania
 06cd6569	n02_w13_48.#bn	game-files
+06cd69b4	vehiclemod_ganado_spoiler_mu_21	game-files
 06cd70f3	x1F0846A7	tarekmania
 06cd72f0	s11_w12_placement_instances_med_6	game-files
 06cd782c	dominator9_intakes_filter_01_mid.#dr	game-files
@@ -45947,6 +46127,7 @@ hash	names	sources
 06dca7a4	fh_shl_lod_01_slod2_children.#dd	ahmed605
 06dcab71	n14_w06_89	ahmed605,game-files
 06dcbafa	dn_20_instances_15	ahmed605
+06dcc51a	vehiclemod_hermes_exhaust_mu_11	game-files
 06dcc95c	COMPONENT_REVOLVER_MK2_CAMO_05	tarekmania
 06dcd7f0	INPUT_MINIGAME_FISHING_LEFT_AXIS_Y	asm512
 06dcd8c6	ds_31_tert07	ahmed605,game-files
@@ -46130,6 +46311,7 @@ hash	names	sources
 06e2927d	head_mr1_lat_137_o_eyes_full+hi	game-files
 06e294b6	dominator_spoiler_mu_07	ahmed605,durtyfree,game-files
 06e29631	pontoon_2_batchlod	ahmed605,durtyfree,game-files
+06e29914	vehiclemod_montagnexl_bumf_offr_04	game-files
 06e2a5a4	n08_w03_placement_instances_med_lod_1	game-files
 06e2b151	n17_w10_015_slod_children1.#bdr	game-files
 06e2c02a	nb_lel_01_instances_long_hd_34	ahmed605
@@ -46329,6 +46511,7 @@ hash	names	sources
 06ea90b1	DLC_MP_BH_F_JBIB_3_11	tarekmania
 06ea9129	n04_w17_054_hd	ahmed605,durtyfree,game-files
 06ea99b7	DLC_Apt_Yacht_Ambient_Soundset	tarekmania
+06eaa256	vehiclemod_tulip2_intakes_hrmu_filter_02	game-files
 06eaa3af	core_12963	ahmed605
 06eaab64	TransitionEntries	openrage
 06eab75d	EXT3_ARAB	tarekmania
@@ -46739,6 +46922,7 @@ hash	names	sources
 06f97944	exit_03_la_mesa_door	tarekmania
 06f98c99	ky_33_boat_garage	ahmed605,durtyfree,game-files
 06f99d65	id_27_slod_children7	game-files
+06f9ac31	vehiclemod_rim_muscle_042	game-files
 06f9b107	TT36	tarekmania
 06f9b48b	n08_w04_058_hd	ahmed605,durtyfree,game-files
 06f9bbf7	AVCEventReactionInvestigateThreat	tarekmania
@@ -46910,6 +47094,7 @@ hash	names	sources
 07006347	picador_intakes_hrmu_vstack_x8_01c	ahmed605,durtyfree,game-files
 07007544	ma_mar_04_gator_shacks_07.#dr	game-files
 07008770	ambient@scenarios@sit@ground@backonwall@smoke@male_a@average@stand_exit_withprop	ahmed605,durtyfree,game-files
+07008805	vehiclemod_tulip_drag_chute_mu_01	game-files
 07008a8e	traileradvert_batchlod.#bdr	game-files
 07008e35	prop_am_rack_wood_snake_01a_batchlod.#dr	game-files
 07009562	ggg	tarekmania
@@ -47073,6 +47258,7 @@ hash	names	sources
 0706011a	prop_am_machinery_arm_02a	ahmed605,durtyfree,game-files
 0706068c	RBH2A_JKAA	tarekmania
 07060f9a	DLC_MP_SUM2_M_LEGS_0_7	tarekmania
+07061780	vehiclemod_elegy_bonnet_02	game-files
 070618d5	n10_w19_013_lod	durtyfree
 07062373	s04_w02_010_hd	ahmed605,durtyfree,game-files
 070628e6	AG_SUR_GEAR_ALL_COLLECTED1_05	gta6-text-lang
@@ -47697,6 +47883,7 @@ hash	names	sources
 071e1bdc	nm_17_slod_children3	game-files
 071e214a	s04_w02_57	ahmed605,game-files
 071e4310	FMM_HAAA	tarekmania
+071e4f97	vehiclemod_ruiner_wheeliebar_mu_01	game-files
 071e5ee5	x1D09ABC7	tarekmania
 071e62ad	n04_e06_019_hd	ahmed605,game-files
 071e6932	cin@mtl_mont_mcs8_last_escape_p2_pr1_t02_x1	ahmed605,durtyfree,game-files
@@ -47711,6 +47898,7 @@ hash	names	sources
 071ec0c1	s13_w18_32.#bn	game-files
 071ec66c	nb_17_build2_structure_shopfront_03.#dr	game-files
 071eec8c	n02_e06_059_hd	ahmed605,game-files
+071efc0d	vehiclemod_akane_exhaust_histr_33	game-files
 071f0902	cs_jaylah_head_fr1_afr_000_m_full	ahmed605,durtyfree,game-files
 071f093d	n01_w14_001_slod_children1.#bdr	game-files
 071f1724	ma_mar_cable_ma_mar_occl_twist_nosag_30	ahmed605,durtyfree,game-files
@@ -47916,6 +48104,7 @@ hash	names	sources
 07275015	levels/americas/map/terrain/s05_e01_s08_e04/s06_e02_bvh.rpf	viceviewervi
 07276006	prop_am_steel_sheet_01a	ahmed605,durtyfree,game-files
 0727675e	LOST_TARGET_INVESTIGATION_DATA_FILE	openrage
+072774ac	VEH_NAME_19	save-garage
 072785a1	CPtFxAssetInfoMgr:	tarekmania
 072792cc	MPCT_IOAA	tarekmania
 072797e3	s14_w12_42.#bn	game-files
@@ -47924,6 +48113,7 @@ hash	names	sources
 0727affb	s02_w13_79.#bn	game-files
 0727c7ce	tw2_11_5.#bn	game-files
 0727c7d9	n16_w06_004_slod_children.#dd	ahmed605
+0727d12a	slotid_vmod_stanierg2_base_roof_attachments	game-files
 0727d4dc	s03_w16_6.#bn	game-files
 0727d5e6	n06_w10_010_slod_children3.#bdr	game-files
 0727db30	ma_sqr_03_instances_15	ahmed605
@@ -48137,6 +48327,7 @@ hash	names	sources
 0730e52d	missexile1_cargoplaneleadinoutexile_1_int	tarekmania
 0730e7fd	prop_am_electricbox_24h.#dr	game-files
 0730e960	n05_w14_15.#bn	game-files
+0730e9af	vehiclemod_willard_bumf_offr_04a	game-files
 0731072a	n06_w06_placement_instances_med_25	game-files
 07311df5	CHATC_AIAG	tarekmania
 07312063	lo_rtrk_04_36	ahmed605,game-files
@@ -48321,6 +48512,7 @@ hash	names	sources
 0738ce49	feroci_towbar_offr_mnt_04	ahmed605,durtyfree,game-files
 0738e0d2	nb_lel_02b_47	ahmed605,game-files
 0738e497	n11_w02_017_hd.#dr	game-files
+0738f02b	vehiclemod_stanier55_intakes_hrmu_filter_01	game-files
 073907a1	n12_w05_023_hd	ahmed605,durtyfree,game-files
 07390a90	s11_w13_8	ahmed605,game-files
 07390fb8	cmn_shifter_head_lr_02.#ft	game-files
@@ -48489,6 +48681,7 @@ hash	names	sources
 073efdea	hairlob_fr1_028_curly_l08_non_sr_n_bottom	ahmed605,game-files
 073f0206	s09_w18_015_hd	ahmed605,durtyfree,game-files
 073f04c7	tw4_24_instances_med_lod_2	ahmed605
+073f07c8	vehiclemod_sandking_4dr_roof_att_offr_lrg_12	game-files
 073f0b35	IF_SERVER_EQUIPPED	asm512
 073f167e	DefaultTint	openrage
 073f22b3	n02_e05_015_slod_children1	game-files
@@ -48679,6 +48872,7 @@ hash	names	sources
 0745fe05	s04_w16_007_slod_children2	game-files
 07460a41	prop_test_rocks04	tarekmania
 07460d64	nb_09_sherry_rear_dtl.#dr	game-files
+074619db	vehiclemod_zombieb_handlebars_chopbk_02	game-files
 074625ab	s10_w02_016_hd	ahmed605,durtyfree,game-files
 07462c04	s06_w07_45	ahmed605,game-files
 07462fea	prop_am_dumpster_02f_sex_robot_batchlod.#dr	game-files
@@ -49604,6 +49798,7 @@ hash	names	sources
 0769cf1e	DLC_MP_BIKER_M_TORSO_10_0	tarekmania
 0769d1ad	asRadiusBlipLayer	tarekmania
 0769d745	story000_10164	ahmed605
+0769d856	vehiclemod_manchez_exhaust_offrbk_01	game-files
 0769d89a	s15_w13_0.#bn	game-files
 0769ddef	DLC_MP_X22_M_FEET_7_0	tarekmania
 0769df40	tMotionState_Parachuting	tarekmania
@@ -49676,6 +49871,7 @@ hash	names	sources
 076c6b7d	ky_40_house_01_details.#dr	game-files
 076c7e7a	s07_w04_25.#bn	game-files
 076c9abc	CPlayerCoverClipVariationHelper	tarekmania
+076ca2a6	slotid_vmod_jubilee_base_roof_attachments	game-files
 076ca327	ambient@scenarios@lying@beachchair@read@book@male_a@average@stand_exit	ahmed605,durtyfree,game-files
 076ca548	s15_w15_001_slod_children.#dd	ahmed605
 076cab43	s08_w15_placement_instances_med_lod_7	game-files
@@ -49701,9 +49897,11 @@ hash	names	sources
 076d7bf3	sn_19_blg02_fakeint_01	ahmed605,durtyfree,game-files
 076d84d9	cham_spray_b_3rd_face	tarekmania
 076d8512	n01_w11_placement_instances_med_39	game-files
+076d879e	vehiclemod_futo_spoiler_histr_02	game-files
 076d90bb	DOMINATOR5	tarekmania
 076d937a	vk_05_33.#bn	game-files
 076d9805	buffalo6_plate_reader_01_x2_rear_mount.#ft	game-files
+076da168	vehiclemod_rim_race_022	game-files
 076dadcf	bison1800_exhaust_offr_05.#ft	game-files
 076dbaa2	int_grg_7_gfa_bespoke_b40	ahmed605
 076dc5d1	n06_w20_053_hd	ahmed605,durtyfree,game-files
@@ -50029,6 +50227,7 @@ hash	names	sources
 0779daef	vk_05_89	ahmed605,game-files
 0779dcf7	int_del22b_deli_1_branding.#dr	game-files
 0779de3d	lo_rcy_cable_cables_rcy_30.#dr	game-files
+0779f11a	vehiclemod_sandkingxt_tb_acc_offr_09	game-files
 0779fd7d	n06_e03_43	ahmed605,game-files
 077a003b	ambient@scenarios@prop@vendingmachine@coffee@male_a@average@button@base@lod	ahmed605,durtyfree,game-files
 077a0b75	bkr_prop_meth_bigbag_04a	tarekmania
@@ -50237,6 +50436,7 @@ hash	names	sources
 0780e488	n03_w07_46_waterveg.#dr	game-files
 0780ed50	gameplay@locomotion@female_character@lucia@special@dance@hiphop@paired@standing@walk@stance_neutral	ahmed605,durtyfree,game-files
 0780f3ad	ds_17_structure2_c.#dr	game-files
+0780fa66	vehiclemod_rim_donk_004	game-files
 0781187c	run_climbup_20_l	tarekmania
 078125fa	n07_w04_062_hd.#dr	game-files
 07812d34	TVSHO_DRE1P2_1_98	gta6-text-lang
@@ -50248,6 +50448,7 @@ hash	names	sources
 07816a93	movies/cutscene_exclusive/air_drone_ext_bnk1_01.bk2	ahmed605,game-files,viceviewervi
 07816add	cover_blista2.#mt	ahmed605
 078174c8	n01_e04_placement_instances_med_1	game-files
+078178b4	slotid_vmod_cypher_base_roof_attachments	game-files
 07819fc8	contender_roof_att_offr_med_05b_mid	ahmed605,game-files
 0781aacb	lowline_bonnet_01.#ft	game-files
 0781b353	sn_30b_12	ahmed605,game-files
@@ -50310,6 +50511,7 @@ hash	names	sources
 0783afe7	tw3_04_rodeo_05_cloth.#dr	game-files
 0783bfa7	CLEAR_ROOM_FOR_ENTITY	tarekmania
 0783bfec	prop_am_light_ap_approach_01c_batch_slod.#dr	game-files
+0783c31d	vehiclemod_coquette4_lights_roof_offr_03	game-files
 0783cc7d	tSCRIPT_TASK_GOTO_ENTITY_OFFSET	tarekmania
 0783d4ae	story000_6064	ahmed605
 0783d71d	DLC_MP_X17_M_PHEAD_5_0	tarekmania
@@ -50324,6 +50526,7 @@ hash	names	sources
 07845b61	core_11023	ahmed605
 078461a0	truckbeds_tipper_02_med_mid	ahmed605,game-files
 0784639c	Colourmap	tarekmania
+07846e8c	vehiclemod_rim_quad_003	game-files
 078474a9	prefab_am_sign_advexit_c1_13c.#dr	game-files
 078479b7	gameplay@combat@generic@normal@crouch_knee@ironsight@lf_rh_sweep_outro@long_gun	durtyfree,game-files
 07848d5f	MTHIF_RESERVED_17	asm512
@@ -50397,6 +50600,7 @@ hash	names	sources
 0786f730	prefab_am_sign_port_a2_00b	ahmed605,durtyfree,game-files
 0786f772	lo_afm_05_bbd_02_slod_children	ahmed605
 0786fd19	n05_e04_010_hd.#dr	game-files
+07870f9d	vehiclemod_montagnexl_exhaust_offr_12	game-files
 078713f9	navmesh[242][233]	ahmed605,game-files
 07871a2c	ma_sfm_08_water_slod	durtyfree
 07871dae	cin@bil_preci_int_p0b_t05-4	ahmed605,game-files
@@ -50538,6 +50742,7 @@ hash	names	sources
 078be174	s14_w17_001_hd	ahmed605,durtyfree,game-files
 078be30e	tw10_08e_wh_shell.#dr	game-files
 078be866	s12_w18_placement_instances_10	game-files
+078be8d0	vehiclemod_avarus_exhaust_chopbk_01	game-files
 078bfa02	HUNT1_CBAC	tarekmania
 078c1652	vi_09_pool_water_05.#dr	game-files
 078c17d5	prop_am_read_magazine_endowed_01a.#ft	game-files
@@ -50722,6 +50927,7 @@ hash	names	sources
 07935ad6	tw4_14_instances_med_2	ahmed605
 07935b9b	prop_am_gate_res_25a_hinge.#dr	game-files
 079361fc	lo_int101_mot_1_gfd_cotton_curtain.#dr	game-files
+07936334	vehiclemod_transgressor_dmg_mod_bumper_f_003	game-files
 07936802	cin@csc_stu_party_mcs1_stunt_reveal_p2_t00-4	ahmed605,game-files
 07936845	cin@csc_stu_intro_int_p1_t06-42	ahmed605,game-files
 079371e4	AVCTaskSearchOnFoot	tarekmania
@@ -51184,12 +51390,14 @@ hash	names	sources
 07a43dcb	navmesh[291][250]	ahmed605,game-files
 07a441b6	DLC_MP_LUXE2_M_JBIB_2_9	tarekmania
 07a441bc	s09_w01_048_lod	durtyfree
+07a45992	vehiclemod_zorrusso_spoiler_01	game-files
 07a45e3d	prop_balcony_glass_03	tarekmania
 07a4677c	int_hse_10_gfa_la_1_shl.#dr	game-files
 07a46846	FlapSpeedMin	asm512
 07a46871	cin@mny_kidnp_ext_p2_t03_x1-4	ahmed605,game-files
 07a48617	ma_cfm_04_str_slod_children8.#bdr	game-files
 07a48916	tw2_09_0	ahmed605,game-files
+07a48a07	vehiclemod_burrito_dmg_mod_bumper_f_003	game-files
 07a49242	DLC_MP_GR_F_SPECIAL_2_16	tarekmania
 07a49f12	n03_w17_placement_instances_long_4	game-files
 07a4a928	s01_e03_003_slod_children.#dd	ahmed605
@@ -51346,6 +51554,7 @@ hash	names	sources
 07ab5d62	Leaning	asm512,openrage
 07ab64b3	DistToTarget	asm512,openrage
 07ab6da4	s02_w11_placement_instances_long_15	game-files
+07ab7873	vehiclemod_dominatorclassic_dmg_mod_bumper_r_003	game-files
 07ab933f	vfxLiquidDecalInfos	asm512
 07abb4b5	n14_w05_016_slod_children3.#bdr	game-files
 07abbd6d	n15_w02_021_hd	ahmed605,durtyfree,game-files
@@ -51359,6 +51568,7 @@ hash	names	sources
 07abf976	n04_e05_052_hd.#dr	game-files
 07abfab0	head_fr1_cau_058_y_eyes_full+lo	game-files
 07abfe47	ss_24_instances_5	ahmed605
+07abff0d	vehiclemod_granger_bumf_offr_14	game-files
 07ac08e0	s13_w14_005_slod_children0	ahmed605
 07ac1819	MCH2_DJBK	tarekmania
 07ac23ce	n10_w19_063_hd	ahmed605,durtyfree,game-files
@@ -51462,10 +51672,12 @@ hash	names	sources
 07af65cb	coverregion[240][316]	ahmed605,game-files
 07af7a07	n04_w19_017_hd	ahmed605,durtyfree,game-files
 07af7e5d	vivanite_sign_taxi_cv_01_hi	ahmed605,game-files
+07af9ada	vehiclemod_montagnepu_bumf_offr_04a	game-files
 07af9b77	m23_2_prop_m32_petersuit_02a	tarekmania
 07afa445	RumbleCurve	asm512
 07afbad2	n10_w05_99	ahmed605,game-files
 07afc0ac	SONAR_ABAA	tarekmania
+07afd0be	vehiclemod_reclaimer_towbar_offr_01	game-files
 07afd41a	FAMA_DAAA	tarekmania
 07afdf2f	n12_w01_67	ahmed605,game-files
 07afea3e	s09_w05_20	ahmed605,game-files
@@ -51543,6 +51755,7 @@ hash	names	sources
 07b2cf2e	GROTTI	tarekmania
 07b2dca9	paper_throw_04_f	tarekmania
 07b2e462	s15_w02_011_slod_children3.#bdr	game-files
+07b2e66b	var_002	save-garage
 07b2edd1	n07_w01_7	ahmed605,game-files
 07b30611	n02_e01_42.#bn	game-files
 07b308a1	navmesh[247][277]	ahmed605,game-files
@@ -51643,6 +51856,7 @@ hash	names	sources
 07b71447	bul_sand_loose_heli	tarekmania
 07b71cac	n13_w11_012_slod_children2.#bdr	game-files
 07b72d8e	burgershot_yoga	lynxnathan,tarekmania
+07b7307a	vehiclemod_drafter_roof_att_histr_mnt_07	game-files
 07b73b30	s01_w01_placement_instances_13	game-files
 07b7401f	coverregion[261][283]	ahmed605,game-files
 07b746ca	s08_w01_005_slod_children0.#bdr	game-files
@@ -51857,6 +52071,7 @@ hash	names	sources
 07bf2357	lo_spl_02_37	ahmed605,game-files
 07bf2dc1	n01_w13_slod2_children	ahmed605
 07bf3801	sentinelclassic2_dmg_mod_wing_rf_003_mid.#ft	game-files
+07bf3a23	vehiclemod_ragno_windshield_scootbk_03	game-files
 07bf3c49	s16_w12_placement_instances_long_7	game-files
 07bf4a7d	REMOVE_MULTIPLAYER_HUD_CASH	tarekmania
 07bf50aa	AVsveString	tarekmania
@@ -51899,6 +52114,7 @@ hash	names	sources
 07c09f87	hc_cs_diego_lamora_head_mr1_lat_000_m_eyes	ahmed605,durtyfree,game-files
 07c0b8a0	jacketcardigan_fr1_001_loose_o_hl_mid_full+hi	game-files
 07c0b9a3	rim_race_004	ahmed605,durtyfree,game-files
+07c0bdbc	vehiclemod_cmn_stwheel_street_01	game-files
 07c0bf14	adam_unq_sync2_f_50_v2_bottle	tarekmania
 07c0c2a7	JH_SFAA	tarekmania
 07c0cb71	ASSET_TYPE_DRAWABLE	asm512,lynxnathan,tarekmania
@@ -52797,6 +53013,7 @@ hash	names	sources
 07e2de4a	ss_35b_swimming_pool_details	ahmed605,durtyfree,game-files
 07e2e964	n02_w07_016_slod_children0	game-files
 07e2e975	missionFlag	tarekmania
+07e30619	vehiclemod_lowline_roof_att_histr_med_12	game-files
 07e311bb	AT_DodgedVehicle	lynxnathan,tarekmania
 07e31ed9	DLC_MP_X22_M_LEGS_6_3	tarekmania
 07e3338c	PickupHash | pickupHash	lynxnathan,tarekmania
@@ -52914,6 +53131,7 @@ hash	names	sources
 07e7450e	tr_sby_01_13	ahmed605,game-files
 07e74c32	FATF	tarekmania
 07e75953	ma_sqr_cable_mesh_sqr_30	ahmed605,durtyfree,game-files
+07e75ff4	garment_shoesnovelty_mr1_000_002_001	save-garage
 07e76eed	sb_07_apt2_mid_dtl	ahmed605,durtyfree,game-files
 07e77102	Bottleneck	openrage
 07e77a83	s15_w05_005_slod_children0	game-files
@@ -52931,6 +53149,7 @@ hash	names	sources
 07e7f70d	rancher_sidestep_r_offr_04_hi	ahmed605,game-files
 07e7f835	sentinelclassic2_bumf_canards_l_histr_10.#ft	game-files
 07e806b6	weapon_select_electrocute_player_facial	tarekmania
+07e80be1	vehiclemod_montagne_splitter_histr_25	game-files
 07e815dd	X3MrW	tarekmania
 07e818af	n13_w05_63	ahmed605,game-files
 07e81d19	timecycle/tc_mods_interior_temperature.xml	ahmed605
@@ -53209,6 +53428,7 @@ hash	names	sources
 07f1e4cf	s02_w10_008_slod_children3.#bdr	game-files
 07f1e67e	digger_claw_worn_heavy_overlay_hi.#dr	game-files
 07f1fe89	kSolverMoveNodeTypeUnused2	asm512
+07f20156	slotid_vmod_declasse500_base_exhaust	game-files
 07f20987	_02_mics3_14_tv_w_kids_exit_mic	tarekmania
 07f210bd	s01_w18_014_slod_children0	game-files
 07f21355	NIG1B_DRAA	tarekmania
@@ -53414,6 +53634,7 @@ hash	names	sources
 07f98f28	lectro_handguard_l_sprtbk_01_hi.#ft	game-files
 07f99019	siz	tarekmania
 07f996a0	fh_shl_06_mines_silo2	ahmed605,durtyfree,game-files
+07f99b2e	vehiclemod_intruder_towbar_offr_04	game-files
 07f9a47f	ma_cfm_05_generic	ahmed605,game-files
 07f9a634	fHeadshotPenaltyMovementPenaltyMin	asm512
 07f9ae61	glass_frag_bk04_apt_1m1_2m2	ahmed605,durtyfree,game-files,viceviewervi
@@ -53665,6 +53886,7 @@ hash	names	sources
 08041ffc	ShouldIgnoreBuoyancyStateAndAvoidSurface	asm512,lynxnathan,tarekmania
 08042192	n18_w05_024_lod	durtyfree
 0804243d	streetartaholtrashloc009	save-garage
+08042c26	vehiclemod_riata_bumf_offr_18	game-files
 08043376	n07_w09_019_hd	ahmed605,durtyfree,game-files
 0804430d	LEG_LEFT_CALF	tarekmania
 08044cee	m8m	tarekmania
@@ -53792,6 +54014,7 @@ hash	names	sources
 08093a51	UGC_GET_CONTENT_RATING_POSITIVE_COUNT	tarekmania
 08093bcd	PedPersonalityOverride	asm512
 08094121	n09_e02_21	ahmed605,game-files
+08094771	vehiclemod_cometretro_spoiler_01	game-files
 08094ea3	d_RZ	tarekmania
 08095c03	n01_w18_007_hd	ahmed605,durtyfree,game-files
 08095e7c	n03_e03_015_slod_children.#dd	ahmed605
@@ -54152,6 +54375,7 @@ hash	names	sources
 08160d04	ds_15c_plot3_building_01_roof_a	ahmed605,durtyfree,game-files
 0816172e	char_bipedbounds_male_tshirtraglan_mr1_000_slim_cc_un_long_full.#ft	game-files
 0816190e	navmesh[162][269]	ahmed605,game-files
+08161b2e	vehiclemod_coquette4_splitter_histr_15	game-files
 081621b4	ap_road_upper_b4_decal	ahmed605,durtyfree,game-files
 0816270b	n13_w09_placement_instances_long_18	game-files
 08162b1e	int_hse_8_gfa_kt_sink_dtl.#dr	game-files
@@ -54424,6 +54648,7 @@ hash	names	sources
 082118dd	tw10_07d_mod1b_stairs	ahmed605,durtyfree,game-files
 08211a72	lo_orc_03_tnl05_nettingwall_01_cloth.#dr	game-files
 08211ae2	sea_cargo_02_sscr_bstone_3_fake_02_cln	ahmed605,durtyfree,game-files
+0821582f	vehiclemod_dorado_roof_att_offr_sml_10	game-files
 0821667a	int_man_7_gfa_e1	ahmed605,game-files
 08216e43	DLC_MP_X22_M_FEET_11_1	tarekmania
 0821704d	n16_w12_81.#bn	game-files
@@ -54461,6 +54686,7 @@ hash	names	sources
 0822a8cb	nm_33_slod_children_am_fakeint_waitingroom01_12m_lod_cln	durtyfree
 0822acab	lo_rtrk_04_barrier_08_metb_g	ahmed605,durtyfree,game-files
 0822aebf	hairafro_mr1_001_curly_l02_non_non_n_base	ahmed605,game-files
+0822b5b7	vehiclemod_rim_highend_018	game-files
 0822b618	Trabuco	tarekmania
 0822b850	DLC_MP_H3_F_SPECIAL_10_11	tarekmania
 0822d935	core_5029	ahmed605
@@ -54502,6 +54728,7 @@ hash	names	sources
 082460c2	n14_w13_012_slod_children1	game-files
 0824679e	s07_w16_long_0	ahmed605
 08246c39	s04_w16_018_hd.#dr	game-files
+08247413	vehiclemod_gauntlet5_bumr_offr_02	game-files
 082475b5	s07_w01_21.#bn	game-files
 08248164	tao_canopy_2_hi	ahmed605,game-files
 0824817f	gameplay@locomotion@male_generic@terrain@mud_wading@standing@low@walk_fast@stance_n	ahmed605,durtyfree,game-files
@@ -54987,6 +55214,7 @@ hash	names	sources
 0836d7e7	PRO_FRAA	tarekmania
 0836e107	digger_worn_light_overlay_mid	ahmed605,game-files
 0836efc8	ma_sqr_08_rails_w_slod	ahmed605,durtyfree,game-files
+0836feda	vehiclemod_schafter3_spoiler_histr_34	game-files
 08372dcb	Decimate	tarekmania
 083734b1	vi_13_instances_24	ahmed605
 08373ed8	s10_w07_052_lod	durtyfree
@@ -55039,6 +55267,7 @@ hash	names	sources
 0838e116	DLC_MP_VWD_M_JBIB_11_16	tarekmania
 0838e312	gameplay@combat@generic@normal@crouch_knee@loco@normal@right_wide@melee@knife_reverse@1h_hip@lh@trans@1h_frnt_top_hrzntl	ahmed605,durtyfree,game-files
 0838e5e6	int_bct_6_gfa_bespoke_a.#dd	game-files
+0838f97c	vehiclemod_sandking_4dr_exhaust_offr_08	game-files
 0838fa98	n11_w03_015_slod_children3	game-files
 0838fca1	TW7_30_HSE2B_02_Cloth | tw7_30_hse2b_02_cloth	ahmed605,durtyfree,game-files
 0838fd78	AdvancedModeMashEasing	asm512
@@ -55193,6 +55422,7 @@ hash	names	sources
 083e8d84	s02_e04_013_slod_children	ahmed605
 083e91d9	CTaskMotionSwimming__Tunables__ScubaMaskProp	lynxnathan,tarekmania
 083e9a23	GreaterEqual	tarekmania
+083e9fd6	VEH_NAME_43	save-garage
 083ec34d	cargo_ship_m_crane_int_01_uppr_detail_01.#dr	game-files
 083ed067	s09_w10_049_lod	durtyfree
 083ed298	fh_shl_04_gasstation_slod_children2.#bdr	game-files
@@ -55730,6 +55960,7 @@ hash	names	sources
 0853a9e8	n14_w11_005_hd.#dr	game-files
 0853b62e	TurnDatas	openrage
 0853b912	n20_w09_6	ahmed605,game-files
+0853c73c	vehiclemod_dominatorclassic_exhaust_mu_15	game-files
 0853cb28	FCTJ_AHAD	tarekmania
 0853d308	int_hse_8_gfa_bed_1_edgedcl	ahmed605,durtyfree,game-files
 0853d51e	DATAARRAY_ADD_FLOAT	tarekmania
@@ -55858,6 +56089,7 @@ hash	names	sources
 085852a9	DLC_MP_ARENA_F_LEGS_5_5	tarekmania
 0858678c	SET_CONVERTIBLE_ROOF_LATCH_STATE	tarekmania
 08586acc	ambient@scenarios@carry@putdown@weedwacker@male_a@average@base	ahmed605,durtyfree,game-files
+085873f1	vehiclemod_penumbraff_towing_histr_06	game-files
 08588638	s06_e05_003_hd	ahmed605,durtyfree,game-files
 085889fa	vk_road_bridge_a_metb	ahmed605,durtyfree,game-files
 08588b2d	n06_w20_016_slod_children0	game-files
@@ -56241,6 +56473,7 @@ hash	names	sources
 0868477b	SuccessWeight	asm512,openrage
 08684bfe	REPL_AMBIENT_STATION_LIST_	tarekmania
 08686535	s04_e01_013_slod_children0.#bdr	game-files
+08686ca2	vehiclemod_sultan_diffuser_histr_21	game-files
 08687907	DXBChke	tarekmania
 08688045	int_con_3_gfa_bespoke_m	ahmed605
 086882d3	ambient@scenarios@characters@lucia@buddy@lying@sofa@ch3@onrightside@armrest@cellphone@female_a@idles@idle_lo	ahmed605,durtyfree,game-files
@@ -56449,6 +56682,7 @@ hash	names	sources
 086f6c64	n11_w09_placement_instances_long_lod_8	game-files
 086f6dcf	int_hse_4_gfa_klv_1_baseboard	ahmed605,durtyfree,game-files
 086f72b5	IPL_GROUP_SWAP_IS_ACTIVE	tarekmania
+086f7604	vehiclemod_ganado_bumr_offr_01	game-files
 086f8f76	s04_w03_9.#bn	game-files
 086f90ac	n04_w02_4.#bn	game-files
 086f95ac	gameplay@interaction_prop@looting@register@lh@main	durtyfree,game-files
@@ -56568,6 +56802,7 @@ hash	names	sources
 0874819d	prop_am_statue_cylinder_01a_batchlod.#dr	game-files
 0874887f	ds_09_rampstart_surface_painted_02_slod_children0.#bdr	game-files
 08748d74	veg_bush_ivy_bo_dead_square_mid_01.#dr	game-files
+08749180	vehiclemod_cmn_stwheel_retro_09	game-files
 08749978	prop_am_alarm_exterior_01a.#ft	game-files
 0874a174	ss_20_0.#bn	game-files
 0874a7f1	s07_w09_005_slod_children2	game-files
@@ -56654,6 +56889,7 @@ hash	names	sources
 0878404b	vi_08_26.#bn	game-files
 08784e79	n11_w09_placement_instances_13	game-files
 087864b4	toros_batchlod.#bdr	game-files
+0878719e	slotid_vmod_buffalo6_base_skirt_splitter	game-files
 087874ea	v_61_bd2_mesh_curtains	tarekmania
 087876e5	s08_w13_006_slod_children0	game-files
 087879ba	Masterminds	tarekmania
@@ -56761,6 +56997,7 @@ hash	names	sources
 087c8c3f	s17_w12_30.#bn	game-files
 087c8f1d	gameplay@traversal@generic@ladders@rung_ladder@mount_60degree@btm@run@water	ahmed605,durtyfree,game-files,viceviewervi
 087c96ca	ma_sps_06_pp_building_12.#dr	game-files
+087c9902	slotid_vmod_allander_base_exhaust	game-files
 087cac9e	prefab_am_sign_pullthru3_a_00.#dr	game-files
 087cce58	compounds/criminalindustrialweedgrow/driverinspect	openrage
 087cd93e	s12_w10_44.#bn	game-files
@@ -57476,6 +57713,7 @@ hash	names	sources
 08955514	AD_BCK_CPL_AD_5	gta6-text-lang
 089561f7	GET_SYNCHRONIZED_SCENE_RATE	tarekmania
 08957265	prop_am_fencetech_wood_01_1m_batchlod.#dr	game-files
+08957af2	basketball_lummoxcounty	save-garage
 08957e81	sanchez_sumpguard_allbk_01_hi	ahmed605,game-files
 089589ee	ASME_RESERVED_17	asm512
 08958fd6	tulip_intakes_hrmu_vstack_x1_01_mid	ahmed605,game-files
@@ -57603,6 +57841,7 @@ hash	names	sources
 089aebaa	xD130F636	tarekmania
 089b0572	kSpeed150Mph	tarekmania
 089b074a	n06_e03_013_slod_children0	game-files
+089b146e	vehiclemod_penumbra_bonnet_01	game-files
 089b1aa7	AG_PAG_LOOP_PROTOCOLS_02	gta6-text-lang
 089b1c92	ds_40_instances_long_0	ahmed605
 089b332b	core_13711	ahmed605
@@ -58434,6 +58673,7 @@ hash	names	sources
 08b90630	lo_lr4_01_hut_02	ahmed605,game-files
 08b917e4	AVGFxRemoveObject2	tarekmania
 08b91b98	ma_sqr_06_instances_4	ahmed605
+08b92141	vehiclemod_cometretro_splitter_histr_20	game-files
 08b928c8	cin@bil_confr_mcs2_recover_statue_p1_t05-7	ahmed605,game-files
 08b9384f	timecycle/tc_mods_area_tw5.xml	ahmed605
 08b93933	Durchdringt	tarekmania
@@ -58514,6 +58754,7 @@ hash	names	sources
 08bcc466	entityInstances	openrage
 08bd015a	dn25_cnv_1_override	ahmed605
 08bd1ac4	DLC_MP_GR_F_TORSO_3_17	tarekmania
+08bd2e4f	vehiclemod_granger3600lx_roof_att_histr_mnt_04	game-files
 08bd306c	ss_03_gasstation03_shutters_closed_slod	ahmed605,game-files
 08bd3f55	s12_w16_56.#bn	game-files
 08bd41e7	lo_lr4_01_rail_viaduct_tc009_slod_children1	game-files
@@ -58657,6 +58898,7 @@ hash	names	sources
 08c1da09	int_utl_2_gfa_bespoke_l23	ahmed605
 08c1def1	empecemos_con_esto_ped_facial	tarekmania
 08c1e52c	Unknown34	tarekmania
+08c1ecf5	slotid_vmod_jugular_base_diffuser	game-files
 08c1ef91	n01_w10_placement_instances_med_5	game-files
 08c1ff83	n10_e01_25.#bn	game-files
 08c20204	DefusedPed	asm512,openrage
@@ -59551,6 +59793,7 @@ hash	names	sources
 08e2d378	MpActivationModifiers	lynxnathan,tarekmania
 08e2d842	x0700000007097977	tarekmania
 08e2ddb3	n12_w15_007_slod_children3	game-files
+08e2f0ad	slotid_vmod_zorrusso_base_skirt_splitter	game-files
 08e2f3c8	RECRA_BKAA	tarekmania
 08e2f847	story000_12296	ahmed605
 08e2fbb5	RBH2A_CRAA	tarekmania
@@ -59569,6 +59812,7 @@ hash	names	sources
 08e37e4e	s03_w13_012_slod_children3	game-files
 08e37e71	JH_SGAA	tarekmania
 08e37ffc	story000_13009	ahmed605
+08e3813f	vehiclemod_walton_dmg_mod_bon_mesh_001	game-files
 08e396ae	ma_sqr_08_25.#bn	game-files
 08e3984a	animus_towing_histr_06_hi.#ft	game-files
 08e398f8	s01_w17_5	ahmed605,game-files
@@ -59685,6 +59929,7 @@ hash	names	sources
 08e8182a	gLocalLightsMultiplier	tarekmania
 08e8275a	story000_3999	ahmed605
 08e84e9d	lo_rvr_01_water_lo_rvr_01a_020	ahmed605,durtyfree,game-files
+08e84ea3	vehiclemod_crawler_exhaust_offr_03	game-files
 08e862fc	DLC_MP_LOW2_F_FEET_1_4	tarekmania
 08e869e4	SphereCenter	tarekmania
 08e86cb4	caracara4x4_tb_acc_offr_09_bar_xsml_mnt_x2	ahmed605,durtyfree,game-files
@@ -59766,6 +60011,7 @@ hash	names	sources
 08eb9f5f	DLC_MP_LTS_M_HAND_9_4	tarekmania
 08ebabbc	core_13666	ahmed605
 08ebcb16	prop_am_sign_danger_quarry_01a	ahmed605,durtyfree,game-files
+08ebcff9	vehiclemod_willard_bumr_offr_01	game-files
 08ebd568	n03_w20_056_hd	ahmed605,durtyfree,game-files
 08ebd9ab	n08_w17_009_slod_children1	game-files
 08ebe148	ar_trash_can_drop_cheap	tarekmania
@@ -60023,6 +60269,7 @@ hash	names	sources
 08f50500	ANIML_DKAD	tarekmania
 08f525d7	EPS5_ACAO	tarekmania
 08f53045	rampa_cuelean_idle_f_08_v2_hp_table	tarekmania
+08f54002	vehiclemod_sandkingxt_bumr_offr_07	game-files
 08f54790	navmesh[175][245]	ahmed605,game-files
 08f55170	nm_18_lockup_dtl	ahmed605,durtyfree,game-files
 08f55e62	fh_shl_cable_cable_37.#dr	game-files
@@ -60079,6 +60326,7 @@ hash	names	sources
 08f772b6	n06_w04_placement_instances_5	game-files
 08f77765	dn_28_structure01_fakeint_01	ahmed605,durtyfree,game-files
 08f779f9	mint_bar_01d.#dr	game-files
+08f78b8b	vehiclemod_riataclassic_dmg_mod_bumper_r_003	game-files
 08f78e00	nodes2363	ahmed605,game-files
 08f79449	gameplay@interaction_prop@ambient@vending_machine@soda_01a@default@stand@rh	ahmed605,durtyfree,game-files
 08f7993f	sb_11_build_06_01_01_cloth.#dr	game-files
@@ -60270,6 +60518,7 @@ hash	names	sources
 08fedb9d	vi_08_26	ahmed605,game-files
 08fedf6b	DLC_MP_IE_M_JBIB_3_4	tarekmania
 08fee8fe	ss_22_instances_long_2	ahmed605
+08feef87	vehiclemod_montagnepu_bumr_offr_02	game-files
 08fef769	LEM2_DQAA	tarekmania
 08ff0259	DLC_MP_H4_M_TEETH_3_2	tarekmania
 08ff121d	CTaskMotionAiming__Tunables__Turn	lynxnathan,tarekmania
@@ -60680,9 +60929,11 @@ hash	names	sources
 090dd62f	n07_w18_20.#bn	game-files
 090de28e	DLC_MP_ARENA_F_JBIB_11_8	tarekmania
 090e094c	navmesh[253][307]	ahmed605,game-files
+090e1867	vehiclemod_blazer4_exhaust_allbk_07	game-files
 090e1941	prop_am_soda_cbd_can_01a_open	ahmed605,durtyfree,game-files
 090e1dc3	towtruck_hi	ahmed605,game-files
 090e1e4d	Track	asm512,lynxnathan,tarekmania
+090e2468	vehiclemod_phoenix_nplate_derby_01	game-files
 090e2673	s15_w09_placement_instances_med_8	game-files
 090e2850	s05_w06_049_lod	durtyfree
 090e45ec	CVfxLiquidDecalRippleInfo	openrage
@@ -60853,6 +61104,7 @@ hash	names	sources
 09148b60	int_con_3_gfa_bespoke_e20	ahmed605
 09149500	n08_w18_placement_instances_med_17	game-files
 09149616	int_trl_2_gfa_o41	ahmed605
+09149694	slotid_vmod_aphid_base_seats	game-files
 0914c892	ucwsi	tarekmania
 0914cb60	s12_w02_028_hd.#dr	game-files
 0914cc93	n02_w04_23.#bn	game-files
@@ -61335,6 +61587,7 @@ hash	names	sources
 09255a84	ma_cfm_cable_cables_62.#dr	game-files
 09255c0a	RequestDictionary	openrage
 09256550	x35F0B98A8387274D	tarekmania
+0925665f	VEH_LAST_NAME_55	save-garage
 09256a00	char_bipedbounds_female_tshirtscoop_fo1_000_regular_cc_un_short_full	ahmed605,durtyfree,game-files
 0925823d	cosmetic_s01_tattoo_neck_rt_mr1_000_000	save-garage
 092584e4	des_bil_pent_balconies_large_09_b	ahmed605,durtyfree,game-files
@@ -62323,6 +62576,7 @@ hash	names	sources
 094a84a4	fh_shl_06_instances_med_13	ahmed605
 094a87db	s16_w06_placement_slod_med_0	game-files
 094a89ca	CST3_AVAA	tarekmania
+094a8cab	vehiclemod_gauntlet5_intakes_hrmu_filter_04	game-files
 094a9b3e	gases	tarekmania
 094a9da5	crm_boar_wild_m_00_fur_head_matte_00	ahmed605,durtyfree,game-files
 094aa648	DLC_MP_GR_F_JBIB_3_16	tarekmania
@@ -62752,6 +63006,7 @@ hash	names	sources
 0959b2fe	xA6438D4B	tarekmania
 0959b4a2	s16_w10_placement_instances_med_hd_30	game-files
 0959cdc9	s01_e06_026_hd.#dr	game-files
+0959d6c6	vehiclemod_rim_offroad_030	game-files
 0959e763	s12_w10_062_hd.#dr	game-files
 0959ee48	LOCATION_VICEDALE_WASTE_WATER_TREATMENT_PLANT_NAME	gta6-text-lang
 0959eff4	sb_01b_build4a_tower	ahmed605,durtyfree,game-files
@@ -63046,6 +63301,7 @@ hash	names	sources
 096566f4	gameplay@locomotion@female_generic@drunk@standing_heels@generic@low_drunk@idle@stance_left	ahmed605,durtyfree,game-files
 096569e4	s04_w17_004_slod_children3	game-files
 0965747c	SHW_DST_DS_P3_1_1	gta6-text-lang
+09657c18	vehiclemod_granger_bullbar_offr_01c	game-files
 09657c25	s02_e07_31.#bn	game-files
 09658fe6	AddSelectionMarkerButton_Click	tarekmania
 0965997f	FACIAL_tongueB	tarekmania
@@ -63162,6 +63418,7 @@ hash	names	sources
 096a7d3f	int_grg_13_gfa_a23.#bdr	ahmed605
 096a80cd	nb_lel_05_farmhouse_01_dtl.#dr	game-files
 096a8d4e	reveal_folded_p04_card_b	tarekmania
+096a9733	vehiclemod_caracara4x4_bumf_offr_04a	game-files
 096aafec	n18_w07_005_slod_children3.#bdr	game-files
 096ab040	dirX	tarekmania
 096ac606	_SPECIAL_ABILITY_ACTIVATE	tarekmania
@@ -63217,6 +63474,7 @@ hash	names	sources
 096c734e	SET_FIRST_PERSON_AIM_CAM_NEAR_CLIP_THIS_UPDATE	tarekmania
 096c7b96	REHOM_BKAA	tarekmania
 096c801d	nm16_apt1b_floor_5_facings004	ahmed605,durtyfree,game-files
+096c88bd	vehiclemod_intruder_splitter_histr_02	game-files
 096ca165	n12_w04_015_hd.#dr	game-files
 096caf58	s09_w01_030_hd	ahmed605,durtyfree,game-files
 096cd0ba	lo_fts_02_8	ahmed605,game-files
@@ -63225,6 +63483,7 @@ hash	names	sources
 096cf0c9	int_trl_5_gfa_bth_details_1	ahmed605,durtyfree,game-files
 096cf30c	fh_shl_07_instances_long_34	ahmed605
 096cfe4a	textureChannelB	asm512
+096d1001	vehiclemod_slamvan_exhaust_mu_11	game-files
 096d1034	VGASStageObject	tarekmania
 096d2435	Ktu	tarekmania
 096d2617	atm/controls/list_item_transaction_log	ahmed605,game-files,viceviewervi
@@ -63490,6 +63749,7 @@ hash	names	sources
 09779626	dn33_rfa1b_roomshell_1_brand	ahmed605,durtyfree,game-files
 097798c1	tw3_03_towers_03	ahmed605,durtyfree,game-files
 097799ad	n15_w06_040_hd	ahmed605,durtyfree,game-files
+09779de9	vehiclemod_sentinelclassic2_dmg_mod_bumper_r_003	game-files
 0977ab2b	ANIML_ANAB	tarekmania
 0977acd3	cin@ban_pkbmb_ext_p2a1_t01	ahmed605,durtyfree,game-files
 0977bb9e	JH_DMAA	tarekmania
@@ -63708,6 +63968,7 @@ hash	names	sources
 097fa436	rhsr5PD	tarekmania
 097fa5ce	navmesh[216][278]	ahmed605,game-files
 097fabf1	deviant_spoiler_mu_03_mid.#ft	game-files
+097fb34d	vehiclemod_blista2_spoiler_histr_17	game-files
 097fb88c	watersystemheightmap-1224.#td	ahmed605
 097fca7e	n11_w18_006_hd	ahmed605,durtyfree,game-files
 097fd24e	x51D861F2	tarekmania
@@ -63744,6 +64005,7 @@ hash	names	sources
 0980e3ce	id_10b_wtrplnt_bld03_details.#dr	game-files
 0980e97f	gameplay@ai_combat@cop_m@shortarm@base@standing@reload@stance_lw	ahmed605,durtyfree,game-files,viceviewervi
 0980fd2d	DLC_MP_X22_M_PHEAD_2_15	tarekmania
+09810203	vehiclemod_rim_uni_00_classic_002	game-files
 09810ae8	s14_w16_003_slod_children0	ahmed605
 09811007	buf_decrypted	tarekmania
 09811631	n01_w01_11_waterveg	ahmed605,durtyfree,game-files
@@ -63829,6 +64091,7 @@ hash	names	sources
 0983bbe7	s06_w04_placement_instances_med_48	game-files
 0983bdee	decalCompositeRadius	asm512
 0983be5a	s03_e01_61.#bn	game-files
+0983bf92	vehiclemod_bison4_bumf_offr_04a	game-files
 0983c704	METHL_ABAB	tarekmania
 0983cf21	ARM1_DRAE	tarekmania
 0983d672	bk04_foy1b_rn_stairs_2_p3_signage	ahmed605,durtyfree,game-files
@@ -64479,6 +64742,7 @@ hash	names	sources
 099d2721	ExternalInfluenceNoiseStrength	asm512
 099d3d8f	fh_shl_01_instances_hd_1	ahmed605
 099d42c0	im_having_just_0	tarekmania
+099d4444	vehiclemod_sandkingxt_lights_roof_offr_02	game-files
 099d45c0	AD_PNDH | ad_pndh	ahmed605,game-files,viceviewervi
 099d4d5c	gameplay@vehicles@driveby@car@suv@default@rear_right@normal@default@money_escort@long_gun@forward@rh	ahmed605,durtyfree,game-files,viceviewervi
 099d4e85	n04_w20_012_slod_children0	game-files
@@ -64856,6 +65120,7 @@ hash	names	sources
 09aacb10	FlagType	tarekmania
 09aadfd4	DLC_MP_BEACH_F_LOWR102	tarekmania
 09aae6b2	n09_w20_47.#bn	game-files
+09aaf9f6	vehiclemod_sultan_bumr_offr_01	game-files
 09aaffc7	s03_w09_057_lod	durtyfree
 09ab1356	s15_w18_25.#bn	game-files
 09ab41f7	furia_lights_bon_offr_01_mid.#ft	game-files
@@ -64923,6 +65188,7 @@ hash	names	sources
 09add0ad	n10_w15_placement_instances_11	game-files
 09add391	INPUT_VEH_TOGGLE_HOLSTER	openrage
 09add532	garment_s01_shoescanvas_fr1_002_001	save-garage
+09ade323	vehiclemod_carbonrs_fairing_r_sprtbk_05	game-files
 09adeae9	s02_w01_063_hd	ahmed605,durtyfree,game-files
 09adee9f	nb_road_bridge_b_01b_dtl	ahmed605,durtyfree,game-files
 09adf3c7	scratch_gr_prop_gr_lathe_01a	tarekmania
@@ -65060,6 +65326,7 @@ hash	names	sources
 09b320ec	prop_am_wreck_boat_02a_batchlod	ahmed605,durtyfree,game-files
 09b335a3	traincar2_gangway_r_mid.#ft	game-files
 09b359c6	prop_am_aircon_s_04a	ahmed605,durtyfree,game-files
+09b35e9b	slotid_vmod_bandito_base_livery	game-files
 09b35f1b	CloneDefaultTransition	asm512
 09b35fe8	DLC_MP_BEACH_M_LOWR0_7	tarekmania
 09b3733f	IsValidLocaleName	tarekmania
@@ -65097,6 +65364,7 @@ hash	names	sources
 09b452b1	RECRA_AUAB	tarekmania
 09b45330	eScenarioActionType	lynxnathan,tarekmania
 09b45bf6	cruise_td_upperdeck_c_dtl.#dr	game-files
+09b45c76	vehiclemod_montagnexl_towbar_offr_02	game-files
 09b463ce	RGLEN	tarekmania
 09b465a5	x1F2E4E06DEA8992B	tarekmania
 09b46b9b	frfront_toback	tarekmania
@@ -65117,6 +65385,7 @@ hash	names	sources
 09b54daf	x51BB2D88D31A914B	tarekmania
 09b57277	w_rv_scorpio_01_barrel_03	ahmed605,durtyfree,game-files
 09b576fb	n17_w05_placement_instances_med_30	game-files
+09b57c2b	vehiclemod_cypher_roof_scoop_histr_01	game-files
 09b596ee	veh_proxy_neon.#dr	viceviewervi
 09b59dcd	prop_am_ld_wine_garg_crate_01a_bk04.#ft	game-files
 09b59fe9	FH3A_POAA	tarekmania
@@ -65135,6 +65404,7 @@ hash	names	sources
 09b62a78	K1x	tarekmania
 09b62e5a	bkr_biker_dlc_int_ware02_weed_anim_sound_load	tarekmania
 09b6354f	x8CE63FA1	tarekmania
+09b63bfd	vehiclemod_rim_uni_70_classic_002	game-files
 09b64a77	AVfwAnimDirectorComponentCreature	tarekmania
 09b6521d	ma_mar_cable_s06_w07_11	ahmed605,durtyfree,game-files
 09b65aca	nb_45_instances_long_6	ahmed605
@@ -66079,6 +66349,7 @@ hash	names	sources
 09d9a967	s06_w03_placement_instances_med_61	game-files
 09d9b3ed	dn04_rfa_1_f1b_foyer_1_shl	ahmed605,durtyfree,game-files
 09d9b4c9	FF395A83	tarekmania
+09d9b88e	vehiclemod_nimbe_exhaust_allbk_04	game-files
 09d9e23e	FAN2_BLAD	tarekmania
 09d9e4b5	WCT_CAMO_7	tarekmania
 09d9fb6f	NETWORK_SESSION_IS_VOICE_SESSION_BUSY	tarekmania
@@ -66255,6 +66526,7 @@ hash	names	sources
 09e097c1	s07_w04_placement_instances_13	game-files
 09e09a8d	nm16_apt1b_bedroom_ransacked	ahmed605,durtyfree,game-files
 09e09ff3	YnvFlagsUnknown16CheckBox	tarekmania
+09e0a0a7	vehiclemod_elegy_roof_scoop_histr_09	game-files
 09e0a871	prop_am_fencetech_wiresecurity_01_3m_opt.#ft	game-files
 09e0afec	gameplay@vehicles@flyers@exit@plane@jumbo@default@front_left@normal@door	ahmed605,durtyfree,game-files
 09e0b691	gameplay@vehicles@flyers@in_seat@heli_medium@default@front_right@normal@passenger@reactions@shunt@large_from_right	ahmed605,durtyfree,game-files
@@ -66530,6 +66802,7 @@ hash	names	sources
 09eb1540	REL | Rel | rel	asm512,openrage,tarekmania
 09eb1f03	gameplay@vehicles@driveby@car@suv@default@sunroof_right@long_gun@backward@rh@transitions@aim_sweep_left_bwd_to_fwd	durtyfree,game-files
 09eb1f7e	b_sscr_1_slod_children2.#bdr	game-files
+09eb2802	vehiclemod_cypher_roof_att_retro_sml_mnt_01	game-files
 09eb2b76	DLC_MP_BIKER_F_PHEAD_9_7	tarekmania
 09eb3dfe	levels/americas/map/environment/island_01/city/port/po_merged	ahmed605,game-files
 09eb4001	n08_e05_049_lod	durtyfree
@@ -66813,6 +67086,7 @@ hash	names	sources
 09f5fb6a	tw2_20_pol1b_commonarea_glass_04.#dr	game-files
 09f5ff5c	TaskLand	asm512
 09f60e40	FCFT_DNAE	tarekmania
+09f61e5e	vehiclemod_granger_lights_roof_offr_01	game-files
 09f62ab0	n15_w03_placement_instances_15	game-files
 09f62ece	n02_e05_013_slod_children1	game-files
 09f63550	xDB134533	tarekmania
@@ -67283,6 +67557,7 @@ hash	names	sources
 0a08577c	DLC_MP_BIKER_F_LEGS_0_5	tarekmania
 0a085f4b	dn_rail_2_metrom_dn_detail11	ahmed605,durtyfree,game-files
 0a085fd4	n10_w08_110	ahmed605,game-files
+0a08672c	vehiclemod_yosemite1500_tb_ext_offr_04	game-files
 0a086755	n19_w03_062_hd	ahmed605,durtyfree,game-files
 0a0874d2	dn_07_slod_children0	game-files
 0a08a075	ma_cfm_03_am_e_irrigationsystem_details_cln	ahmed605,durtyfree,game-files
@@ -67754,6 +68029,7 @@ hash	names	sources
 0a1b4f13	cin@bil_pent_mcs51_aunt_sign_p1_t04-6	ahmed605,game-files
 0a1b57f1	int_hse_4_gfa_k17	ahmed605
 0a1b62d9	sb_42_15	ahmed605,game-files
+0a1b6d28	slotid_vmod_blazer4_base_body_kit	game-files
 0a1b6d83	core_11077	ahmed605
 0a1b6f87	s15_w11_placement_instances_0	game-files
 0a1b8319	gauntlet5_exhaust_lr_mu_07_mid.#ft	game-files
@@ -67815,6 +68091,7 @@ hash	names	sources
 0a1d98e3	prop_am_soda_sprunk_pack_01a.#ft	game-files
 0a1d9f65	PhaseSettings	asm512,openrage
 0a1da893	cin@int_chase_mcs1_plane_land_p2a5_t06-4	ahmed605,game-files
+0a1dd6e6	vehiclemod_xls_diffuser_histr_04	game-files
 0a1de267	DH2A_FVAA	tarekmania
 0a1de476	REPAP_DYAF	tarekmania
 0a1de772	Texm | texm	lynxnathan,tarekmania
@@ -68101,6 +68378,7 @@ hash	names	sources
 0a27af35	s06_w12_33	ahmed605,game-files
 0a27b6ce	prop_am_shelf_metal_wire_01b_batchlod	ahmed605,durtyfree,game-files
 0a27b9b3	ma_mar03_utl_1_gfa_bespoke1	ahmed605
+0a27c736	vehiclemod_emperor_dmg_mod_bonnet_003	game-files
 0a27d7bf	n06_w17_062_hd	ahmed605,durtyfree,game-files
 0a27e3a4	auto_shop.awc	ahmed605
 0a27ef77	s08_w03_017_hd.#dr	game-files
@@ -68134,6 +68412,7 @@ hash	names	sources
 0a290237	s04_w03_015_hd	ahmed605,durtyfree,game-files
 0a2902cf	PST_AquaticAnimal	asm512
 0a290359	n14_e02_042_hd.#dr	game-files
+0a29087a	slotid_vmod_futo_base_bumper_r	game-files
 0a290cad	s10_w10_014_slod_children3	game-files
 0a290f15	s11_w10_037_hd.#dr	game-files
 0a2917dd	cover_dinghy.#mt	ahmed605
@@ -68152,6 +68431,7 @@ hash	names	sources
 0a297ee1	ma_mar_04_des_pipes_01_lod.#dr	game-files
 0a297f54	DLC_MP_X17_M_FEET_5_1	tarekmania
 0a298300	s12_w17_005_slod_children2	ahmed605
+0a29b3be	slotid_vmod_impaler5_base_bumper_r	game-files
 0a29bb39	DLC_MP_ARENA_M_BERD_7_2	tarekmania
 0a29ce47	prop_am_tyrewall_block_02b_batchlod	ahmed605,durtyfree,game-files
 0a29d2bf	SP_M_TEEF_10_9	tarekmania
@@ -68590,6 +68870,7 @@ hash	names	sources
 0a3a41fa	ss_36_pier_02_c.#dr	game-files
 0a3a4373	n05_w06_012_slod_children1	game-files
 0a3a46a4	DLC_MP_HIPS_M_FEET1_9	tarekmania
+0a3a5ff8	vehiclemod_banshee_bonnet_02	game-files
 0a3a6090	COVFLAG_TREE	asm512
 0a3a60a5	ambient@scenarios@stand@clean@table@male_a@average@stand_enter	ahmed605,durtyfree,game-files
 0a3a662a	int_hse_8_gfa_a1	ahmed605,game-files
@@ -68599,6 +68880,7 @@ hash	names	sources
 0a3a88f5	SP_F_LOWR_5_15	tarekmania
 0a3a97cd	montagne_diffuser_histr_10_mid.#ft	game-files
 0a3a9eb4	RenameEntry	tarekmania
+0a3aa816	vehiclemod_rim_race_038	game-files
 0a3aac1c	cometretro_fuel_cap_mod_mid	ahmed605,game-files
 0a3abd13	story000_14056	ahmed605
 0a3ac13e	kompromisslose	tarekmania
@@ -68955,6 +69237,7 @@ hash	names	sources
 0a482d41	DLC_MP_GR_F_BERD_2_19	tarekmania
 0a4842ad	n06_w13_014_hd.#dr	game-files
 0a485106	prop_am_folder_stack_04a	ahmed605,durtyfree,game-files
+0a486adb	vehiclemod_lowline_splitter_histr_08	game-files
 0a4875b4	head_mr1_cau_207_m_eyes_full+hi	game-files
 0a487805	cin@coa_dog_int_p2_t04-6	ahmed605,game-files
 0a488775	n03_e04_009_hd	ahmed605,durtyfree,game-files
@@ -69258,6 +69541,7 @@ hash	names	sources
 0a544cec	Yv4N	tarekmania
 0a545a67	lo_lowlands/tw5/tw5_occl	ahmed605
 0a547ec6	marshall_whiplight_offr_mnt_01_x1_mid.#ft	game-files
+0a548a63	slotid_vmod_manana_base_bonnet	game-files
 0a548d7b	AVCEventNetworkPlayerActivatedSpecialAbility	tarekmania
 0a54952e	n03_w01_placement_instances_med_34	game-files
 0a549bf8	s07_w06_011_hd.#dr	game-files
@@ -69641,6 +69925,7 @@ hash	names	sources
 0a61ed4f	stairs_var_02_facial	tarekmania
 0a61fc62	sofa_standing_franklin	tarekmania
 0a61fe8b	s06_e02_20	ahmed605,game-files
+0a61fefd	vehiclemod_cliffhanger_seat_dside_01	game-files
 0a61ffa9	n19_w09_012_slod_children1.#bdr	game-files
 0a6205d0	ant/dummy	ahmed605
 0a620781	gameplay@interaction_ped@carry@dog_malinoisbelgian@pickup_body@lt	ahmed605,durtyfree,game-files
@@ -70264,6 +70549,7 @@ hash	names	sources
 0a78f6b8	n10_w17_012_slod_children1.#bdr	game-files
 0a78f9e4	DHF_ADAA	tarekmania
 0a78fd00	gameplay@sports@fishing@shore_female@unhook@fish_sml@porgy@idle	ahmed605,durtyfree,game-files
+0a78fe53	slotid_vmod_akane_base_bumper_f	game-files
 0a790855	ANIML_FBAE	tarekmania
 0a790a7e	s04_w14_22	ahmed605,game-files
 0a7918c5	tBF_DisableSeekDueToLineOfSight	tarekmania
@@ -72002,10 +72288,12 @@ hash	names	sources
 0abbafd1	story000_4238	ahmed605
 0abbccc1	cin@csc_stu_plane_int_p2_t03_x1-4	ahmed605,game-files
 0abbcf0e	s15_e04_001_slod_children.#dd	ahmed605
+0abbd983	vehiclemod_dorado_roof_att_offr_mnt_03	game-files
 0abbdaa0	gameplay@combat@weapon@grip@primary@thrown@cylinder@normal@female_172@rh	ahmed605,durtyfree,game-files
 0abbe33d	int_grg_7_gfa_bespoke_h14	ahmed605
 0abbe340	cin@clb_video_mcs4_race_to_rude_fan_p1_t05-9	ahmed605,game-files
 0abbeb36	MP_MP_Biker_Tat_044_F	tarekmania
+0abbedcd	vehiclemod_dubsta_roof_att_retro_xlrg_09	game-files
 0abbef8f	nb_45b_23.#bn	game-files
 0abc0f5b	Hot	asm512,openrage,tarekmania
 0abc14ca	lo_lkl_cable_lo_lkl_occl_spline_01_42	ahmed605,durtyfree,game-files
@@ -73152,6 +73440,7 @@ hash	names	sources
 0ae92326	nm19_clb1b_df_structure_gipxy.#dr	game-files
 0ae9264f	int_hse_2_gfa_bedroom2_mo_01.#dr	game-files
 0ae927bd	weed_spraybottle_stand_kneeling_01_inspectorfemale	tarekmania
+0ae928d7	vehiclemod_coquette_diffuser_histr_19	game-files
 0ae92ecd	SHOOTINGRANGE_ID_24_SG79967 | shootingrange_id_24_sg79967	ahmed605,game-files,gta6-text-lang,save-garage,viceviewervi
 0ae9309b	_SET_UI_LAYER	tarekmania
 0ae941f1	sb40_bar1b_room_gfa_lobby_lp.#dr	game-files
@@ -73337,6 +73626,7 @@ hash	names	sources
 0af03413	prop_am_light_chandelier_semiflush_14a_batchlod.#dr	game-files
 0af03a1e	n09_w06_12_waterveg.#dr	game-files
 0af03e6b	PSP_Marsh_Perschars_Places_SSF | psp_marsh_perschars_places_ssf	ahmed605,game-files,viceviewervi
+0af03fe5	vehiclemod_animus_diffuser_histr_07	game-files
 0af0544f	ganado_intakes_hrmu_filter_06_hi	ahmed605,game-files
 0af056e8	n05_w09_placement_instances_med_40	game-files
 0af05774	s15_w16_43	ahmed605,game-files
@@ -73645,6 +73935,7 @@ hash	names	sources
 0afc0ea8	n05_e05_057_lod	durtyfree
 0afc0f89	navmesh[181][220]	ahmed605,game-files
 0afc1a20	veg_bush_ivy_med_03_batchlod	ahmed605,durtyfree,game-files
+0afc23ed	vehiclemod_coquette4_roof_scoop_histr_06	game-files
 0afc2e67	lo_rtrk_04_water_slod	durtyfree
 0afc3137	mp_fm_branding_028_F	tarekmania
 0afc3f09	Gargoyle	tarekmania
@@ -73744,6 +74035,7 @@ hash	names	sources
 0aff8c6c	bkr_prop_moneypack_01a	tarekmania
 0aff8d79	n18_w11_47	ahmed605,game-files
 0aff9d54	mint_widget_inv_u_jersey_footb_eris_t	ahmed605,durtyfree,game-files
+0affa0f9	vehiclemod_sentinelclassic2_dmg_mod_bumper_r_002	game-files
 0affa424	navmesh[185][238]	ahmed605,game-files
 0affa639	int_con_3_gfa_bespoke_ea12	ahmed605
 0affa813	DLC_MP_FIXER_F_JBIB_13_0	tarekmania
@@ -74374,6 +74666,7 @@ hash	names	sources
 0b1778e1	rim_offroad_004.#dr	game-files
 0b177af1	s08_w03_12.#bn	game-files
 0b177ef8	s06_w14_012_hd	ahmed605,durtyfree,game-files
+0b178c79	vehiclemod_stanierg2_intakes_mu_01	game-files
 0b178e18	LN3	tarekmania
 0b17992e	s08_w09_055_hd.#dr	game-files
 0b179a22	n12_w02_047_hd.#dr	game-files
@@ -74544,6 +74837,7 @@ hash	names	sources
 0b1d87e1	WEED_AMAC	tarekmania
 0b1d8ff9	char_quadrupedbounds_mediumdog_torso_coyote.#ft	game-files
 0b1d9fe4	cin@bil_preci_mcs1_billionaire_returns_p1_t07-20	ahmed605,game-files
+0b1dad24	vehiclemod_drafter_roof_scoop_histr_09	game-files
 0b1db1b2	story000_8540	ahmed605
 0b1dbea0	w_pi_girardi_01_slide_01	ahmed605,durtyfree,game-files
 0b1dbf0a	prop_am_beer_stock_04d_batchlod	ahmed605,durtyfree,game-files
@@ -74748,6 +75042,7 @@ hash	names	sources
 0b2588dc	_cooldownId	openrage
 0b258b16	gameplay@locomotion@male_generic@combat@crouching@walk_circling@ta	ahmed605,durtyfree,game-files,viceviewervi
 0b258eb4	nb_lel_road_2_c_metb_01	ahmed605,durtyfree,game-files
+0b25a030	slotid_vmod_kamacho_base_exhaust	game-files
 0b25a03a	nb_03_11	ahmed605,game-files
 0b25a4e1	LOS_SANTOS_VANILLA_UNICORN_03_BACK_ROOM	tarekmania
 0b25adb3	textile_tramps	lynxnathan,tarekmania
@@ -74776,6 +75071,7 @@ hash	names	sources
 0b268ff5	n06_w13_placement_instances_med_56	game-files
 0b26920d	prop_am_bin_18d_coke.#ft	game-files
 0b2692f8	ambient@scenarios@shared@layered_base@male@angry@lo	ahmed605,durtyfree,game-files
+0b269518	vehiclemod_dominator9_intakes_mu_02a	game-files
 0b269ab2	veg_debris_roots_sml_04.#ft	game-files
 0b26a819	int_con_1_gfa_ma22	ahmed605
 0b26ac3e	n09_w17_061_lod	durtyfree
@@ -74876,6 +75172,7 @@ hash	names	sources
 0b2a29cf	FAM1_FSAI	tarekmania
 0b2a2cfb	s11_w12_003_slod_children0	game-files
 0b2a2f7d	AVCAnimSceneManager	tarekmania
+0b2a376c	vehiclemod_drafter_roof_att_histr_mnt_01	game-files
 0b2a3a05	n14_w14_022_hd	ahmed605,durtyfree,game-files
 0b2a3ce0	n09_w05_94.#bn	game-files
 0b2a40a9	prop_am_sign_lo_shc_portgellhorn_01a.#ft	game-files
@@ -75647,6 +75944,7 @@ hash	names	sources
 0b480668	n01_w17_025_lod	durtyfree
 0b4809d8	n01_w16_025_hd.#dr	game-files
 0b482869	gameplay@combat@generic@normal@stand@loco@normal@neutral@item_small_light_1h@1h_shldr_lo@rh@run	ahmed605,durtyfree,game-files
+0b482cc9	slotid_vmod_fcr_base_seats	game-files
 0b483b53	lo_rtrk01_mil_1_gfa_srv_corridor_1_lp	ahmed605,durtyfree,game-files
 0b4842b7	int_lab_1_gfa_b_room_sea_tr03_aliens_01.#dr	game-files
 0b485a32	slamvan_dmg_mod_wing_rf_002.#ft	game-files
@@ -75782,6 +76080,7 @@ hash	names	sources
 0b4cc075	DLC_MP_LOW2_M_JBIB_5_14	tarekmania
 0b4cc3d3	BITSET	asm512
 0b4cc46b	MovingEdgeTestEndYOffset	lynxnathan,tarekmania
+0b4cc532	vehiclemod_walton_towbar_offr_02	game-files
 0b4cc82a	tw5_07_bnk1b_gf_serverroom_detail.#dr	game-files
 0b4cc88f	digger_cylinder_tarnished_light_overlay.#dr	game-files
 0b4ccef4	ss_03_shell_01	ahmed605,game-files
@@ -75981,6 +76280,7 @@ hash	names	sources
 0b544a58	waterfogatlas-1065	ahmed605
 0b545085	s01_w10_007_slod_children	ahmed605
 0b5452f0	n03_w03_placement_instances_med_23	game-files
+0b545b97	vehiclemod_xls_roof_att_retro_lrg_03	game-files
 0b545fde	core_5397	ahmed605
 0b546d6b	rim_lowrider_004_mid	ahmed605,game-files
 0b54730d	bXb	tarekmania
@@ -76027,6 +76327,7 @@ hash	names	sources
 0b5610b7	RH2A_TRAIN	tarekmania
 0b5625c4	DLC_MP_H4_M_SPECIAL_0_13	tarekmania
 0b5627b1	w_ex_flashbang_body_01.#ft	game-files
+0b5633bd	vehiclemod_coquette4_roof_att_histr_mnt_07	game-files
 0b563734	n07_w04_040_hd	ahmed605,durtyfree,game-files
 0b563790	sn34_hsp1b_room_stairs_54_shell.#dr	game-files
 0b56425c	shoessports_mr1_003_low_fh_full	ahmed605,durtyfree,game-files
@@ -76322,6 +76623,7 @@ hash	names	sources
 0b60c346	E_PRIORITY_SHOCKING_PURSUIT	openrage
 0b60c918	FCMA_CSAG	tarekmania
 0b60d20d	waterfogatlas-1649.#td	ahmed605
+0b60d26a	vehiclemod_double_mudguard_r_allbk_01	game-files
 0b60d2ba	SPAWNPOINTS_IS_SEARCH_COMPLETE	tarekmania
 0b60df16	LowerRoof	asm512,openrage
 0b60eca5	s12_w19_41.#bn	game-files
@@ -76413,6 +76715,7 @@ hash	names	sources
 0b647a4c	s15_w06_039_hd	ahmed605,durtyfree,game-files
 0b64802c	Chumash_14_Cops	tarekmania
 0b648762	n08_w07_placement_instances_med_72	game-files
+0b64a14c	vehiclemod_carbonrs_windshield_01	game-files
 0b64aa6a	CBRAD_CBAA	tarekmania
 0b64aeb4	fh_shl_07_instances_long_lod_34	ahmed605
 0b64b15f	ma_sps_01_bbd_03a	ahmed605,durtyfree,game-files
@@ -76438,6 +76741,7 @@ hash	names	sources
 0b653c4c	C3D	tarekmania
 0b654884	FrontLeft | frontleft	openrage
 0b654fbb	s06_w01_030_hd	ahmed605,durtyfree,game-files
+0b656280	slotid_vmod_dominator7_base_splitter	game-files
 0b65689a	stanierg2_aerial_lr_mnt_03_hi	ahmed605,game-files
 0b656be1	nb_tpk_04_am_e_water_scum_algae_gen_a_cln.#dr	game-files
 0b65711c	YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGKSURBVDhPjZM7T8JQFMfP4GpiGFhcGBwddPBVkBK0kKhR	tarekmania
@@ -76704,6 +77008,7 @@ hash	names	sources
 0b6e6f98	ma_sqr_03_metal_barrier_1a.#dr	game-files
 0b6e7149	coverregion[268][270]	ahmed605,game-files
 0b6e78b7	s03_e05_045_hd.#dr	game-files
+0b6e7980	slotid_vmod_hellion_base_bumper_r	game-files
 0b6e7b56	n03_w04_28.#bn	game-files
 0b6e81bb	n16_w14_002_hd	ahmed605,durtyfree,game-files
 0b6e85d6	prop_am_sign_flag_usedcar_01a_batchlod.#dr	game-files
@@ -77067,6 +77372,7 @@ hash	names	sources
 0b7a9f61	vectre_roof_att_histr_sml_09_hi.#ft	game-files
 0b7aa334	n15_w12_016_hd.#dr	game-files
 0b7aa56b	s03_w08_26.#bn	game-files
+0b7ac2d9	slotid_vmod_declasse500_base_bumper_r	game-files
 0b7ac4ef	STAGD_COAG	tarekmania
 0b7ad05d	s01_e04_028_hd.#dr	game-files
 0b7ad2c1	HEI4_CELEBRATION_CHEERS_MUSIC	tarekmania
@@ -77133,6 +77439,7 @@ hash	names	sources
 0b7cfa64	n05_e05_6	ahmed605,game-files
 0b7d0546	AT_Griefing	lynxnathan,tarekmania
 0b7d0a0a	DLC_MP_APA_F_FEET_2_0	tarekmania
+0b7d17cc	vehiclemod_youga2_dmg_mod_bumper_f_003	game-files
 0b7d1d60	chavosxs_bumf_canards_r_histr_25_hi	ahmed605,game-files
 0b7d2196	ds_rail_metrom_ds_station3	ahmed605,durtyfree,game-files
 0b7d312b	presi	tarekmania
@@ -77183,6 +77490,7 @@ hash	names	sources
 0b7f110f	levels/americas/map/terrain/s01_e05_s04_e08/s01_e05_s04_e08_terrain_images_merged.rpf	viceviewervi
 0b7f1585	keyStrength	openrage
 0b7f2175	tSCRIPT_TASK_MOUNT_ANIMAL	tarekmania
+0b7f2ce7	slotid_vmod_xls_base_spoiler	game-files
 0b7f4835	burrito_dmg_grille_06_hi.#ft	game-files
 0b7f520e	xE78503B10C4314E0	tarekmania
 0b7f5874	tw10_cable_tw10_occl_tw10_mesh_1.#dr	game-files
@@ -77277,6 +77585,7 @@ hash	names	sources
 0b826768	tailgater2_skirt_split_l_histr_01.#ft	game-files
 0b826af7	n17_w07_008_slod_children0.#bdr	game-files
 0b827222	n08_w14_16.#bn	game-files
+0b82804e	vehiclemod_granger_bullbar_offr_01d	game-files
 0b82932f	n11_w10_89.#bn	game-files
 0b82a32c	prefab_am_policetape_door_03_cloth_batchlod.#dr	game-files
 0b82bc66	cin@bil_pent_int1a_p0c_t00	ahmed605,durtyfree,game-files
@@ -78806,6 +79115,7 @@ hash	names	sources
 0bbab94f	s11_w05_placement_instances_long_11	game-files
 0bbacfad	vstr_towing_histr_06_hi	ahmed605,game-files
 0bbadfce	Dat151ShoeList	tarekmania
+0bbae992	vehiclemod_manchez_forks_offrbk_02	game-files
 0bbaf6a6	MaxSeverity	asm512
 0bbb019b	cin@csc_eco_final_mcs1_egg_hatch_p2_t02_x2-7	ahmed605,game-files
 0bbb094c	clothing_color_variant_0427	save-garage
@@ -78852,6 +79162,7 @@ hash	names	sources
 0bbc832b	n07_w03_52	ahmed605,game-files
 0bbc9506	n09_w10_014_hd.#dr	game-files
 0bbcb4c3	s02_w03_008_slod_children2.#bdr	game-files
+0bbcbbf9	vehiclemod_alvinov1_mudguard_f_sprtbk_02	game-files
 0bbcbed2	prop_am_excon_library_01a.#ft	game-files
 0bbcc33d	tw3_23_off1b_cables_warehouse_1.#dr	game-files
 0bbcc7ca	s05_w05_s08_w08_bvh	viceviewervi
@@ -79106,6 +79417,7 @@ hash	names	sources
 0bc73916	veg_pot_floral_lrg_01_wall	ahmed605,durtyfree,game-files
 0bc7476f	DLC_MP_SUM_F_BERD_4_1	tarekmania
 0bc74da7	s13_w05_placement_instances_21	game-files
+0bc7523a	vehiclemod_neon_spoiler_histr_37	game-files
 0bc75335	tw2_13_0.#bn	game-files
 0bc754a6	buffalo6_bumf_canards_r_histr_02_mid.#ft	game-files
 0bc75c6a	story000_16177	ahmed605
@@ -79180,6 +79492,7 @@ hash	names	sources
 0bca2a4e	rancher_bumr_01_hi.#bft	game-files
 0bca37b4	core_51	ahmed605,game-files
 0bca3cf9	schafters_bumr_offr_02	ahmed605,durtyfree,game-files
+0bca3d1c	vehiclemod_cmn_plaque_lr_short_10	game-files
 0bca3efd	s03_w10_34	ahmed605,game-files
 0bca4517	sn_02_2.#bn	game-files
 0bca4ba1	navmesh[161][333]	ahmed605,game-files
@@ -79572,6 +79885,7 @@ hash	names	sources
 0bd8fe44	NumRules	tarekmania
 0bd9051b	G9_UnknownsOffset	tarekmania
 0bd90834	tw5_lod_14_15_slod3	durtyfree
+0bd914a1	vehiclemod_yosemite_towbar_offr_03	game-files
 0bd9167a	dominator7_bumf_offr_04.#ft	game-files
 0bd91edb	REQUEST_CONTROL_EVENT	tarekmania
 0bd92bc8	vi_road_bridge_k.#dr	game-files
@@ -79947,6 +80261,7 @@ hash	names	sources
 0be6b803	n19_w05_005_slod_children1	game-files
 0be6bdbf	FCMJ_CTAC	tarekmania
 0be6ca7e	head_mr1_cau_206_m_eyes_full+hi	game-files
+0be6cb79	vehiclemod_gresleyxt_aerial_lr_mnt_05	game-files
 0be6d31e	tailgater2_roof_scoop_histr_07	ahmed605,durtyfree,game-files
 0be6d798	n16_w07_008_hd.#dr	game-files
 0be6d92b	bison1800_int_pol_f_lightmount_01_mid.#ft	game-files
@@ -80311,6 +80626,7 @@ hash	names	sources
 0bf41e1f	n07_w03_60.#bn	game-files
 0bf43061	NETWORK_HASH_FROM_GAMER_HANDLE	tarekmania
 0bf4482b	s11_w15_011_slod_children.#dd	ahmed605
+0bf45981	vehiclemod_parkland_nplate_derby_01	game-files
 0bf45bff	n10_e03_031_hd.#dr	game-files
 0bf46891	airtug_interior_bounds	ahmed605
 0bf4692f	n09_e02_016_hd.#dr	game-files
@@ -80389,6 +80705,7 @@ hash	names	sources
 0bf748ed	SOL1_BHAK	tarekmania
 0bf75277	nb_43_instances_med_10	ahmed605
 0bf76384	s16_w17_048_hd	ahmed605,durtyfree,game-files
+0bf769a0	vehiclemod_landstalker2_roof_att_retro_xlrg_09	game-files
 0bf76bc2	LogiLedInit	tarekmania
 0bf77f24	bk_04_int_ph_curtains_balcc_des_03_slod.#dr	game-files
 0bf78d91	n03_w14_012_slod_children2	game-files
@@ -80527,6 +80844,7 @@ hash	names	sources
 0bfc959d	map/terrain/n13_w05_n16_w08/n14_w05	ahmed605
 0bfc964c	navmesh[201][286]	ahmed605,game-files
 0bfc97e6	complex64	openrage
+0bfca6d8	slotid_vmod_primo_base_livery	game-files
 0bfcbaa4	s07_w07_058_hd.#dr	game-files
 0bfcbe66	n10_w03_placement_instances_16	game-files
 0bfcc094	_NETWORK_EARN_FROM_BB_EVENT_BONUS	tarekmania
@@ -80651,6 +80969,7 @@ hash	names	sources
 0c012932	A_F_Y_CarClub_01_R2PVG	tarekmania
 0c012f6a	n02_e05_44	ahmed605,game-files
 0c0134e8	tw7_27_16.#bn	game-files
+0c01459f	vehiclemod_cmn_plaque_lr_09	game-files
 0c0157a5	data/scenario/layouts/Custom | data/scenario/layouts/custom	ahmed605,game-files,viceviewervi
 0c016e05	red3	tarekmania
 0c016e73	ds_07b_vfx_water_01_a.#dr	game-files
@@ -80871,6 +81190,7 @@ hash	names	sources
 0c09ddc9	player_transition	tarekmania
 0c09f83b	n03_w14_021_hd.#dr	game-files
 0c09f8bf	DLC_MP_ARENA_M_SPECIAL_3_20	tarekmania
+0c09ffba	vehiclemod_bobcatxl_towbar_offr_02	game-files
 0c0a0081	tulip2_nplate_derby_01_hi.#ft	game-files
 0c0a1f5a	ma_sqr_03_storagetanks_02stairblocker	ahmed605,durtyfree,game-files
 0c0a2160	DefaultOpenDoorStartPhase	lynxnathan,tarekmania
@@ -80956,6 +81276,7 @@ hash	names	sources
 0c0e459f	ma_sps_06_lpl_signs_02.#dr	game-files
 0c0e5446	int_mot_4_tub_curtain_cloth.#dr	game-files
 0c0e54c6	DLC_MP_SMUG_M_SPECIAL_12_8	tarekmania
+0c0e5d57	vehiclemod_impaler5_wheeliebar_mu_01	game-files
 0c0e6236	s09_w08_placement_instances_med_27	game-files
 0c0e6718	Multiply:	tarekmania
 0c0e693c	mtl_mont_mcs4_switch_robbery_p1a2_t02_x2	ahmed605
@@ -81346,6 +81667,7 @@ hash	names	sources
 0c1d9c63	n12_w18_007_slod_children2	game-files
 0c1d9f24	arms2LegsSync	tarekmania
 0c1da1c7	s13_w01_s16_w04/s15_w03	ahmed605
+0c1dd5b1	slotid_vmod_deviant_base_exhaust	game-files
 0c1dd8c5	AlternateBeJackedFromOutSideClipId	lynxnathan,tarekmania
 0c1de18d	ZnAK	tarekmania
 0c1deb08	s04_w07_003_slod_children.#dd	ahmed605
@@ -81378,6 +81700,7 @@ hash	names	sources
 0c1ee30e	hc_cs_manuel_head_mr1_lat_000_m_lod	ahmed605,game-files
 0c1eef69	ambient@scenarios@creatures@land@mammal@fox@dig@react_look@loop	ahmed605,durtyfree,game-files
 0c1eef6a	crm_dog_terrieryorkshirestray_m_00.#ft	game-files
+0c1ef9d0	vehiclemod_lowline_splitter_histr_25	game-files
 0c1efa86	DLC_MP_FIXER_M_LEGS_4_0	tarekmania
 0c1f0394	bison3800_bumr_offr_02.#ft	game-files
 0c1f0a65	sn_22_cornerb_18	ahmed605,durtyfree,game-files
@@ -81696,6 +82019,7 @@ hash	names	sources
 0c2afaf3	R:5	tarekmania
 0c2b023e	gameplay@vehicles@industrial@in_seat@train@traincar2@ext_right@normal@shuffle@to_on_board	ahmed605,durtyfree,game-files
 0c2b040f	SP_M_EYES_7_7	tarekmania
+0c2b0b22	vehiclemod_primo_bumr_derby_01	game-files
 0c2b2ef6	app_fitness_navigation_bar	viceviewervi
 0c2b3455	ma_sfm_02_frm_ind_airp_22_06	ahmed605,durtyfree,game-files
 0c2b48d4	cin@csc_stu_stadm_int_p2_t03_x1-9	ahmed605,game-files
@@ -81764,6 +82088,7 @@ hash	names	sources
 0c2d9167	FlowStateSaveData	openrage
 0c2da1ec	AVCEventNetworkInviteAccepted	tarekmania
 0c2dbd99	ky_34_trailer_yellow_net.#dr	game-files
+0c2dd0b6	vehiclemod_aphid_forks_offrbk_05	game-files
 0c2dd45c	n07_w03_055_hd.#dr	game-files
 0c2ddd07	hrabstwa	tarekmania
 0c2dde5d	core_1522	ahmed605
@@ -81842,11 +82167,13 @@ hash	names	sources
 0c310068	cin@coa_raid_mcs5_airlift_product_p1_t01_x2-5	ahmed605,game-files
 0c310553	po_01d_po_03_shed07_02_cloth.#dr	game-files
 0c310648	gameplay@vehicles@driveby@boat@speed@default@rear_right@long_gun@ext@backward@rh@transitions@aim_sweep_right_bwd_to_fwd	ahmed605,durtyfree,game-files
+0c3109cd	slotid_vmod_ragno_base_body_kit	game-files
 0c31128e	int_drg2b_bed_prx.#dr	game-files
 0c3125c5	s02_e03_slod2_children.#dd	ahmed605
 0c312c6e	jugular_roof_att_histr_mnt_04_mid.#ft	game-files
 0c314187	PSP_NorthBeach_Perschars_Peds_LEL | psp_northbeach_perschars_peds_lel	ahmed605,game-files,viceviewervi
 0c3152da	x45BBCBA77C29A841	tarekmania
+0c315699	vehiclemod_montagnexl_skidplate_offr_12	game-files
 0c315c21	n07_w06_002_hd	ahmed605,durtyfree,game-files
 0c317396	LayerB	lynxnathan,tarekmania
 0c3173c3	MP_Val_F_Tshirt_K	tarekmania
@@ -81906,6 +82233,7 @@ hash	names	sources
 0c337d1d	Format32bppBGRA	tarekmania
 0c338680	n17_w06_014_slod_children1	game-files
 0c3391b9	s15_w17_placement_instances_med_8	game-files
+0c339500	vehiclemod_fr36_splitter_histr_01	game-files
 0c3396f8	OffroadMin	openrage
 0c339a5b	s07_w15_slod2_children	ahmed605
 0c33a89a	rim_race_014.#dr	game-files
@@ -81929,6 +82257,7 @@ hash	names	sources
 0c3439ad	bk_03_slod_children_bk_03_carpak_planter_orange_a_lod_cln	durtyfree
 0c34430c	story000_1672	ahmed605
 0c3447b1	s08_w15_003_slod_children0.#bdr	game-files
+0c3447e0	vehiclemod_rim_hotrod_007	game-files
 0c345732	nm_25_build_03_awning_tiles.#dr	game-files
 0c345dd3	gameplay@vehicles@transitions@target@boats@speeder700gt@rear_left	ahmed605,durtyfree,game-files
 0c346777	SSS_SURF	tarekmania
@@ -81958,6 +82287,7 @@ hash	names	sources
 0c357dee	SuspectAtScene	asm512
 0c358478	prefab_am_balustrade_b_01_batchlod	ahmed605,durtyfree,game-files
 0c358ebf	n05_e05_005_slod_children0	game-files
+0c3590cb	slotid_vmod_caracara4x4_base_livery	game-files
 0c35917c	grid_girl_a	tarekmania
 0c359c64	n09_w11_012_slod_children1	game-files
 0c359e15	SP_F_LOWR_13_7	tarekmania
@@ -82128,6 +82458,7 @@ hash	names	sources
 0c3b371d	ambient@scenarios@creatures@land@mammal@dog@medium@dog_grieving@resting@react_look@enter	ahmed605,durtyfree,game-files
 0c3b4110	truckbeds_tipper_04_lrg_tarp_hi	ahmed605,game-files
 0c3b4232	int_grg_13_gfa_p17.#bdr	ahmed605
+0c3b763e	vehiclemod_gauntlet5_dmg_mod_bumper_r_002	game-files
 0c3b8bb1	ambient@scenarios@sit@ground@drink@female_a@average@idles@idle_med	ahmed605,durtyfree,game-files
 0c3b92c8	PathNodeLinkFlags18CheckBox	tarekmania
 0c3b9423	terrain/s01_w09_s04_w12/s02_w12	ahmed605
@@ -82893,6 +83224,7 @@ hash	names	sources
 0c58ef61	n06_w06_17.#bn	game-files
 0c58fee0	n02_w07_placement_instances_long_lod_2	game-files
 0c58fef0	thrax_bonnet_02_mid	ahmed605,game-files
+0c590276	vehiclemod_dominator7_splitter_01	game-files
 0c5903be	DLC_MP_BH_F_SPECIAL_11_4	tarekmania
 0c5903fb	cs_x_rublrga	tarekmania
 0c5904dc	prop_am_knife_cleaver_01a	ahmed605,durtyfree,game-files
@@ -82965,6 +83297,7 @@ hash	names	sources
 0c5b8ae3	tw4_31_instances_2	ahmed605,game-files
 0c5b97dd	spr_ss_07	ahmed605
 0c5b9801	n09_e01_005_slod_children3.#bdr	game-files
+0c5b9eb3	vehiclemod_intruder_roof_att_histr_sml_12	game-files
 0c5bb2f3	dn_26	ahmed605,game-files,viceviewervi
 0c5bbde7	n07_e05_22.#bn	game-files
 0c5bd727	tw10_09b_37	ahmed605,game-files
@@ -83121,6 +83454,7 @@ hash	names	sources
 0c613c38	ma_sfm_15_9	ahmed605,game-files
 0c61466b	lo_fts_road_tw10_span_brdg_02	ahmed605,durtyfree,game-files
 0c614e52	vi_13_118.#bn	ahmed605
+0c615662	vehiclemod_growler_spoiler_histr_34	game-files
 0c6156fa	s03_w17_placement_instances_med_10	game-files
 0c61585f	Ki4hqH3	tarekmania
 0c6162c0	n03_w07_009_slod_children1	game-files
@@ -83318,6 +83652,7 @@ hash	names	sources
 0c681770	ydKVLV	tarekmania
 0c681f69	ma_cfm03_grg1b_int_grg2b_roomshell_1.#dr	game-files
 0c6822f7	dn_05b_block_04_shell_branding_12	ahmed605,durtyfree,game-files
+0c6824c6	vehiclemod_rim_lowrider_006	game-files
 0c682862	s10_w15_035_hd	ahmed605,durtyfree,game-files
 0c682c19	n04_e03_23	ahmed605,game-files
 0c6830ea	char_bipedbounds_male_shoessneakers_mr1_059_low_fh_full	ahmed605,durtyfree,game-files
@@ -83899,6 +84234,7 @@ hash	names	sources
 0c7d84fa	bkr_id1_11_interior_id1_11_tunnel3_int	tarekmania
 0c7d9474	streetartaholtrashloc024	save-garage
 0c7d9981	phone_couch_female_idle_phone	tarekmania
+0c7dafd4	slotid_vmod_dominator7_base_livery	game-files
 0c7dd103	cin@air_final_int_p2_t01-4	ahmed605,game-files
 0c7dd497	DLC_MP_H4_F_PRIGHT_WRIST_0_5	tarekmania
 0c7ddc9f	x92EF6E04	tarekmania
@@ -84039,6 +84375,7 @@ hash	names	sources
 0c82abd9	s01_w05_s04_w08/s03_w05	ahmed605
 0c82bd7d	JsIG	tarekmania
 0c82c387	MCH2_CRAO	tarekmania
+0c82c6e1	vehiclemod_esskey_mudguard_f_allbk_03	game-files
 0c82ce89	lo_orc02_gas_1_gfa_of_1_lp.#dr	viceviewervi
 0c82d6bf	nb_lel_01_instances_long_hd_3	ahmed605
 0c82ea0a	vehiclechargepoint_nb_nrb_01_sg105302	game-files,viceviewervi
@@ -84094,6 +84431,7 @@ hash	names	sources
 0c8528f7	s05_w10_17	ahmed605,game-files
 0c85290a	UNUSED_17	asm512,openrage
 0c85323b	OverrideStructure	asm512
+0c853629	vehiclemod_sugoi_spoiler_histr_27	game-files
 0c8536ba	nb_01_44.#bn	game-files
 0c853ce3	prop_fire_driser_4b	tarekmania
 0c8546fe	Conversational	openrage
@@ -84337,6 +84675,7 @@ hash	names	sources
 0c8f8702	SP_M_LEFT_WRIST_2_2	tarekmania
 0c8f8cd4	cin@int_air_mcs5_heli_damaged_start_boat_chase_p2_t03-3	ahmed605,game-files
 0c8fa339	REARR_AYAA	tarekmania
+0c8fa64d	vehiclemod_sovereign107_sissybar_allbk_02	game-files
 0c8fc002	LOCATION_PEACOCKBAYINK_NAME	gta6-text-lang
 0c8fc207	shirtcuban_mr1_004_regular_o_oc_un_short_full+hi	game-files
 0c8fcdf9	cin@rob_death_int_p1a2_t03	ahmed605,durtyfree,game-files
@@ -84527,6 +84866,7 @@ hash	names	sources
 0c9652aa	minmaxheight/tile_1_39	game-files
 0c9654fe	ap_04_airport_roadsign_wf_04.#dr	game-files
 0c9658ed	dn_04_b1_balconydivide_b_cln.#dr	game-files
+0c965aaf	slotid_vmod_windsor2_base_exhaust	game-files
 0c9661d9	jessie_ig_1_p8_thingsareallreallycool_4	tarekmania
 0c96725c	s10_e01_004_hd	ahmed605,durtyfree,game-files
 0c96739c	xm25_avi6_shutters_mcs2a	tarekmania
@@ -84992,6 +85332,7 @@ hash	names	sources
 0ca721b8	lo_gang_guardia_gun2h_guard_scenarios_equipped	openrage
 0ca73636	sf_prop_sf_bracelet_01a	tarekmania
 0ca73ca5	head_fr1_cau_037_m_eyes_full	ahmed605,durtyfree,game-files
+0ca744a6	slotid_vmod_coquette_base_livery	game-files
 0ca74cbf	n05_w09_n08_w12/n05_w12	ahmed605
 0ca74cce	s06_w13_placement_instances_long_lod_7	game-files
 0ca74cd4	s12_w12_035_hd	ahmed605,durtyfree,game-files
@@ -85040,6 +85381,7 @@ hash	names	sources
 0ca9460f	CBaseStatsSaveStructure__CIntStatStruct	lynxnathan,tarekmania
 0ca94a22	s09_w08_40.#bn	game-files
 0ca95115	v_ret_ps_bag_01	tarekmania
+0ca9532a	no_belt	save-garage
 0ca964a0	int_grg_3_gfa_bespoke_b9	ahmed605,game-files
 0ca97082	s13_w05_placement_instances_med_4	game-files
 0ca97a68	ss72_ffd_1_gf_ff_mdnlc_01	ahmed605,durtyfree,game-files
@@ -85518,6 +85860,7 @@ hash	names	sources
 0cbb3088	prop_am_conv_noodle_row_01a_batchlod.#dr	game-files
 0cbb36f5	DLC_MP_SUM_M_TORSO_12_0	tarekmania
 0cbb5244	tw4_12_water_slod2	durtyfree
+0cbb60d9	slotid_vmod_mesa_base_bumper_r	game-files
 0cbb621e	m23_2_mp2023_02_additions_sp1_03_reds_dtl	tarekmania
 0cbb7187	leaning_choke_bounty	tarekmania
 0cbb834c	wezobc	tarekmania
@@ -85789,6 +86132,7 @@ hash	names	sources
 0cc69492	gameplay@vehicles@driveby@car@truck@default@front_left@handgun@interior@lh@intro	ahmed605,durtyfree,game-files
 0cc695f9	EXP_TAG_SUBMARINE_BIG	tarekmania
 0cc699ce	AVcamFollowVehicleCameraMetadataDuckUnderOverheadCollisionSettings	tarekmania
+0cc69a40	vehiclemod_dominator9_induction_hrmu_blower_04a	game-files
 0cc69dfc	SP_M_JBIB_5_7	tarekmania
 0cc6b5f2	nb_12_pool_water_01	ahmed605,durtyfree,game-files
 0cc6d529	bison_tb_acc_offr_03a_light_spot_mnt_x4.#ft	game-files
@@ -85959,6 +86303,7 @@ hash	names	sources
 0ccc3b1a	moverdeepsurfacetype/tile_32_17	game-files
 0ccc4353	Geschenk	tarekmania
 0ccc4387	prop_am_fence_chainlink_04d_nc.#ft	game-files
+0ccc5cd5	vehiclemod_zion2_diffuser_histr_14	game-files
 0ccc6959	s09_w04_012_slod_children0.#bdr	game-files
 0ccc7995	n17_w08_004_lod	durtyfree
 0ccc806b	SSn	tarekmania
@@ -86272,6 +86617,7 @@ hash	names	sources
 0cd88b85	hash_0cd88b85_afzorsws_collision	tarekmania
 0cd88f38	n06_e01_placement_instances_med_65	game-files
 0cd89216	nb_13_pool_buildings.#dr	game-files
+0cd89b41	vehiclemod_astron_bumr_offr_02	game-files
 0cd8a17b	n03_w07_26	ahmed605,game-files
 0cd8a199	ds_01b_slod_children8	game-files
 0cd8b255	n14_w08_063_hd	ahmed605,durtyfree,game-files
@@ -86391,6 +86737,7 @@ hash	names	sources
 0cdca186	prop_am_antenna_08a	ahmed605,durtyfree,game-files
 0cdca838	n08_w16_002_hd.#dr	game-files
 0cdcacc8	n11_w07_10.#bn	game-files
+0cdcbb49	slotid_vmod_primo_base_spoiler	game-files
 0cdcc6f0	IK_R_Foot	tarekmania
 0cdcd1b0	shoescourts_fr1_013_slider_sh_full	ahmed605,durtyfree,game-files
 0cdce07d	n03_e03_007_slod_children0	game-files
@@ -86559,6 +86906,7 @@ hash	names	sources
 0ce306c2	CTaskCombatChargeSubtask	tarekmania
 0ce310a4	prefab_am_discbrake_sml_batchlod	ahmed605,durtyfree,game-files
 0ce3130d	s05_w19_026_hd	ahmed605,durtyfree,game-files
+0ce314d3	vehiclemod_chavosxs_splitter_histr_04	game-files
 0ce3211c	n11_w14_placement_instances_med_23	game-files
 0ce3362b	GUd	tarekmania
 0ce33b91	s17_w08_32.#bn	game-files
@@ -86831,6 +87179,7 @@ hash	names	sources
 0ced5639	CMloModelInfo	tarekmania
 0ced67a2	s09_w04_placement_instances_med_22	game-files
 0ced6a60	core_8370	ahmed605
+0ced6b63	vehiclemod_woodland_exhaust_mu_04	game-files
 0ced744b	s15_w09_041_hd	ahmed605,durtyfree,game-files
 0ced7b2d	n08_w16_slod2_children.#dd	ahmed605
 0ced7ef6	dn06_off1b_room_2_blinds	ahmed605,durtyfree,game-files
@@ -87186,6 +87535,7 @@ hash	names	sources
 0cfb0c8a	UI_EVENT_CHANNEL_PAUSE_MENU	asm512
 0cfb1d19	nafjMj6fJzaaAAV1GyeOYmW7Nz6fAABgNj6i1N	tarekmania
 0cfb1d8d	s06_w16_038_hd	ahmed605,durtyfree,game-files
+0cfb3de8	vehiclemod_caracara4x4_skidplate_offr_08	game-files
 0cfb4454	ky_41_22	ahmed605,game-files
 0cfb47fd	boatLowLodWakePtFxName	lynxnathan,tarekmania
 0cfb4fd6	BS_2B_CHOPPER_ARRIVES	tarekmania
@@ -87327,6 +87677,7 @@ hash	names	sources
 0d003719	MP_Smuggler_Tattoo_020_M	tarekmania
 0d003ff3	gameplay@interaction_ped@handover@wep_sml_item@hand@receive@partial@stand@1hl	ahmed605,durtyfree,game-files
 0d004e13	mpHeist3_Tat_023_F	tarekmania
+0d005774	vehiclemod_crawler_roof_att_offr_xsml_11	game-files
 0d005cb0	DisableCoverToCoverRotationScaling	lynxnathan,tarekmania
 0d006804	DLC_MP_GR_M_TORSO_27_5	tarekmania
 0d006e6b	n02_w15_16.#bn	game-files
@@ -87371,6 +87722,7 @@ hash	names	sources
 0d01e583	n06_w13_004_slod_children2	game-files
 0d01f8ee	s02_w04_060_hd.#dr	game-files
 0d020d05	HeadlightDistMult	tarekmania
+0d020dcd	vehiclemod_buffalo6_diffuser_histr_09	game-files
 0d0214b8	story000_807	ahmed605
 0d02162d	axsel	tarekmania
 0d021c97	lo_shc_02_instances_long_hd_7	ahmed605
@@ -87384,6 +87736,7 @@ hash	names	sources
 0d0257c5	props/level_design/am_ld_cutscene	ahmed605
 0d026015	s03_w08_027_lod	durtyfree
 0d026a6c	tw4_10_instances_med_1	ahmed605
+0d027a54	vehiclemod_fcr_mudguard_f_allbk_01	game-files
 0d028763	ambient@scenarios@stand@cheer@female_b@average@stand_enter	ahmed605,durtyfree,game-files
 0d029042	dixn_trns_open_to_cntr_d_dix_face	tarekmania
 0d029236	DefaultBarrierArm	tarekmania
@@ -87436,6 +87789,7 @@ hash	names	sources
 0d0468f0	nb_lel_02b_rd01_culvrt_slod	ahmed605,durtyfree,game-files
 0d046d08	nb_cable_nboccl_nb_spline_35	ahmed605,durtyfree,game-files
 0d047145	lo_lkl_cable_lo_lkl_occl_cables_02_12	ahmed605,durtyfree,game-files
+0d04898d	garment_backpacktank_mr1_001_002_001	save-garage
 0d04b466	headphonesover_mr1_005_large_ws00_full+lo	game-files
 0d04b4d7	FNFL_AJAA	tarekmania
 0d04b91c	tw4_08_12.#bn	game-files
@@ -87471,6 +87825,7 @@ hash	names	sources
 0d05d84c	n04_w14_placement_instances_med_43	game-files
 0d05e6a9	s05_e01_023_hd	ahmed605,game-files
 0d05ee9b	ringsassort_fr1_018_small_ws00_full	ahmed605,durtyfree,game-files,viceviewervi
+0d05f431	vehiclemod_bison1800_bumr_offr_08	game-files
 0d05f4e0	coverregion[213][299]	ahmed605,game-files
 0d06009a	n14_w04_001_slod_children2	game-files
 0d0616bb	data/levels/americas/ai/vehiclepoints/speeder.meta	ahmed605,game-files,viceviewervi
@@ -87654,6 +88009,7 @@ hash	names	sources
 0d0cdad5	cine@cine@int_priso_cine_partner_arrested	ahmed605,durtyfree,game-files
 0d0cdc92	ie_cstun_m_00	ahmed605
 0d0ce4bd	rampa_trans_mix_to_mixsway_sync_a_06_v2_t_bottle	tarekmania
+0d0cf06d	vehiclemod_vamos_frame_derby_01	game-files
 0d0cf4fb	Fortschritts	tarekmania
 0d0cfdb5	DLC_MP_SUM2_F_PEYES_0_10	tarekmania
 0d0d0213	PBPD_AAAD	tarekmania
@@ -88183,6 +88539,7 @@ hash	names	sources
 0d21b0a8	s09_w13_043_hd.#dr	game-files
 0d21b0f7	sb31_bnk_1_gf_to_mdnlx_02.#dr	game-files
 0d21b65b	nm_33b_24	ahmed605,game-files
+0d21b93b	tulip_roof_vinyl	game-files
 0d21c20e	n01_w18_35.#bn	game-files
 0d21c87d	ss_66_slod_children6.#bdr	game-files
 0d21e640	s04_w09_011_slod_children1	game-files
@@ -88351,6 +88708,7 @@ hash	names	sources
 0d27d5a9	missfbi5ig_8	tarekmania
 0d27d64c	gameplay@interaction_prop@looting@generic@sml_item@stand@wep_handgun@aim_1hl@duffle@front@mid	durtyfree,game-files
 0d27da9b	nb_lel_rails_06_slod_children	ahmed605
+0d27f370	vehiclemod_enduro_rear_extras_offrbk_04	game-files
 0d280cc2	n03_w18_009_slod_children0	game-files
 0d280d55	s05_w06_17.#bn	game-files
 0d281185	lo_spl_05_garage_01_dtl.#dr	game-files
@@ -88876,6 +89234,7 @@ hash	names	sources
 0d3cdc03	DLC_MP_EXEC_F_SPECIAL_1_0	tarekmania
 0d3ce311	AVCAgitatedSetWaterSurvivalTime	tarekmania
 0d3cf03f	CWeaponRenderableData	openrage
+0d3cf13d	vehiclemod_towing_histr_05b	game-files
 0d3cf1f7	OnMovingGround	lynxnathan,tarekmania
 0d3cf41e	ma_sqr_cable_mesh_sqr_41	ahmed605,durtyfree,game-files
 0d3cf547	sweatshirtturtleneck_mr1_000_slim_cc_un_long_cull_00+hi	game-files
@@ -89342,6 +89701,7 @@ hash	names	sources
 0d4e3df8	weaponmod_autorifle_carbine_stock_light_01	save-garage
 0d4e414d	s08_w12_005_lod	durtyfree
 0d4e5690	tr_abi_02_43	ahmed605,game-files
+0d4e589e	vehiclemod_vitello_splitter_histr_21	game-files
 0d4e5e5f	DH1_DOAK	tarekmania
 0d4e5f4d	CHEETAH2 | Cheetah2 | cheetah2	ahmed605,durtyfree,game-files,tarekmania,viceviewervi
 0d4e62af	s08_w07_003_lod	durtyfree
@@ -89418,6 +89778,7 @@ hash	names	sources
 0d509e6a	ambient@scenarios@characters@jason@sit@barstool@withback@atbar@male_a@average@base	ahmed605,durtyfree,game-files
 0d50a839	FAM5_YOGA_01	tarekmania
 0d50af49	ambient@iteminteraction@scenarios@lean@rail@front@drink@waterbottle@righthand@storyped@male	ahmed605,durtyfree,game-files
+0d50c399	vehiclemod_bison900_roof_att_offr_mnt_05	game-files
 0d50df52	youga2_int_rusty_heavy_ply_overlay_mid.#ft	game-files
 0d50e216	tw2_23_instances_long_lod_1	ahmed605
 0d50f5ed	SM_LifeSaver_Back	tarekmania
@@ -89502,6 +89863,7 @@ hash	names	sources
 0d53f33e	crm_dog_retrieverlabradorstray_f_00_teeth_00	ahmed605,durtyfree,game-files
 0d53f748	story000_2364	ahmed605
 0d53f92d	story000_145	ahmed605
+0d54169c	vehiclemod_penumbra_roof_att_retro_xsml_mnt_01	game-files
 0d541735	watersystemheightmap-1876.#td	ahmed605
 0d542c7f	n05_w02_placement_instances_8	game-files
 0d543473	nb_lel_02b_instances_med_lod_21	ahmed605
@@ -89635,6 +89997,7 @@ hash	names	sources
 0d587ee9	story000_1533	ahmed605
 0d588806	s16_w06_005_slod_children2.#bdr	game-files
 0d589742	rumpo_aerial_lr_mnt_02_mid	ahmed605,game-files
+0d589806	vehiclemod_coquette2_exhaust_mu_17	game-files
 0d58a194	s13_w09_6.#bn	game-files
 0d58a8fd	SHW_DST_DS_P3_1_23	gta6-text-lang
 0d58abcc	a72E	tarekmania
@@ -89674,6 +90037,7 @@ hash	names	sources
 0d59c825	Condition_Camera	openrage
 0d59c9d7	LeftBracket2	tarekmania
 0d59dfa5	DLC_MP_SUM2_F_FEET_2_4	tarekmania
+0d59e583	slotid_vmod_baller8_base_splitter	game-files
 0d59e957	n08_w11_049_hd	ahmed605,game-files
 0d5a0cbd	ma_mar_05_diner_wall_dtl	ahmed605,durtyfree,game-files
 0d5a0cd1	coverregion[262][241]	ahmed605,game-files
@@ -90128,6 +90492,7 @@ hash	names	sources
 0d6ab9c2	n17_w08_56	ahmed605,game-files
 0d6acc56	MTHIF_ARRIVED_AT_BLEND_POINT	asm512
 0d6ad5b6	lCf	tarekmania
+0d6ae604	vehiclemod_transgressor_intakes_hrmu_vstack_x2_02	game-files
 0d6ae9a6	n10_w07_003_slod_children2.#bdr	game-files
 0d6aee05	mint_2d_crazy_pass_mermaid_08b	ahmed605,durtyfree,game-files
 0d6af7fd	VEHICLE_WEAPON_STREAMER_NOSEMG	tarekmania
@@ -90174,6 +90539,7 @@ hash	names	sources
 0d6c75dc	swap_mrjam_c	lynxnathan,tarekmania
 0d6c894b	xFDF6D8DA	tarekmania
 0d6c93b0	FHF_AWAB	tarekmania
+0d6c974a	vehiclemod_bison3800_roof_att_offr_med_05b	game-files
 0d6ca27c	ANIML_ERAA	tarekmania
 0d6cae09	dominator_induction_hrmu_01_hi.#ft	game-files
 0d6cb47d	BS2B_CSAA	tarekmania
@@ -90401,6 +90767,7 @@ hash	names	sources
 0d757515	_PLAYSTATS_MASTER_CONTROL	tarekmania
 0d757f95	navmesh[161][218]	ahmed605,game-files
 0d75a7d5	navmesh[290][335]	ahmed605,game-files
+0d75a83f	vehiclemod_landstalker2_exhaust_histr_23	game-files
 0d75bd97	HAIRD_BYE2	tarekmania
 0d75bf0a	prop_am_wine_stock_02a_batchlod.#dr	game-files
 0d75ca0e	lo_spl_09_instances_long_3	ahmed605
@@ -91832,6 +92199,7 @@ hash	names	sources
 0dabe672	s07_e02_15.#bn	game-files
 0dabf03c	cin@clb_party_mcs9_security_remove_rapper_p2_t03-2	ahmed605,game-files
 0dac027c	n09_w02_004_slod_children.#dd	ahmed605
+0dac16e3	vehiclemod_stanierg2_spoiler_01	game-files
 0dac1755	x322CF98F	tarekmania
 0dac199e	s15_w10_006_slod_children3	game-files
 0dac437e	cin@ie_rncow_mcs1_load_cow_in_trailer_p2_t04-8	ahmed605,game-files,viceviewervi
@@ -91879,6 +92247,7 @@ hash	names	sources
 0dada2b1	sb_28b_building_01_structure	ahmed605,durtyfree,game-files
 0dada313	gameplay@combat@generic@normal@crouch@loco@normal@right_wide@thrown_projectile@lh@trans@to_rh_1h_mid_bottom_horizontal	ahmed605,durtyfree,game-files
 0dada444	BS2B_NWAA	tarekmania
+0dadb13d	vehiclemod_paragon_spoiler_histr_28	game-files
 0dadb2b4	prop_am_caddy_condiment_04a.#ft	game-files
 0dadb65e	gameplay@sports@golf@proto@driver@release_hold	ahmed605,durtyfree,game-files
 0dadbc93	veg_tree_live_oak_med_01_moss.#mt	game-files
@@ -92557,6 +92926,7 @@ hash	names	sources
 0dc6a76f	n01_w11_40	ahmed605,game-files
 0dc6b561	s05_w18_010_slod_children1	game-files
 0dc6b783	n11_w04_043_hd.#dr	game-files
+0dc6c083	vehiclemod_windsor2_bumf_offr_04a	game-files
 0dc6d270	gameplay@vehicles@driveby@car@pickup@npc_generic@standing@lg@bwd@rh@fire@4_shot@var_a	ahmed605,durtyfree,game-files
 0dc6d362	nm_13_instances_med_hd_3	ahmed605
 0dc6ef6e	nb_25_shops_01b_dtl.#dr	game-files
@@ -92849,6 +93219,7 @@ hash	names	sources
 0dd2d637	Vertex1	lynxnathan,tarekmania
 0dd2e58f	sn_gameshapes/sn_22_druglab_burnt_int_layer.#mt	ahmed605
 0dd2ec08	line_01	openrage,tarekmania
+0dd2f47a	vehiclemod_chino_intakes_hrmu_filter_04	game-files
 0dd30071	s11_w19_024_hd.#dr	game-files
 0dd31ec9	mid_bh_hi	tarekmania
 0dd32428	CST4	tarekmania
@@ -93530,6 +93901,7 @@ hash	names	sources
 0dea937f	int_hot_1_gfa_bespoke_balcony	ahmed605,durtyfree,game-files,viceviewervi
 0deaa3ab	s09_w06_13.#bn	game-files
 0deaa93a	ZONE::GET_ZONE_AT_COORDS	tarekmania
+0deaaa6e	vehiclemod_deviant_wheeliebar_mu_03	game-files
 0deaacaf	ma_sfm_cable_twisted_cable_41.#dr	game-files
 0deace7b	ap05_lok_1_gf1	ahmed605
 0dead6ab	TENNIS_WIN	tarekmania
@@ -93538,6 +93910,7 @@ hash	names	sources
 0dead972	s10_w08_placement_instances_1	game-files
 0deae78b	cmn_stwheel_hiend_11_mid.#ft	game-files
 0deae7d4	dressmini_fr1_003_slim_high_full+hi	game-files
+0deae86e	vehiclemod_montagnepu_tb_acc_offr_10	game-files
 0deaeb17	gauntlet5_dmg_mod_wing_rf_002_hi	ahmed605,game-files
 0deb0e25	s03_w12_003_slod_children	ahmed605
 0deb13d7	xD302E99EDF0449CF	tarekmania
@@ -93556,6 +93929,7 @@ hash	names	sources
 0deb6c15	FalseCondition	asm512,openrage
 0deb7adc	s05_w13_placement_instances_med_15	game-files
 0deb82c7	cin@bil_pent_mcs30_home_reads_p3_t04_x1-4	ahmed605,game-files
+0deb86de	vehiclemod_sfb1000_fairing_r_sprtbk_02	game-files
 0deb873d	id_08b_slod_children4.#bdr	game-files
 0deb99db	marshall_bumf_offr_15_light_fog_mnt_x4_mid	ahmed605,game-files
 0deb9b6c	ma_ssf_02_ma_ssf_junc3_sign_06.#dr	game-files
@@ -93769,6 +94143,7 @@ hash	names	sources
 0df2f37a	RespawnOnRequest	asm512
 0df2fb8f	gameplay@locomotion@female_generic@normal@crouching@run_on_spot@stance_left_wide	ahmed605,durtyfree,game-files
 0df30006	ImpulseBalStabEnd	openrage
+0df34eb6	vehiclemod_stanierg2_induction_hrmu_blower_02a	game-files
 0df354ca	DXGI_FORMAT_BC3_UNORM	tarekmania
 0df3575b	xD88EC8EA	tarekmania
 0df3623e	s12_w16_015_hd	ahmed605,durtyfree,game-files
@@ -93823,6 +94198,7 @@ hash	names	sources
 0df55deb	AttachLeftHand	lynxnathan,tarekmania
 0df55faf	nb_lel_02b_hottub_water_03.#dr	game-files
 0df568ce	low_turn_r_walkstart_facecover	tarekmania
+0df57318	vehiclemod_futo_diffuser_histr_25	game-files
 0df57654	l0VSQ	tarekmania
 0df585bc	DLC_MP_BH_F_SPECIAL_10_2	tarekmania
 0df58d42	story000_10709	ahmed605
@@ -93957,6 +94333,7 @@ hash	names	sources
 0dfaf2b4	prop_am_door_com_13b_tall_l	ahmed605,durtyfree,game-files
 0dfaf3a4	sb_40_pool_water_09.#dr	game-files
 0dfaf7ac	n02_w10_014_slod_children0	game-files
+0dfaffd7	vehiclemod_baller8_bonnet_01	game-files
 0dfb0247	nm_34_building_06_tower	ahmed605,durtyfree,game-files
 0dfb1a65	AdvancedTabPage	tarekmania
 0dfb1eb2	lo_rvr_04_water_fh_rvr_01_water_10	ahmed605
@@ -94502,6 +94879,7 @@ hash	names	sources
 0e103475	BEGIN_TEXT_COMMAND_ADD_DIRECTLY_TO_PREVIOUS_BRIEFS	tarekmania
 0e104cde	FIN2_BAAA	tarekmania
 0e1050e4	xs_prop_arena_wall_rising_01a_wl	tarekmania
+0e10555c	slotid_vmod_greta_base_exhaust	game-files
 0e1061b6	n13_w09_010_slod_children.#dd	ahmed605
 0e106bf7	s05_w10_059_hd	ahmed605,durtyfree,game-files
 0e106e86	cin@rob_boat_int_p4_pr1_t03-11	ahmed605,game-files
@@ -94557,6 +94935,7 @@ hash	names	sources
 0e127e47	LM1_TERMINADOR_SMOKE	tarekmania
 0e129848	gameplay@behaviors@bullet_impact@cop@shortarm@walk@high@lwd@front@tough	ahmed605,durtyfree,game-files
 0e129d2e	n01_e03_43	ahmed605,game-files
+0e12b0e6	vehiclemod_cypher_spoiler_01	game-files
 0e12b3b8	DOES_PED_HAVE_AI_BLIP	tarekmania
 0e12b8b7	s04_w01_001_slod_children	ahmed605
 0e12c27a	n05_w19_placement_instances_long_hd_4	game-files
@@ -94684,6 +95063,7 @@ hash	names	sources
 0e1759a6	SP_F_EYES_1_8	tarekmania
 0e176308	x42A55B14	tarekmania
 0e179400	VWj5V4I3ipgEe5xHfL	tarekmania
+0e179814	vehiclemod_reclaimerclassic_tb_ext_offr_02	game-files
 0e17990c	mint_widget_inv_u_sneaker_feat_1_eris_c.#dr	game-files
 0e1799c6	fh_shl_cable_n13_w06_10	ahmed605,durtyfree,game-files
 0e17af31	ShoreWaveMaxAmplitude	lynxnathan,tarekmania
@@ -94951,6 +95331,7 @@ hash	names	sources
 0e21350e	tw7_13_instances_med_3	ahmed605
 0e213ca9	FCFT_CUAB	tarekmania
 0e2146d4	n05_w20_010_slod_children.#dd	ahmed605
+0e2146eb	vehiclemod_jubilee_roof_att_retro_lrg_04	game-files
 0e214ade	s04_w10_011_slod_children3	game-files
 0e2157c0	s03_w11_19	ahmed605,game-files
 0e2158f9	VersionMajor | versionMajor	openrage,tarekmania
@@ -94969,6 +95350,7 @@ hash	names	sources
 0e225508	gameplay@traversal@generic@climb_up@overhang@normal@stand@high_r_a@enter@idle@200	ahmed605,durtyfree,game-files
 0e225584	n16_w09_003_slod_children0	game-files
 0e2262fe	gameplay@creatures@land@mammal@tiger@normal@trot@slow	ahmed605,durtyfree,game-files
+0e22678c	vehiclemod_italirsx_spoiler_histr_30	game-files
 0e226799	int_grg_5_gfa_bespoke_i14.#bdr	ahmed605
 0e2273f5	n07_e03_014_slod_children3.#bdr	game-files
 0e227963	dn_24_build01b_dtl	ahmed605,durtyfree,game-files
@@ -95184,6 +95566,7 @@ hash	names	sources
 0e2b3fe1	cs_andrea_head_fr1_lat_000_m_eyes_full	ahmed605,durtyfree,game-files
 0e2b4b46	NM_02_Build09C_9_Cloth | nm_02_build09c_9_cloth	ahmed605,durtyfree,game-files
 0e2b5d10	n12_w06_019_hd.#dr	game-files
+0e2b662c	vehiclemod_montagne_roof_att_histr_mnt_08	game-files
 0e2b7be0	n06_w15_047_lod	durtyfree
 0e2b7fdd	int_toi_1_gfa_bespoke_b0	ahmed605,game-files
 0e2b810c	n14_w08_placement_instances_med_42	game-files
@@ -95530,6 +95913,7 @@ hash	names	sources
 0e391c27	n06_w08_005_slod_children2	game-files
 0e391e69	DLC_MP_PILOT_F_HAND_7_6	tarekmania
 0e39361e	bk_04_penthouse_guard_upper_level_balcony_2	openrage
+0e393a2e	vehiclemod_furia_roof_att_histr_mnt_07	game-files
 0e39493a	Formatters	tarekmania
 0e3951ca	sn_rail_2_metror_track0506_slod_children.#dd	ahmed605
 0e3974e3	navmesh[192][284]	ahmed605,game-files
@@ -96164,6 +96548,7 @@ hash	names	sources
 0e50520f	Corner	asm512,tarekmania
 0e5066e7	hc_stripper_delights_head_fr1_asi_001_m	ahmed605,durtyfree,game-files
 0e506832	n02_w09_66.#bn	game-files
+0e506841	VEH_LAST_NAME_42	save-garage
 0e5073f5	MPCT_BAAA	tarekmania
 0e5075a2	FBI3_FXAB	tarekmania
 0e5078c2	PedHolsterStealthClipId	asm512
@@ -96549,6 +96934,7 @@ hash	names	sources
 0e60cc7a	ma_mar_cable_ma_mar_occl_twist_nosag_6.#dr	game-files
 0e60d3a2	n08_w13_placement_instances_long_hd_9	game-files
 0e60d860	tyre_drift_003.#dr	game-files
+0e60d9b0	slotid_vmod_astron_base_bumper_f	game-files
 0e60dae7	NETWORK_SPEND_BOUNTY_HUNTER_MISSION	tarekmania
 0e60f285	prop_am_rollingpapers_wrenched_01e	ahmed605,durtyfree,game-files
 0e60f668	ANIML_BVAO	tarekmania
@@ -97000,6 +97386,7 @@ hash	names	sources
 0e740be1	nb_22_jetty_02	ahmed605,durtyfree,game-files
 0e741580	n18_w09_004_slod_children	ahmed605
 0e74244f	n01_w12_005_slod_children3.#bdr	game-files
+0e742afc	vehiclemod_zorrusso_spoiler_histr_31	game-files
 0e743552	n11_w09_73.#bn	game-files
 0e745d04	System.Collections.Generic.IReadOnlyCollection`1<System.ValueTuple`2<int, float>>	openrage
 0e746e99	s11_w08_0.#bn	game-files
@@ -97608,6 +97995,7 @@ hash	names	sources
 0e8bb12e	rampa_unq_chat_b_10_v2_hp_head	tarekmania
 0e8bc7e8	ma_sqr_08_instances_long_hd_16	ahmed605
 0e8bcde1	AUD_CONV_SEGUE_RESTART_CURRENT	asm512
+0e8bcfd3	vehiclemod_ruiner_bumf_offr_04	game-files
 0e8bd1b9	hi@dn_16_4.#bn	game-files
 0e8bd6dd	s08_w08_018_hd.#dr	game-files
 0e8bd833	nb_lel_golfcourse_03_scum_02_slod_children	ahmed605
@@ -97695,6 +98083,7 @@ hash	names	sources
 0e8f1102	waterfogatlas-1486	ahmed605
 0e8f1a37	cesar_navarro_03.awc	ahmed605
 0e8f2513	n04_w08_02_waterveg	ahmed605,durtyfree,game-files
+0e8f2916	vehiclemod_tulip2_dmg_mod_bumper_f_001	game-files
 0e8f32fa	s07_w02_placement_instances_41	game-files
 0e8f34b5	gameplay@locomotion@female_character@lucia@special@dance@hiphop@relationship_hold@with_jason@style_a@loop	ahmed605,durtyfree,game-files
 0e8f4ef8	s11_w16_25.#bn	game-files
@@ -97764,9 +98153,11 @@ hash	names	sources
 0e92460b	xA6E9FDCB2C76785E	tarekmania
 0e924ee7	ptrx_idle_gg_mix_15_dj_ptrax_facial	tarekmania
 0e9255fe	island_01/city/industrial/id_occl_metadata	ahmed605
+0e925cb0	vehiclemod_manchez_handlebars_offrbk_05	game-files
 0e925d41	SET_VEHICLE_OCCUPANTS_TAKE_EXPLOSIVE_DAMAGE	tarekmania
 0e927841	DLC_MP_ARENA_F_JBIB_1_20	tarekmania
 0e928304	ma_sps_06_waterintake_machinery_cln	ahmed605,durtyfree,game-files
+0e928593	vehiclemod_futo_bumf_offr_04	game-files
 0e9286f5	ss_07_instances_long_hd_0	ahmed605
 0e92890c	tr_psb_02_21	ahmed605,game-files
 0e928ccf	TXM9_EOAJ	tarekmania
@@ -98178,6 +98569,7 @@ hash	names	sources
 0ea1f3c1	GangMember	asm512,openrage
 0ea20d13	x43484B53	tarekmania
 0ea21701	ma_mar03_off1b_curtain_reception	ahmed605,durtyfree,game-files
+0ea2179a	vehiclemod_sandking_4dr_tb_acc_offr_09	game-files
 0ea2188c	NETWORK_GET_CAN_SPEND_FROM_WALLET	tarekmania
 0ea233e1	DLC_MP_BH_F_JBIB_20_0	tarekmania
 0ea235d4	n09_w05_32	ahmed605,game-files
@@ -98501,6 +98893,7 @@ hash	names	sources
 0eadfbce	sanchez_mudguard_f_offrbk_06_mid.#ft	game-files
 0eadfe7d	WalkInterruptible	asm512,openrage
 0eae083f	s05_w12_010_slod_children.#dd	ahmed605
+0eae0c49	slotid_vmod_bison_base_skidplate	game-files
 0eae0f69	PAP2_BYAF	tarekmania
 0eae2122	core_2244	ahmed605
 0eae2155	lo_fts_06_utility_48_dtl.#dr	game-files
@@ -98644,6 +99037,7 @@ hash	names	sources
 0eb3281b	DLC_MP_HIPS_M_LEGS2_9	tarekmania
 0eb32e1a	GTA_STAIR_SLOPE_TYPE	openrage
 0eb32f8b	n20_w05_047_hd	ahmed605,durtyfree,game-files
+0eb3406c	vehiclemod_animus_roof_att_retro_med_09	game-files
 0eb3471e	DLC_MP_BUSI_F_ACCS2_13	tarekmania
 0eb34d90	int_del_6_gfa_bespoke_c3.#bdr	game-files
 0eb34fc9	n19_w05_25.#bn	game-files
@@ -98682,6 +99076,7 @@ hash	names	sources
 0eb4445a	mg_str	tarekmania
 0eb445f9	s15_w14_010_slod_children0	ahmed605
 0eb447e0	prefab_am_sign_ramp4_a1_01a	ahmed605,durtyfree,game-files
+0eb448a7	vehiclemod_tulip2_intakes_hrmu_vstack_x1_01	game-files
 0eb44bd9	greta_bumr_offr_01	ahmed605,durtyfree,game-files
 0eb44e02	n02_w01_018_lod	durtyfree
 0eb45461	n11_w08_027_hd.#dr	game-files
@@ -99039,6 +99434,7 @@ hash	names	sources
 0ec18457	TailgateSpeedMultiplierMin	lynxnathan,tarekmania
 0ec19052	DLC_MP_SUM_M_BERD_0_3	tarekmania
 0ec1a099	prop_am_sign_cardboard_protest_01b_batchlod	ahmed605,durtyfree,game-files,viceviewervi
+0ec1b363	vehiclemod_zombieb_exhaust_chopbk_02	game-files
 0ec1c837	n07_e02_010_slod_children3.#bdr	game-files
 0ec1cb78	s01_e03_placement_instances_long_5	game-files
 0ec1d8f2	originalAttainMax	openrage
@@ -99090,6 +99486,7 @@ hash	names	sources
 0ec3a89e	towerguard10	tarekmania
 0ec3a9c2	dh2a_clear_path	tarekmania
 0ec3ae96	prop_am_sign_warning_bicycle_01a	ahmed605,durtyfree,game-files
+0ec3cc83	vehiclemod_bison3800_bullbar_offr_01b	game-files
 0ec3d498	scripted@complex_character_strands@csc_eco_frack@ig2_trigger_alarm	durtyfree,game-files
 0ec3d8a4	deli_ds_11_sg10681	game-files,save-garage,viceviewervi
 0ec4079f	s11_w10_42	ahmed605,game-files
@@ -99170,6 +99567,7 @@ hash	names	sources
 0ec680d5	E_PRIORITY_SHOT_FIRED_WHIZZED_BY	openrage
 0ec688eb	Prop_Drop_Crate_01 | prop_drop_crate_01	tarekmania
 0ec68e05	x58575AC3CF2CA8EC	tarekmania
+0ec6a12c	vehiclemod_cmn_aerial_offr_03	game-files
 0ec6a4e7	DLC_MP_IE_M_JBIB_7_24	tarekmania
 0ec6a6bf	Roman	tarekmania
 0ec6ba78	outro2_peda	tarekmania
@@ -99418,6 +99816,7 @@ hash	names	sources
 0ed0f0f8	qDT0	tarekmania
 0ed0f85d	hash_0ed0f85d_tdghaae_collision	tarekmania
 0ed1037c	x1186940ED72FFEEC	tarekmania
+0ed107a1	slotid_vmod_sungrazer_base_bumper_r	game-files
 0ed10cfa	n18_w01_41	ahmed605,game-files
 0ed1102c	legacypedworld_fr1_008_fullbody_ws00_full	ahmed605,durtyfree,game-files
 0ed12486	ky41_fen_1_gfa_bespoke_e9	ahmed605
@@ -99716,6 +100115,7 @@ hash	names	sources
 0edbddc2	s12_w08_placement_instances_med_6	game-files
 0edbe75a	n04_w02_045_hd.#dr	game-files
 0edbf3e6	nm02c_whs_1_conduits_cor4_01	ahmed605,durtyfree,game-files
+0edc0081	vehiclemod_esskey_exhaust_allbk_06	game-files
 0edc0765	x08CD58F9	tarekmania
 0edc10a6	n10_w03_placement_instances_long_hd_3	game-files
 0edc1801	prop_am_gate_yard_02a_l_nc_batchlod.#dr	game-files
@@ -100139,6 +100539,7 @@ hash	names	sources
 0eea5b93	s01_w10_002_hd.#dr	game-files
 0eea70d5	n02_w17_031_hd.#dr	game-files
 0eea74ca	ss_31_slod_children4	game-files
+0eea7b9b	vehiclemod_contender_bumr_offr_06	game-files
 0eea8225	prop_am_sign_tangelfruitpacking_01a_batchlod	ahmed605,durtyfree,game-files
 0eeaaa51	n12_w16_58.#bn	game-files
 0eeab00f	cin@sfh_inti_ch3_bed_mcs1_p1a1_0f1a1_t01-2	ahmed605,game-files
@@ -100450,6 +100851,7 @@ hash	names	sources
 0ef7001e	s02_w14_22.#bn	game-files
 0ef7082d	AVsnPartyEvent	tarekmania
 0ef70a8d	DLC_MP_VWD_M_LEGS_1_5	tarekmania
+0ef7180b	vehiclemod_reclaimerclassic_bumr_offr_04	game-files
 0ef71b2d	n02_w10_12	ahmed605,game-files
 0ef71b4a	se_restaurants_sunset_29	tarekmania
 0ef729b4	n09_w20_018_hd.#dr	game-files
@@ -100785,6 +101187,7 @@ hash	names	sources
 0f02f7c2	ma_mar_03_instances_med_45	ahmed605
 0f02fa02	proposition_to_sex_male	tarekmania
 0f02fdd3	MP_Vinewood_Tee_011_M	tarekmania
+0f02fe66	vehiclemod_bobcatxl_bumr_offr_02	game-files
 0f02ff39	prop_am_container_01d.#ft	game-files
 0f030718	ky_46_rundown_dtl.#dr	game-files
 0f030a2e	jack_dead_perp_water	tarekmania
@@ -101104,6 +101507,7 @@ hash	names	sources
 0f10093a	s03_e07_009_hd	ahmed605,durtyfree,game-files
 0f10148f	s11_w12_36	ahmed605,game-files
 0f101ba2	CLIP_DELETED_FROM_DISK	tarekmania
+0f101f7f	vehiclemod_schafters_roof_att_histr_sml_12	game-files
 0f102064	s12_w15_placement_instances_med_11	game-files
 0f1022c7	tw3_04_bbd_slod_children1.#bdr	game-files
 0f10270e	prefab_am_scaffold_ramp_set_02a_batchlod.#dr	game-files
@@ -101561,6 +101965,7 @@ hash	names	sources
 0f20782d	s12_w07_032_hd.#dr	game-files
 0f2078be	x2DA49C3B79856961	tarekmania
 0f207ad1	int_grg_8_gfa_bespoke_l.#dd	game-files
+0f207d0f	slotid_vmod_vigero3_base_livery	game-files
 0f20800a	story000_13803	ahmed605
 0f208402	TextureNameParameters	asm512
 0f208b9c	levels/americas/props/level_design/am_ld_discoverbles.ityp	viceviewervi
@@ -101889,6 +102294,7 @@ hash	names	sources
 0f2dc9a3	AVcrpmParameterSamplerSpatial	tarekmania
 0f2dd025	DLC_MP_JAN_F_SPECIAL2_1_4	tarekmania
 0f2dd709	FM_Hip_M_Tat_004	tarekmania
+0f2dee92	vehiclemod_buffalo_int_cage_histr_09	game-files
 0f2df0be	fh_shl_07_instances_med_100	ahmed605
 0f2df42f	n11_e01_41	ahmed605,game-files
 0f2e0291	picador_splitter_01_mid	ahmed605,game-files
@@ -102106,6 +102512,7 @@ hash	names	sources
 0f35f9a4	int_trl_2_gfa_u35	ahmed605
 0f35ffbb	s04_w10_placement_instances_long_4	game-files
 0f360027	prop_am_bbq_04a.#ft	game-files
+0f3604f5	slotid_vmod_kamacho_base_bumper_r	game-files
 0f3625a1	prop_am_parasol_03a_batchlod	ahmed605,durtyfree,game-files
 0f363771	vk_05_instances_med_lod_19	ahmed605
 0f363798	vi_14	ahmed605,game-files,viceviewervi
@@ -102199,6 +102606,7 @@ hash	names	sources
 0f393fd0	APART_DRAW_24	tarekmania
 0f395492	MAP_TO_GROUND	asm512
 0f395834	tw4_24_instances_med_2	ahmed605
+0f39682a	vehiclemod_comet7_splitter_histr_01	game-files
 0f39741e	nb_lel_02_mall_canopy_05	ahmed605,durtyfree,game-files
 0f39a1a7	B07_IsWater	tarekmania
 0f39a326	vi_cable_vi_occl_vi_twist_12.#dr	game-files
@@ -102255,6 +102663,7 @@ hash	names	sources
 0f3b7e03	ScriptSettings	openrage
 0f3b7f91	stand_male_b_idle_c	tarekmania
 0f3b826a	tw7_10_strm_0	ahmed605
+0f3b8d6a	vehiclemod_dominatorclassic_bumf_offr_04	game-files
 0f3b910c	dn27_bnk1b_vent_017_merged.#dr	game-files
 0f3b9945	UnkVal	tarekmania
 0f3b9d98	levels/americas/map/terrain/n17_w09_n20_w12/n17_w09_n20_w12_lod_bvh	ahmed605,game-files
@@ -102504,6 +102913,7 @@ hash	names	sources
 0f455f0b	x34B7390F	tarekmania
 0f456aa5	cin@int_air_mcs4_gang_airboat_at_compound_p1_t02-8	ahmed605,game-files
 0f456e95	MIN2_BOAE	tarekmania
+0f456faa	vehiclemod_cavalcade3_spoiler_01	game-files
 0f45825f	ANIML_AIAD	tarekmania
 0f45a022	BS2B_IZAA	tarekmania
 0f45a4e3	Checks	asm512,openrage,tarekmania
@@ -102553,6 +102963,7 @@ hash	names	sources
 0f472a2c	n17_w10_020_hd.#dr	game-files
 0f4741ed	tw7_05_instances_med_lod_6	ahmed605
 0f474475	moverdeepsurfacetype/tile_5_14	game-files
+0f4750a6	vehiclemod_cometretro_diffuser_histr_21	game-files
 0f475523	ANIML_GYAH	tarekmania
 0f475f50	ambient@scenarios@characters@lucia@buddy@lying@sofa@ch5@rside@armrest@phone@female_a@idles@idle_lo	ahmed605,durtyfree,game-files
 0f4767b6	n14_w11_002_slod_children1.#bdr	game-files
@@ -103209,6 +103620,7 @@ hash	names	sources
 0f5eadb4	pontoon_railing_mid	ahmed605,durtyfree,game-files
 0f5eb5f1	s08_w06_009_slod_children1.#bdr	game-files
 0f5eb8e1	ConditionalText	openrage
+0f5ec05b	slotid_vmod_yosemite1500_base_lights_roof	game-files
 0f5ec82f	s07_w09_39	ahmed605,game-files
 0f5ece6f	americas/map/environment/water/canals/lo_cnl_01_water_combine_metadata	ahmed605
 0f5eef54	shifter_aerial_lr_mnt_03_mid.#ft	game-files
@@ -104748,6 +105160,7 @@ hash	names	sources
 0f97e9ff	mint_counter_retail_03c.#dr	game-files
 0f97ed69	n02_e02_placement_instances_med_14	game-files
 0f97ff84	vi_15_pool_water_13	ahmed605,durtyfree,game-files
+0f980119	vehiclemod_gauntlet5_wheeliebar_mu_03	game-files
 0f98096d	TXM12_AMAE	tarekmania
 0f981fac	gauntlet4_bullbar_light_01_mid.#ft	game-files
 0f9826fb	lo_rcy_01_54	ahmed605,game-files
@@ -105251,6 +105664,7 @@ hash	names	sources
 0fac6224	prefab_am_sign_ramp2_b1_01c	ahmed605,durtyfree,game-files
 0fac750e	dn_20_structure2_o_str_roof	ahmed605,durtyfree,game-files
 0fac78fd	s09_w17_046_lod	durtyfree
+0fac8316	vehiclemod_coquette4_bonnet_02	game-files
 0fac8f12	UI_VISIBILITY_SLOT_CASH	openrage
 0fac96d6	elegy_exhaust_histr_13_hi.#ft	game-files
 0faca2b5	n01_w13_051_hd.#dr	game-files
@@ -105416,6 +105830,7 @@ hash	names	sources
 0fb2ca6b	core_15573	ahmed605
 0fb2d181	n04_w18_029_hd.#dr	game-files
 0fb2d4ab	crr_snake_rattlediamondbackeastern_m_00	ahmed605,durtyfree,game-files
+0fb2ded4	vehiclemod_bison3800_bumf_offr_13	game-files
 0fb2f5da	stanier55_dmg_mod_bonnet_001_mid.#ft	game-files
 0fb2fac5	levels/americas/vegetation/palms/palmetto	ahmed605,game-files
 0fb2fef1	n15_w14_006_slod_children0.#bdr	game-files
@@ -105683,6 +106098,7 @@ hash	names	sources
 0fbc418c	int_hse_1_gfa_bedroom_2_trim	ahmed605,durtyfree,game-files
 0fbc646f	fTimeToSniff	asm512
 0fbc6b43	head_mr1_lat_072_m_full_lod	ahmed605,game-files
+0fbc6d7c	vehiclemod_impaler5_exhaust_mu_14	game-files
 0fbc840e	core_5311	ahmed605
 0fbc8536	garment_s01_helmetmotor_mr1_004_002	save-garage
 0fbc8602	n07_w03_placement_instances_med_10	game-files
@@ -105811,6 +106227,7 @@ hash	names	sources
 0fc0379f	tw3_18_scrtbooth_details	ahmed605,durtyfree,game-files
 0fc03ad3	container_tools	viceviewervi
 0fc042fc	LoadListView	tarekmania
+0fc045ba	vehiclemod_neon_roof_att_histr_mnt_08	game-files
 0fc05076	LozSpeed	tarekmania
 0fc0727c	n03_w13_015_slod_children1.#bdr	game-files
 0fc08caf	int_con_1_gfa_p33.#bdr	ahmed605
@@ -106206,6 +106623,7 @@ hash	names	sources
 0fcf62fb	s07_w02_55.#bn	game-files
 0fcf6891	DLC_MP_SMUG_M_JBIB_5_0	tarekmania
 0fcf6e94	DefineExternalImage2:	tarekmania
+0fcf88e0	slotid_vmod_dominator7_base_exhaust	game-files
 0fcf8d5e	tw2_19_instances_med_0	ahmed605
 0fcf942e	s01_w18_005_slod_children	ahmed605
 0fcf9a26	n08_e02_030_hd.#dr	game-files
@@ -106562,6 +106980,7 @@ hash	names	sources
 0fdc326d	HostageOnAss	asm512
 0fdc3850	ma_ssf_cable_ma_ssf_occl_cable_47.#dr	game-files
 0fdc3eed	ap_05_n_roof_back_dtl_2	ahmed605,durtyfree,game-files
+0fdc4488	vehiclemod_toros_towbar_offr_04	game-files
 0fdc5209	s05_w05_placement_instances_med_39	game-files
 0fdc52e5	coverregion[265][263]	ahmed605,game-files
 0fdc54fc	TASK_WRITHE	tarekmania
@@ -106802,6 +107221,7 @@ hash	names	sources
 0fe4704a	n14_w02_014_slod_children2	game-files
 0fe47bad	TwistLimitMax	lynxnathan,tarekmania
 0fe47cf7	DLC_MP_ARENA_M_JBIB_8_2	tarekmania
+0fe48d7d	vehiclemod_asterope2_splitter_histr_08	game-files
 0fe49f73	ConstrainedAllowLadders	asm512
 0fe4a7b2	fh_shl_07_33.#bn	game-files
 0fe4abde	nb_lel_02_minigolf_hole_010_a.#dr	game-files
@@ -106851,6 +107271,7 @@ hash	names	sources
 0fe691b9	int_con_1_gfa_ha9	ahmed605
 0fe6a65e	CPacketBloodMouthFx	tarekmania
 0fe6b1bf	gameplay@vehicles@flyers@in_seat@heli_sea@default@front_right_combat@normal@base	durtyfree,game-files
+0fe6bedf	vehiclemod_bobcatxl_bullbar_offr_01a	game-files
 0fe6c12e	s04_e01_placement_instances_med_27	game-files
 0fe6c9bf	w_sg_goodwin_01_receiver_01_mid	ahmed605,game-files
 0fe6d00f	riata_bumf_offr_18_mid.#ft	game-files
@@ -107148,6 +107569,7 @@ hash	names	sources
 0ff1536b	po_03_18	ahmed605,game-files
 0ff1598c	s10_w11_placement_instances_med_4	game-files
 0ff16a0d	vfxvehicleinfo_car_generic_small	lynxnathan,tarekmania
+0ff1750e	vehiclemod_fr36_roof_att_histr_sml_10	game-files
 0ff17565	n03_w12_009_slod_children1.#bdr	game-files
 0ff17ec2	PREF_LANDING_PAGE	lynxnathan,tarekmania
 0ff17f1d	INPUT_FRONTEND_TOUCH_HOLD_X	durtyfree
@@ -107453,6 +107875,7 @@ hash	names	sources
 0ffdb9c4	ambient@scenarios@sit@chair@drink@he_male_a@trans	ahmed605,durtyfree,game-files
 0ffdba6a	n04_w01_placement_instances_long_hd_2	game-files
 0ffdcf48	I_ANALOG_UP_DOWN	lynxnathan,tarekmania
+0ffde7dd	vehiclemod_zorrusso_roof_att_retro_xsml_04	game-files
 0ffdeaf0	bk_01_structure_02_door_03	ahmed605,durtyfree,game-files
 0ffdefbd	int_con_1_gfa_bathroom_curtain_02.#dr	game-files
 0ffdf405	ma_sfm_11_1	ahmed605,game-files

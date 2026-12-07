@@ -144,27 +144,60 @@ cba8f54a	garment_armortorsolaw_fr1_000_001_007	likely				no	Save Garage 1.48.0 o
 1b3f8f56	garment_armortorsomotorcross_fr1_000_001_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Dirt Bike	sg148/a3
 8c81e84d	garment_armortorsomotorcross_mr1_000_001_000	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Dirt Bike	sg148/a3
 5599fb5b	garment_armortorsoswat_mr1_001_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in SWAT	sg148/a3
+0d04898d	garment_backpacktank_mr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Air tank backpack, model 2 (garment model backpacktank_mr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+2c67e0f0	garment_beltattachmentfannypack_mr1_002_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Sports waist bag (rust) (garment model beltattachmentfannypack_mr1_002), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 997b6a37	garment_beltattachmentharness_mr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model beltattachmentharness_mr1_000_large_ws00); in Bird in the Hand	sg148/a3
 54c397b0	garment_beltattachmentmilitary_mr1_002_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model beltattachmentmilitary_mr1_002_regular_ws00); in Bird in the Hand, Operation Savage Glory, Soldier	sg148/a3
 918a3c27	garment_beltattachmentnovelty_mr1_000_003_006	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Mascot	sg148/a3
+7fe398da	garment_beltattachmentnovelty_mr1_000_003_007	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Tail (Mascot costume, colour 7) (garment model beltattachmentnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+5424b945	garment_beltattachmentnovelty_mr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Tail (costume, tan) (garment model beltattachmentnovelty_mr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 03b49e0f	garment_beltattachmentpolice_mr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model beltattachmentpolice_mr1_000_regular_ws00); in Police	sg148/a3
 e49462f2	garment_bootscombat_mr1_001_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model bootscombat_mr1_001_calf_fh); in Officer XXX	sg148/a3
+ae55c064	garment_costumeanimal_mr1_000_001_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal onesie (costume) (garment model costumeanimal_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+83350801	garment_costumeanimal_mr1_000_003_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal onesie (costume, colour 2) (garment model costumeanimal_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+6515cecd	garment_costumeanimal_mr1_004_003_005	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal suit (Mascot costume, pink) (garment model costumeanimal_mr1_004), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 6df7e091	garment_costumeanimal_mr1_004_003_006	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Mascot	sg148/a3
+408405aa	garment_costumeanimal_mr1_004_003_007	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal suit (Mascot costume, orange) (garment model costumeanimal_mr1_004), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+1a63cd8e	garment_costumeanimal_mr1_005_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal bodysuit (costume) (garment model costumeanimal_mr1_005), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+8a8f4553	garment_costumetail_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Mermaid tail (Merman costume) (garment model costumetail_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+38a6b07a	garment_dressuniform_fr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Maid dress (costume) (garment model dressuniform_fr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 77da5ffb	garment_fullbodyboilersuit_fr1_000_001_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model fullbodyboilersuit_fr1_000_regular_ws00); in Mall Rats	sg148/a3
+d33c31b3	garment_glovesnovelty_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty gloves (costume, colour 1) (garment model glovesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 ecd49679	garment_glovesnovelty_mr1_000_003_002	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Mascot	sg148/a3
+23a0040f	garment_glovesnovelty_mr1_000_003_006	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty gloves (Mascot costume, colour 6) (garment model glovesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+31e1a092	garment_glovesnovelty_mr1_000_003_007	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty gloves (Mascot costume, colour 7) (garment model glovesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 a10f972c	garment_glovestactical_fr1_001_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model glovestactical_fr1_001_regular_medium); in Bird in the Hand	sg148/a3
 89174c8c	garment_glovestactical_mr1_001_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model glovestactical_mr1_001_regular_medium); in Bird in the Hand, Operation Savage Glory, Soldier	sg148/a3
+738cc501	garment_gogglesnovelty_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty goggles (costume) (garment model gogglesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+5275975e	garment_hatnovelty_mr1_008_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Antlers (costume) (garment model hatnovelty_mr1_008), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 72e81543	garment_hatuniform_fr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Police	sg148/a3
 c8d69f59	garment_hatuniform_mr1_002_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model hatuniform_mr1_002_regular_ws00); in Officer XXX, Police	sg148/a3
 3023c5cd	garment_headphonesinner_mr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model headphonesinner_mr1_000_small_ws01); in Bird in the Hand, Police, The Cartel Heist	sg148/a3
 960ac1f8	garment_headphonesover_mr1_005_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model headphonesover_mr1_005_large_ws00); in Bird in the Hand, Operation Savage Glory, Soldier	sg148/a3
+c0ef1b4e	garment_helmetfirefighter_fr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Firefighter helmet (costume) (garment model helmetfirefighter_fr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 05040263	garment_jacketracer_fr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model jacketracer_fr1_000_slim_h_hd_long); in Blacked-out biker (named Dirt Bike)	sg148/a3
+040588cb	garment_masksdust_fr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Dust mask (costume) (garment model masksdust_fr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+db90cf40	garment_masksdust_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Dust mask (costume) (garment model masksdust_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+c961c1de	garment_masksgas_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Gas mask (costume) (garment model masksgas_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+739e9f8d	garment_masksnovelty_fr1_075_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Cyborg mask (costume) (garment model masksnovelty_fr1_075), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+45ea9958	garment_masksnovelty_mr1_044_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Gimp hood (costume, charcoal) (garment model masksnovelty_mr1_044), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+7164f04c	garment_masksnovelty_mr1_044_002_002	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Gimp hood (costume, black) (garment model masksnovelty_mr1_044), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+04912531	garment_masksnovelty_mr1_048_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Rabbit mask (costume) (garment model masksnovelty_mr1_048), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+e4230d32	garment_masksnovelty_mr1_053_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Old Person Mask (costume) (garment model masksnovelty_mr1_053), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+f6ecd8e2	garment_masksnovelty_mr1_057_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Zombie mask (costume) (garment model masksnovelty_mr1_057), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+f253ef95	garment_masksnovelty_mr1_059_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Cat mascot head (costume) (garment model masksnovelty_mr1_059), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+c69879c5	garment_masksnovelty_mr1_060_001_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty mask (Mascot costume, orange) (garment model masksnovelty_mr1_060), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 b6f2da7a	garment_masksnovelty_mr1_060_001_002	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Mascot	sg148/a3
 19755ec5	garment_masksnovelty_mr1_063_002_001	named				no	Save Garage 1.48.0 item catalogue (engine/itemcatalog.py)	joaat matches; only in edited saves	itemcatalog
+2aa17e91	garment_masksnovelty_mr1_064_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Caricature mask (costume, slicked hair) (garment model masksnovelty_mr1_064), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+98c44f30	garment_masksnovelty_mr1_067_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Ball gag (costume) (garment model masksnovelty_mr1_067), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+e5853c87	garment_masksnovelty_mr1_071_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Caricature mask (costume, grinning man) (garment model masksnovelty_mr1_071), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+b5e1e9e8	garment_masksnovelty_mr1_072_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Caricature mask (costume, side parting) (garment model masksnovelty_mr1_072), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+ed18ae9d	garment_masksnovelty_mr1_073_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Animal head mask (costume) (garment model masksnovelty_mr1_073), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 aa9decef	garment_s01_armortorsomilitary_fr1_000_001	likely	Body Armor (Black)			yes	gscan_s01: scheme garment_s01_<type>_<fr1|mr1>_<NNN>_<VVV> (attested stem armortorsomilitary_fr1_000): type fits slot slotid_wardrobe_armor_torso,slotid_locker…		round12/wardrobe_kits
 63eebfa8	garment_s01_armortorsomilitary_mr1_000_001	likely	Body Armor (Black)			yes	gscan_s01: scheme garment_s01_<type>_<fr1|mr1>_<NNN>_<VVV> (attested stem armortorsomilitary_mr1_000): type fits slot slotid_locker_armor_01,slotid_wardrobe_ar…		round12/wardrobe_kits
 cf6b169f	garment_s01_armortorsomilitary_mr1_000_003	likely	Body Armor (Brown)			no	Save Garage garment search over the game's drawable names (decoy-checked)	joaat matches; grade family (another colour of the model is named too)	garmentdata.FOUND
-03fc7fc1	garment_s01_armortorsomilitary_mr1_000_008	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model armortorsomilitary_mr1_000_regular_ws00); in Bird in the Hand	sg148/a3
+03fc7fc1	garment_s01_armortorsomilitary_mr1_000_008	likely	Body Armor (Earthy Green)			no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model armortorsomilitary_mr1_000_regular_ws00); in Bird in the Hand	sg148/a3
 4336720c	garment_s01_armortorsoswat_fr1_001_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model armortorsoswat_fr1_001_regular_ws02); in Police	sg148/a3
 1f0413a1	garment_s01_backpacktank_fr1_000_001	likely				no	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item	sg148/a2
 d28a15ab	garment_s01_backpacktank_mr1_000_001	likely				no	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item	sg148/a2
@@ -4657,9 +4690,23 @@ af70107c	garment_s01_wrapneckgaiter_mr1_000_003	likely	Guardia Neck Gaiter (Red,
 7f47b02c	garment_s01_wrapneckgaiter_mr1_000_007	likely	Neck Gaiter (Blue Digital Camo)			no	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item; only in edited saves	sg148/a2
 1839620d	garment_s01_wrapneckgaiter_mr1_000_008	likely	Neck Gaiter (Green Duck Camo)			no	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item; only in edited saves	sg148/a2
 0efb4f91	garment_s01_wrapneckgaiter_mr1_000_009	likely	Neck Gaiter (Beige & Green Camo)			no	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item; only in edited saves	sg148/a2
+b44fbbd1	garment_sc_fast_demon_fingernailscostume_fr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Demon claws (costume) (garment model fingernailscostume_fr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+be89e82d	garment_sc_fast_demon_toenailscostume_fr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Demon toenails (costume) (garment model toenailscostume_fr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+9851d678	garment_schelmetdemon_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Wooden demon mask (costume) (garment model schelmetdemon_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+759d771d	garment_schornsdemon_fr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Demon horns (costume) (garment model schornsdemon_fr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+566c6919	garment_schornsdemon_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Demon horns (costume) (garment model schornsdemon_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+356158ca	garment_scuppergarmentdemon_fr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Demon strap top (costume) (garment model scuppergarmentdemon_fr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+b049e8a5	garment_shadesnovelty_mr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Star shades (orange) (garment model shadesnovelty_mr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+499964a2	garment_shirtpajama_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Pyjama shirt (costume, navy) (garment model shirtpajama_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+abfc95ad	garment_shoescovers_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Shoe covers (costume) (garment model shoescovers_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+07e75ff4	garment_shoesnovelty_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty shoes (costume, colour 1) (garment model shoesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
+8c896b7a	garment_shoesnovelty_mr1_000_003_006	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty shoes (Mascot costume, colour 6) (garment model shoesnovelty_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 37d14207	garment_shoesnovelty_mr1_000_003_007	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Mascot	sg148/a3
+a839d1ac	garment_shoesnovelty_mr1_003_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Novelty shoes (costume, model 3) (garment model shoesnovelty_mr1_003), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 def65190	garment_shoessneakers_fr1_011_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Waitress	sg148/a3
+9e0cbabd	garment_shortspajama_mr1_000_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Pyjama shorts (costume, navy) (garment model shortspajama_mr1_000), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 fe941ccf	garment_tapepasties_fr1_002_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces; in Stripper	sg148/a3
+13275913	garment_tapepasties_mr1_001_002_001	named				no	Save Garage 1.54.0 try-on pieces (engine/tryonpieces.py)	joaat matches; Shell pasties (Merman costume) (garment model tapepasties_mr1_001), a costume piece only other characters wear, not in the game's item database	round33/tryonpieces
 4c8626cc	garment_watchsmart_fr1_000_002_001	likely				no	Save Garage 1.48.0 outfit-kit search	joaat matches; named from GTA VI Explorer model names of the outfit pieces (model watchsmart_fr1_000_regular_ws00); in Cartel Heist + Wrap Bandana 000 001 (Cooties), Cartel Heist + Wrap Bandana 000 009, Cartel Heist ban…	sg148/a3
 83675bce	groom_s01_chesthairfull_mr1_003_000	likely	Hairy Chest			yes	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item; seen in a game-written save	sg148/a2
 ae3555cf	groom_s01_hairbob_fr1_006_wavy_l06_000	likely	Cecilia Chop			yes	Save Garage 1.48.0 name search (decoy-checked)	joaat matches; template search, kept where kind, character and numbering fit the item; seen in a game-written save	sg148/a2
@@ -4745,11 +4792,28 @@ d9f82267	vehicle_trunk_storage_6	confirmed				yes	brute force; three items in sl
 b3fe62f0	vehiclemod_cmn_bonnet_catch_03	confirmed	Pull Pin Catches			yes	vehiclemod_ + generalized mod model stem (DurtyFree FragmentList/DrawableList) + number; 1.8e7 candidates, 8 decoy hits vs 3 junk real hits that were dropped; …		round7/inventory
 4ca81445	vehiclemod_cmn_bonnet_catch_06	confirmed	Pinned Modern Catches			no	vehiclemod_ + generalized mod model stem (DurtyFree FragmentList/DrawableList) + number; 1.8e7 candidates, 8 decoy hits vs 3 junk real hits that were dropped; …		round7/inventory
 13cdd65c	vehiclemod_cmn_plaque_lr_10	confirmed	Vice City Car Club Alternate Plaque			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_impaler6…		round7/inventory
+e7481c10	vehiclemod_cmn_respray_eng_exh_tips_metal_chrome	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 81c0c69b = joaat('cmn_respray_eng_exh_tips_metal_chrome')	round33/vmod
+e3e36685	vehiclemod_cmn_respray_ext_bonnet_paint1	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 8f6c99f0 = joaat('cmn_respray_ext_bonnet_paint1')	round33/vmod
+db6bd880	vehiclemod_cmn_respray_ext_bumper_f_metal_black	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 857eb2e8 = joaat('cmn_respray_ext_bumper_f_metal_black')	round33/vmod
+2691234d	vehiclemod_cmn_respray_ext_bumper_f_metal_chrome	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word cd31f242 = joaat('cmn_respray_ext_bumper_f_metal_chrome')	round33/vmod
+a6339ed2	vehiclemod_cmn_respray_ext_bumper_r_metal_black	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word c0e8e684 = joaat('cmn_respray_ext_bumper_r_metal_black')	round33/vmod
+459a3419	vehiclemod_cmn_respray_ext_bumper_r_metal_chrome	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word adcbf604 = joaat('cmn_respray_ext_bumper_r_metal_chrome')	round33/vmod
+97c78f65	vehiclemod_cmn_respray_ext_mirrors_metal_chrome	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 74cae11c = joaat('cmn_respray_ext_mirrors_metal_chrome')	round33/vmod
+8bf38de0	vehiclemod_cmn_respray_ext_roof_colour_black1	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 7ebfae98 = joaat('cmn_respray_ext_roof_colour_black1')	round33/vmod
+bd46f5dd	vehiclemod_cmn_respray_ext_trim1_metal_chrome	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word dc67eca1 = joaat('cmn_respray_ext_trim1_metal_chrome')	round33/vmod
 8ccbed3f	vehiclemod_cmn_seats_retro_02	confirmed	High-back Bucket Seats			yes	per-item grammar vehiclemod_cmn_<slot part>_<part token>_<NN> (30 decoys per item); both ganado seat options hit the same vehiclemod_cmn_seats_retro_NN form; t…		round7/inventory
 23ea9b7a	vehiclemod_cmn_seats_retro_05	confirmed	Premium Seats			no	per-item grammar vehiclemod_cmn_<slot part>_<part token>_<NN> (30 decoys per item); both ganado seat options hit the same vehiclemod_cmn_seats_retro_NN form; t…		round7/inventory
 2387a82a	vehiclemod_cmn_stwheel_lr_10	confirmed	Chrome Lowrider Uni Spoke			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_impaler6…		round7/inventory
 53c52828	vehiclemod_cmn_stwheel_retro_02	confirmed	Retro 2 Spoke With Charcoal Accent			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_ganado_b…		round7/inventory
 03ca8984	vehiclemod_cmn_stwheel_retro_11	confirmed	4 Bar With Trim Accent			no	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_ganado_b…		round7/inventory
+7521f812	vehiclemod_cmn_wearstate_bodywork_clean	confirmed	Restore Bodywork			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 0baf33d1 = joaat('cmn_wearstate_bodywork_clean')	round33/vmod
+f976a238	vehiclemod_cmn_wearstate_engine_clean	confirmed	Restore Engine			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word f9c270bb = joaat('cmn_wearstate_engine_clean')	round33/vmod
+f6d8fc32	vehiclemod_cmn_wearstate_exhaust_clean	confirmed	Restore Exhaust			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 1dfb7dd6 = joaat('cmn_wearstate_exhaust_clean')	round33/vmod
+d43ad209	vehiclemod_cmn_wearstate_interior_clean	confirmed	Restore Interior			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 1296d630 = joaat('cmn_wearstate_interior_clean')	round33/vmod
+7e417c7c	vehiclemod_cmn_wearstate_tires_clean	confirmed	Restore Tires			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 94dd81f3 = joaat('cmn_wearstate_tires_clean')	round33/vmod
+9b13bceb	vehiclemod_cmn_wearstate_wheels_clean	confirmed	Restore Wheels			yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 94b4b4bc = joaat('cmn_wearstate_wheels_clean')	round33/vmod
+9779c2ef	vehiclemod_front_rear_lplate_leo_classic_01	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 2d08d0f8 = joaat('front_rear_lplate_leo_classic_01')	round33/vmod
+4b1fcfda	vehiclemod_front_rear_lplate_leo_modern_01	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word f6f10845 = joaat('front_rear_lplate_leo_modern_01')	round33/vmod
 60b036ea	vehiclemod_ganado_bonnet_02	confirmed	Cowl Hood			no	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_ganado_b…		round7/inventory
 fbcf55c8	vehiclemod_ganado_bumf_01	confirmed	Overriders			no	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_ganado_b…		round7/inventory
 0e40e8e5	vehiclemod_ganado_bumr_01	confirmed	Overriders			no	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_ganado_b…		round7/inventory
@@ -4763,6 +4827,7 @@ d399e622	vehiclemod_ganado_tb_acc_retro_03	confirmed	Camper Shell			no	vehiclemo
 64b218ac	vehiclemod_impaler6_bumf_01	confirmed	Overriders			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_impaler6…		round7/inventory
 fe3309aa	vehiclemod_impaler6_bumr_01	confirmed	Overriders			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_impaler6…		round7/inventory
 4b198c02	vehiclemod_impaler6_exhaust_mu_10	confirmed	Dual Square Exit Exhausts			yes	vehiclemod_ + generalized mod model stem (DurtyFree FragmentList/DrawableList) + number; 1.8e7 candidates, 8 decoy hits vs 3 junk real hits that were dropped; …		round7/inventory
+164c49d1	vehiclemod_lplate_mount01	confirmed				yes	the game's item catalogue (vehicle mod table) and its part names	joaat matches; the catalogue's entry for this item fits part word 00d34c67 = joaat('lplate_mount01')	round33/vmod
 0e238755	vehiclemod_nitrous_boost_basic	confirmed	Nitrous Boost			yes	someasshole (TwistIt research handoff), joaat-checked		round32/twistit
 90721ba8	vehiclemod_rim_lowrider_017	confirmed	Laced Up Straight Wire Bi-Wing			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_impaler6…		round7/inventory
 d9c6cd24	vehiclemod_rim_muscle_007	confirmed	Flat Muscle Fives			yes	vehiclemod_ + mod model name from the DurtyFree GTA VI FragmentList/DrawableList (5.1e6 candidates, 1 decoy hit vs 30 real); fits its slot slotid_vmod_tulip_ba…		round7/inventory
@@ -5773,7 +5838,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 11a61c28				VCIA Takedown pencil skirt (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model skirtpencil_fr1_001_slim_hw_mid)		no			
 125ba3a1						yes			
 15a16cb0				Lucia's story hairstyle 'Curly side ponytail' (a hair-style KitName in PlayerAppearance, no shop sells it); model hairponytail_fr1_014_wavy_l08; tested on a PS5		no			
-164c49d1						yes			
 176b1b7d						yes			
 17a43eea				The Cartel Heist disposable gloves (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model glovesdisposable_fr1_000_short)		no			
 18b2f3a2				Motocross top (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE))		no			
@@ -5791,7 +5855,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 24844eac				Police military belt (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model beltattachmentmilitary_mr1_000_regular_ws00)		no			
 26457c8e						yes			
 265c3a71						yes			
-2691234d						yes			
 29a5e8cb				Jumpsuit V-neck T-shirt (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model tshirtvneck_fr1_008_disheveled_cc_un_short)		no			
 2a7b538b				Look setting shared by Jason and Lucia (no mesh) (Save Garage's description, not a name; medium: also in Jason's base-look records next to his body items)		no			
 2d8f078c						yes			
@@ -5811,7 +5874,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 42a9a6b5			Intense Blonde Balayage	Hair colour: Blonde Balayage 001 (Save Garage's description, not a name; medium: Leonida display name)		yes			
 42d5b274						yes			
 4584c959			Coatrez Metallic			yes			
-459a3419						yes			
 45cbd48b				Lucia's story hairstyle 'Sleek high ponytail' (a hair-style KitName in PlayerAppearance, no shop sells it); model hairponytail_fr1_012_straight_l08; tested on a PS5		no			
 484484a3						yes			
 49c65f9e						yes			
@@ -5820,7 +5882,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 4a34cd78						yes			
 4aa6e4ba						yes			
 4ae65476						yes			
-4b1fcfda						yes			
 4b4fb8d3						yes			
 4c6fb916			Transparent Tropical			yes			
 4d521c5e			Stiff Tip Micro			yes			
@@ -5861,7 +5922,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 70f67eb2				Officer XXX cat-eye sunglasses (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model shadescateye_fr1_006_small_ws00)		no			
 7185e077						yes			
 72151ac3						yes			
-7521f812			Restore Bodywork			yes			
 771354c4						yes			
 7714ce5e				Officer XXX aviator sunglasses (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model shadesaviators_mr1_009_regular_ws00)		no			
 783c72b1			Tungsten			yes			
@@ -5869,7 +5929,6 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 796bab68				The Cartel Heist neck gaiter (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model wrapneckgaiter_fr1_000_regular_ws01)		no			
 79c71a69				Hair: cornrows (Cooties) (Save Garage's description, not a name; medium: GTA VI Explorer model haircornrows_fr1_004_braided_l07_non_non_n)		no			
 7b3dc03d				Black tactical gloves, fingerless (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE); model per GTA VI Explorer: glovestactical_mr1_000_regular_short)		no			
-7e417c7c			Restore Tires			yes			
 7e7b7381				Motocross trousers (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE))		no			
 7f1f68ac						yes			
 82c4094b				Bird in the Hand military vest (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model armortorsomilitary_mr1_000_regular_ws00)		no			
@@ -5881,21 +5940,17 @@ eba4bbde	weaponspec_tool_flashlight_default	confirmed	Flashlight			yes	brute for
 88e64edf						yes			
 89efd6a5						yes			
 8a9e6ff7			Competition			yes			
-8bf38de0						yes			
 8c1dfafe						yes			
 8c4b46b0			Coatrez Metallic			yes			
 8f35d980				The Cartel Heist dress trousers (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model pantsdress_mr1_009_regular_mw_long)		no			
 94ad4849						yes			
 94cb20e2				Bird in the Hand tactical goggles (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model gogglestactical_mr1_001_large_ws00)		no			
-9779c2ef						yes			
-97c78f65						yes			
 9845448e				Motocross goggles (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE))		no			
 984fa1ba				Soldier tactical trousers (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model pantstactical_mr1_001_regular_mw_long)		no			
 998d7603				Zombie look: teeth (Save Garage's description, not a name; medium: Explorer model teethmodular_fr1_000)		no			
 99a2d578						yes			
 99d6475a						yes			
 9ab957be						yes			
-9b13bceb			Restore Wheels			yes			
 9b8c3c63				VCIA Takedown round glasses (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model specsround_fr1_003_regular_ws00)		no			
 9bd7726a				Hair: top knot (Dealer's Choice) (Save Garage's description, not a name; medium: GTA VI Explorer model hairtopknot_fr1_000_wavy_l08_non_sb_m)		no			
 9ce540c9						yes			
@@ -5910,7 +5965,6 @@ a562360d				VCIA Takedown court shoes (costume) (Save Garage's description, not 
 a5d7a767				Jumpsuit goatee (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model beardgoatee_mr1_003_straight_l05_n)		no			
 a5e222d4			Crosstown Garage			yes			
 a61b8949						yes			
-a6339ed2						yes			
 a6e45ac6				Bird in the Hand tactical goggles (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model gogglestactical_fr1_001_large_ws00)		no			
 a7f9a1af				Police cap (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model hatcapcasual_fr1_001_regular_ws00)		no			
 a9de4911				Hospital gown (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model dresshospital_fr1_000_loose_mid)		no			
@@ -5938,7 +5992,6 @@ bbb8e392						yes
 bc3515b9				Sunglasses (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE); model per GTA VI Explorer: shadesaviators_fr1_001_regular_ws00)		no			
 bc6fec64				Ripped black jeans (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE); model per GTA VI Explorer: pantsjeans_fr1_019_slim_mw_long)		no			
 bd1876db						yes			
-bd46f5dd						yes			
 bdfb6b05				Cape (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE))		no			
 bfbc2b95						yes			
 c102d402				Zombie cropped tank top (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model cs_iris_tanktopcropped_fr1_000_slim_un)		no			
@@ -5965,7 +6018,6 @@ d072adaa						yes
 d12abbb8			Standard Polymer			yes			
 d16bd277						yes			
 d2933533				Officer XXX thong (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model undiesthong_mr1_000_compression_lw)		no			
-d43ad209			Restore Interior			yes			
 d5c3c471						yes			
 d655021e			Light Bronze			yes			
 d74179c5						yes			
@@ -5974,18 +6026,15 @@ d92e72fa			Standard Polymer			yes
 d9ac85a8						yes			
 d9c948a5						yes			
 db44180c						yes			
-db6bd880						yes			
 dc2dcd96			General Surgeon - Pink			yes			
 de72c037				Jumpsuit V-neck T-shirt (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model tshirtvneck_mr1_002_loose_cc_un_short)		no			
 e3305e00				Soldier tactical gloves (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model glovestactical_mr1_001_regular_medium)		no			
 e3570f00				The Cartel Heist wraparound sunglasses (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model shadeswrap_mr1_001_regular_ws00)		no			
 e3c07ceb			Bathrobe			yes			
-e3e36685						yes			
 e3f0b72f				The Cartel Heist cargo trousers (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model pantscargo_fr1_016_regular_hw_long)		no			
 e5783f10				Police tactical boots (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model bootstactical_fr1_000_mid_fh)		no			
 e5d8ced5			Tungsten			yes			
 e6756d72				VCIA Takedown swim briefs (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model undiesswimming_fr1_005_compression_lw)		no			
-e7481c10						yes			
 e88cb885						yes			
 e91b96f1				Black gloves (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE); model per GTA VI Explorer: glovestactical_fr1_000_regular_short)		no			
 e928138c				Dark trousers (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE); model per GTA VI Explorer: pantsjeans_mr1_001_slim_lw_long)		no			
@@ -6002,12 +6051,10 @@ f3907540						yes
 f3a33959			Wood			yes			
 f4e5e1e4						yes			
 f542ffdd			Aftermath 3-9× Variable Zoom			yes			
-f6d8fc32			Restore Exhaust			yes			
 f6dc38dd						yes			
 f74a3407						yes			
 f78ca205						yes			
 f7d5f3de				Lucia's story hairstyle 'Mid-length wavy ponytail' (a hair-style KitName in PlayerAppearance, no shop sells it); model hairponytail_fr1_013_wavy_l08; not tested on a PS5 yet		no			
-f976a238			Restore Engine			yes			
 fafbe696				VCIA Takedown cargo shorts (costume) (Save Garage's description, not a name; medium: GTA VI Explorer model shortscargo_mr1_000_regular_lw_long)		no			
 fbc312fd			Vapid Dominator Buggy			yes			
 fc317d49				Black gloves (Save Garage's description, not a name; ps5: Save Garage label (garments.EVIDENCE))		no			

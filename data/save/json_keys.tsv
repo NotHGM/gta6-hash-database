@@ -314,6 +314,8 @@ fb5833a9	ModelName	confirmed	tarekmania/gta6-namehash dictionary.json (GTA V nam
 a3808255	moneyCheated	confirmed	tarekmania/gta6-namehash dictionary.json (GTA V names); lynxnathan/rage-tools-vi names.tsv; asm512/gta6-name-recovery names.tsv (name list) [exact-case hash]		all_names.json
 acec22be	Name	confirmed	tarekmania/gta6-namehash dictionary.json (GTA V names); tarekmania/gta6-namehash confirmed.json; lynxnathan/rage-tools-vi names.tsv; HolyRoses/gta6-explorer; f…		all_names.json
 872289a1	NameHashes	likely	asm512 names.tsv (cracked); brute force PascalCase; brute force PascalCase (top-3000 words); brute force PascalCase (wide) [exact-case hash]		all_names.json
+b3d46c50	NameOptions1	named	Save Garage 1.54.0 (engine/vehiclenames.py)	exact-case joaat matches; the vehicle row's columns of the phone app's name words, read on the owner's saves	round33/sg154
+a5a2cfed	NameOptions2	named	Save Garage 1.54.0 (engine/vehiclenames.py)	exact-case joaat matches; the vehicle row's columns of the phone app's name words, read on the owner's saves	round33/sg154
 98874c72	Names	confirmed	tarekmania/gta6-namehash dictionary.json (GTA V names); HolyRoses/gta6-explorer; femga/rdr3_discoveries; asm512/gta6-name-recovery names.tsv (name list); brute…		all_names.json
 fd98f03c	NewsArticleSaveData	likely	round 13 per-section search with suffix slot (6.8e7 candidates per hash, 0/40 decoys hit). ScriptNewsApp list of {ArticleId, postFlags}		round13/keys
 1d8112f1	NewsStoryState	likely	tarekmania/gta6-namehash dictionary.json (GTA V names); lynxnathan/rage-tools-vi names.tsv [exact-case hash]		all_names.json
@@ -753,7 +755,6 @@ a401d8b2	WorldStateFlags	likely	upgrade of an earlier weak name: re-found by the
 9e9b78e2					
 a1d9c8d8					
 a3754101					
-a5a2cfed					
 a5df1ac7					
 a67bd37a					
 a7718e06					
@@ -765,7 +766,6 @@ ab38329c
 af496451					
 b0c6c66b					
 b2cf327c					
-b3d46c50					
 b42bea57					
 b43564ac					
 b4761ce7					

@@ -2378,7 +2378,7 @@ hash	names	sources	in_mit_index
 145c754f	IgnoreHomingCloseThresholdCheck	two-play-openrage	yes
 14624da7	swag_pills2	two-play-openrage	yes
 14657890	MaxDuckBreakLockOnTime	two-play-openrage	yes
-1465a09b	hatcapbackwards	tarekmania-confirmed	
+1465a09b	hatcapbackwards	tarekmania-confirmed	yes
 146618c9	CTaskGoToScenario__Tunables	two-play-openrage	yes
 14695f4a	distortionsampler	two-play-openrage	yes
 1470edc0	PRIORITY | Priority | priority	tarekmania-confirmed,two-play-openrage	yes
@@ -3574,7 +3574,7 @@ hash	names	sources	in_mit_index
 1f4552de	InventoryTag	sixng	yes
 1f4b17e4	ePark_Exit	sixng,tarekmania-confirmed	yes
 1f4de481	DA_DISABLE_IN_FIRST_PERSON	sixng,tarekmania-confirmed,two-play-openrage	yes
-1f500350	tempesta_excon_police_oceanbeach_preset1	neon-tide	
+1f500350	tempesta_excon_police_oceanbeach_preset1	neon-tide	yes
 1f50320b	LeanSidewaysAngleSmoothingRateMin	two-play-openrage	yes
 1f5173cc	MinDistToPlayEntryAnim	two-play-openrage	yes
 1f5634df	entity_set_bombs	two-play-openrage	yes
@@ -5368,7 +5368,7 @@ hash	names	sources	in_mit_index
 2f54d981	tracks	sixng,two-play-openrage	yes
 2f551907	RequestPriority	sixng	yes
 2f56ab83	DampenRootTargetWeight	two-play-openrage	yes
-2f56bea2	bison1800_police_excon_rarevehicles_preset1	neon-tide	
+2f56bea2	bison1800_police_excon_rarevehicles_preset1	neon-tide	yes
 2f57c0c6	EVENT_PLAYER_HAT_KNOCKED_OFF	sixng,tarekmania-confirmed	yes
 2f584072	FlowSpeed	sixng	yes
 2f5becb9	NormalWeightPower	two-play-openrage	yes
@@ -16314,7 +16314,7 @@ hash	names	sources	in_mit_index
 8ef03452	DoorBreacher	sixng,tarekmania-confirmed	yes
 8ef04b0b	decorative_01	two-play-openrage	yes
 8ef5d12d	HeadMask	sixng	yes
-8ef66517	dominatorbuggy_pv_preset1	neon-tide	
+8ef66517	dominatorbuggy_pv_preset1	neon-tide	yes
 8ef931f5	IsRunning	sixng	yes
 8efb2975	refractsampler	two-play-openrage	yes
 8efb35b4	Rooftop	sixng,tarekmania-confirmed	yes
@@ -17813,7 +17813,7 @@ hash	names	sources	in_mit_index
 9bafed7f	Parachuting	sixng,tarekmania-confirmed,two-play-openrage	yes
 9baff968	FirstPersonVehicleMeleeClipSet	two-play-openrage	yes
 9bbb6e2c	baseId	sixng	yes
-9bbfb64c	body_kit	tarekmania-confirmed	
+9bbfb64c	body_kit	tarekmania-confirmed	yes
 9bc50743	Cougar	sixng,tarekmania-confirmed	yes
 9bc6ee5e	CScenarioConditionHeadbobMusicGenre	two-play-openrage	yes
 9bccadf7	CConditionalClipSetVFX	two-play-openrage	yes
@@ -18899,7 +18899,7 @@ a4ffa5a2	CDeformableBoneData	two-play-openrage	yes
 a502bd3c	transparentsrcmap	two-play-openrage	yes
 a5035101	decalWetColR	two-play-openrage	yes
 a50488b2	set_int_mod_trophy_career	two-play-openrage	yes
-a5088879	coquette4_excon_police_capri_preset1	neon-tide	
+a5088879	coquette4_excon_police_capri_preset1	neon-tide	yes
 a50a9ba8	MinNumberFakeApproaches	two-play-openrage	yes
 a50d8d66	set_lighting_hangar_b	two-play-openrage	yes
 a50e5312	StrafeDirectionLerpRateMaxPlayer	two-play-openrage	yes
@@ -23140,7 +23140,7 @@ cbdbf631	crackedgebumpamount	two-play-openrage	yes
 cbdc7ee0	DesiredSpeedToBringLegIn	two-play-openrage	yes
 cbdd3f04	ExitVehicleBlendOutDuration	two-play-openrage	yes
 cbde349c	Till	sixng,tarekmania-confirmed	yes
-cbdec502	elegy_pv_preset1	neon-tide	
+cbdec502	elegy_pv_preset1	neon-tide	yes
 cbe0db3b	MinHeightAboveVehicleDriverSeat	two-play-openrage	yes
 cbe2712d	standard_cutout_hbb_ground	tarekmania-confirmed	
 cbe278a4	BloodFresnel	two-play-openrage	yes
