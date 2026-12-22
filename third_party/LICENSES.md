@@ -346,6 +346,17 @@ Used in: data/community (gta6-text-lang), from commit 932ac7c: the 14,004 text l
 game's text tables (the `label` column of en-US.tsv, each checked to hash to its string key). Names and hashes only;
 none of the game text. The dump itself is credited to CyberLeek. No license file.
 
+## six.mics.dev
+
+Used in: data/community (six.mics.dev) and data/community-sixmics. Taken from the asset catalogue published at
+https://six.mics.dev (props, characters, clothes, weapons and vehicles): 38,009 hashes with the site's names and
+category data. Of these, 35,971 names hash to their own hash (lower-case joaat) and are merged into the MIT index in
+data/community/ with the source `six.mics.dev`, only as names or as an extra source on names already there, never
+overwriting an existing name; the other 2,038 rows (2,037 placeholder ids and one name that does not hash to its hash)
+are not in the index. The full catalogue, with its section, category, label and archive columns, is kept in
+data/community-sixmics/catalogue.tsv (see its README). Names, hashes and categories only. The site publishes no
+license. If you run it and want this removed or credited differently, open an issue.
+
 # Sources not used
 
 ## OpenVI-CE-Team/GTA6-StringsDatabase

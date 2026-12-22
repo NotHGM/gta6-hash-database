@@ -62,7 +62,7 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 1,731,544 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 1,731,636 hashes with every name proposed
 for them and where each came from. It merges:
 
 - `game-files`: archive entry names read from the game files (Xbox Series 1.0.2.1) by our own runs, or found by our own
@@ -80,7 +80,8 @@ for them and where each came from. It merges:
 - the radio track categories and DJ speech categories of CherryXIV's GTA VI Radio Simulator (`radiosim`), the text
   label names recovered in psviethoa's gta6-text-lang (`gta6-text-lang`, dumped by CyberLeek), the names in DurtyFree's
   GTA VI data dumps (`durtyfree`, with its 210,645 model names) and in Zia-ullah-khan's car spawn maps
-  (`zia-ullah-khan`).
+  (`zia-ullah-khan`), and the hash-verified names from six.mics.dev's asset catalogue (`six.mics.dev`, 35,971 names,
+  92 of them on hashes the index had not named before; its full catalogue is in `data/community-sixmics/`).
 
 A hash can have several names. When one of them comes from `save-garage`, that name has been checked against real
 saves; one from `game-files` is in the game's own files.
@@ -106,6 +107,14 @@ OnlyMoisties' table the PS5 handler, parameters and return type. Sources: OnlyMo
 `hashes.tsv`: 28,955 hashes named by SixNG, Two-Play/openRAGE, tarekmania's confirmed layer (which uses SixNG),
 Neon Tide's vehicle preset ids and VIper's timecycle names. Their GPL licences don't allow them in the MIT index, so
 this folder is GPL-3.0 (see its `README.md` and `LICENSE`); 1,724 of the hashes aren't in the MIT index.
+
+### `data/community-sixmics/`: the six.mics.dev catalogue
+
+`catalogue.tsv`: the 38,009-row asset catalogue from [six.mics.dev](https://six.mics.dev) (props, characters,
+clothes, weapons and vehicles), kept for the category data the community index has no column for (section, category,
+label, the archive each asset lives in). Its 35,971 hash-verified names are merged into the MIT index above as
+`six.mics.dev`; the 2,038 rows with a placeholder id or a name that does not hash to its hash live only here. See its
+`README.md`.
 
 ### `data/game/`: game data tables
 
@@ -193,7 +202,9 @@ MIT (`LICENSE`) for this repository's own work. The asm512, lynxnathan, tarekman
 VI, GTA VI Radio Simulator, gta6-explorer and vicerpf name lists and the radio catalog are MIT licensed too; their license texts are in `third_party/LICENSES.md`.
 
 DurtyFree's GTA VI data dumps, Zia-ullah-khan's car spawn maps, Cuebert's gta6-save-editor (three save field names),
-OnlyMoisties' native table and psviethoa's gta6-text-lang (text label names) are published without a license. Only their names, hashes and tables are used here, each marked with its source, and
+OnlyMoisties' native table, psviethoa's gta6-text-lang (text label names) and six.mics.dev's asset catalogue (names
+and categories, in `data/community/` and `data/community-sixmics/`) are published without a license. Only their names,
+hashes and tables are used here, each marked with its source, and
 the MIT license here does not cover them. If you wrote one of them and want it taken out or credited differently, open
 an issue.
 

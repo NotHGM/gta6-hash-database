@@ -1,6 +1,6 @@
 {
  "collectibles": 1012,
- "community_hashes": 1731544,
+ "community_hashes": 1731636,
  "game_data": 4743,
  "game_vehicles": 324,
  "gang_operations": 44,
@@ -17,6 +17,8 @@
  "radio_tracklist": 1013,
  "robbery_locations": 175,
  "sections": 82,
+ "sixmics_catalogue": 38009,
+ "sixmics_names": 35971,
  "slots": 586,
  "slots_named": 554,
  "stat_bases": 386,
