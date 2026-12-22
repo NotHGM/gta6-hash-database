@@ -62,7 +62,7 @@ The columns that matter most:
 
 ### `data/community/`: every known name, merged by hash
 
-`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 1,731,636 hashes with every name proposed
+`hashes_0.tsv` to `hashes_f.tsv`, split by the first hex digit of the hash: 1,732,552 hashes with every name proposed
 for them and where each came from. It merges:
 
 - `game-files`: archive entry names read from the game files (Xbox Series 1.0.2.1) by our own runs, or found by our own
