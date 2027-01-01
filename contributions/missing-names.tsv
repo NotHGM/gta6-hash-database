@@ -18433,3 +18433,363 @@ fb22acfe	Player_MeleeDodge	other	lower	timecycle modifier name: plain text name 
 c4219162	SPOTMETER_cinematicCam	other	lower	timecycle modifier name: plain text name attribute in the timecycle modifier XML files; the executable looks the modifier up with this hash	own research (string scan)	Xbox 1.0.2.1
 18db9076	SPOTMETER_default	other	lower	timecycle modifier name: plain text name attribute in the timecycle modifier XML files; the executable looks the modifier up with this hash	own research (string scan)	Xbox 1.0.2.1
 7d4ea216	SPOTMETER_torch	other	lower	timecycle modifier name: plain text name attribute in the timecycle modifier XML files; the executable looks the modifier up with this hash	own research (string scan)	Xbox 1.0.2.1
+56db4a62	blood_compound_fracture	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+d941d46e	blood_compound_fracture_uw	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+acd2b053	blood_entry_alien	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+d7373761	blood_entry_alien_enemy_veh	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+2fd4b8c6	blood_entry_alien_underwater	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+0be2f5f4	blood_exit_veh	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+06c5b750	blood_glancing	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+336d08c6	blood_impact_entry_shovel	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+f62cd553	blood_impact_melee_blunt_metal	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+092e2dfd	blood_pulverize_animal	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+d416ee66	comic_melee_impact	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+0a0c5975	ent_amb_act_race_st_jumps_landing_flare	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+7fef5e0d	ent_amb_electric_sparks	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+d32dfe0c	ent_amb_electric_sparks_lrg	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+65b249ae	ent_amb_electric_sparks_spawner	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+702a8482	ent_amb_fire_campfire_plume	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+26e79a91	ent_amb_fire_firepit	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+50d6a685	ent_amb_fire_flare	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+2970b59d	ent_amb_fire_int_fireplace	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+5aef728d	ent_amb_fire_int_fireplace_embers	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+888fb70d	ent_dst_aircon_exp	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+a439f358	ent_dst_aircon_fire_top	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+6e9df69d	exp_grd_canister_lrg	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+cc8217b5	liquid_leak_oil	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+951fe952	melee_impact_blunt	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+b5991600	ped_whale_blood_pool_water	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+e841421f	scr_arc_bb_blood_entry	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+943db037	scr_arc_svr_weap_tracer_smoke	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+5bcff28b	sp_ent_electric_spark_trails	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+df27d1d2	src_arc_bb_blood_entry_rpg	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash; the blood effect tables refer to it by the same hash	own research (string scan)	Xbox 1.0.2.1
+72704b89	veh_damage_console_electric_sparks	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+36f63194	weap_arc_tj_muz_handgun	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+17b6725b	weap_barrel_smoke_handgun	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+7a6ee472	weap_barrel_smoke_handgun_trail	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+06cada62	weap_bul_entry_cardboard	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+b657ce98	weap_bul_entry_cardboard_paper_bits	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+ee3a445b	weap_bul_entry_veg_twigs	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+dab2a47d	weap_muz_handgun	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+0b59ab3b	weap_muz_heli_missile	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+db7c35a2	weap_muz_shotgun	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+824799f8	weap_tracer_smoke	other	lower	particle effect, emitter or particle rule name: plain text in the particle effect files, which also hold its hash	own research (string scan)	Xbox 1.0.2.1
+2f9a35fa	2wheel	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+33181970	ammo9mm	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5bae051b	Bagel_Bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+932bf1cd	bigball_bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f0ab391e	biggerChunks	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6b1f31c7	bleedHigh	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+bc55b778	bleedLow	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7e0049d5	bloodpoolSpread	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f1dc4178	boatspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+dd01d7fc	boost_life	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+79363db7	boost_spawn	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2645e7da	bottleboxes	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+19921f6c	boxwidthsize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+31c5dc3b	branchesfollow	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f03798d8	breathrate	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f93f09c0	broken_coconut_01	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0b06ad4f	broken_coconut_02	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+87e0bb2a	buildup	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ae06c5bd	burger_bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+56a0d9cb	burnrate	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0f88b785	camAngle	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b988815b	camSpeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a9c482e7	Can_Type_Soda	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+db57d2b7	candleheight	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+06bcfc6b	casedebriscount	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+dacc1516	chug	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5cbf5b00	closeup	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6b107d39	ClucklessWonder_Bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6c2cec5d	contact2	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+509d8db7	contactDrops	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7c6b362f	contactDropSCALE	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+85005c27	contactSplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2e156c5d	coral_height	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+64e0a6e5	coral_thickness	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+134be90b	corecount	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+668f9425	countMult	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9214b160	countmultiplier	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e420eadd	currradius	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fc7e7ee4	curvedGlass	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5bfd58c4	curvedpipe	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2607f41e	damage2	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1caa2a7a	decalanim	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5b534969	dimCherry	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1c1758e8	disablebranches	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+110589a7	disabledebris	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cf508233	disabledecals	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+df7c3e79	disabledistort	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+bd8a0822	disablemotes	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7600dc02	disablesmoke	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9d37e176	disablesparks	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ae49dc58	disintegrate	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a2d46f56	drip	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+82e2677a	dripOrPour	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6f878be0	drips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c0d61993	droplets	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a1f18c70	dryness	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+65c8da7f	dsutopacity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+330a5f5e	dust_life	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+42e40126	dust_opacity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+4f9da664	dustfall	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2ce8cf6b	dustopacity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2e1b0ea9	dustsize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+eda4affc	dustspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cfdc61ea	dusttransparency	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1f752590	dusty	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2b8287f4	effectAngular	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+701c67d2	effectangularspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+af173001	embers	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3e3dacf1	emission	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b4217692	emitContactDrips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+19f3a30d	emitContactRipples	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+016724ff	emitContactSplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a38749de	emitHandsDrips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8f0ffae8	emitHandsSplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+091a6572	emitInterior	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e78f7f5e	emitLimbsDrips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b05a9360	emitLimbsSplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6ae9f092	emitTankDrips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+32e9d9ca	emitTankSplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+04331848	emittersize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c39c6601	end_fade	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8a5dac07	end_shift	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b9a1179f	engulf	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b638e2d6	exhaleWispy	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+dc7db0d1	FaceDropSCALE_FEM	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5e04b652	FaceDropSCALE_MAL	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d3a8129b	faceFrontTips_FEM	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f4054205	faceFrontTips_MAL	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2a4a310e	faceSideCheeks_FEM	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+145a4a58	faceSideCheeks_MAL	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+de76c845	faceSideJawline_FEM	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a187a5eb	faceSideJawline_MAL	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6d891a3c	faceSplash_FEM	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+83bb0490	faceSplash_MAL	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+828b2588	fillgrow	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a4a7ca60	Fire_Spread_Radius	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9782da93	fireball_scale	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3f43bed1	fireballposition	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3e149d6a	fizzle	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1d7674ac	flame_height	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d1f93ad9	flaresize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3ba0ec69	flashsize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+67732ec9	fliestarget	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7baf08a8	flower_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5109f0b7	fluidLevel	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2e3b7888	foam_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+93541fde	foambits	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7b135d10	foamcontroll	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6efcbf1b	foamsize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+80a96314	fogdensity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+be3fa78b	fogonly	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+44cb4ac9	fogRadius	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a68cd2ea	gasFade	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8a579787	glass_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1cee4208	grinder	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1d637c60	groundCull	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+89a858e5	groundspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+78958471	handDrips_L	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+20f65538	handDrips_R	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+72ce6c4c	handDropSCALE_L	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1da941f3	handDropSCALE_R	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+596de29b	handShake_L	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c6163be6	handShake_R	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2d1ef634	handsplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fb541c05	handSplash_L	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ded162f4	handSplash_R	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cc8315aa	haze_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2cc3c399	headangle	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+45cfe2ae	height_w	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1ba7f50d	heightcull	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a6a65201	heightReduce	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8955a1e9	hidefireball	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3485ca6f	highflowtimer	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b85c82f9	holesize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9c9d74d9	insideburger	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cb9785a6	inv_depth	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ba824b10	isExpand	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+88e611f2	lavatrail	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+116af9d9	leaf_length	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0f5263d1	leaf_length_reduction	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e87b08e2	leave_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c05ea413	leaves_size	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+809bac14	lenght	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f31ddedc	less_bubble	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+028c159a	less_height	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+249f8629	less_size	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2a8c9517	less_spread	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+60fb2c77	lesscount	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+33c4fd04	lettuce	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9cdddc4b	lifespan	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fb3b1b84	light_intensity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e0445cf3	light_range	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+48112beb	lightanimate	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1731b411	lightsIntensitydecrease	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8b2d8f05	liquidAmount	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c04ab957	long_trail	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+81fd9d76	misfire	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+26a85496	mistemitterposition	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b0860e76	mistemitterscale	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a7ad0722	no_dust	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1ae41063	no_force	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fd5c1fe7	no_sparks	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+05cb2e0b	nodust	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+27ebac66	nofoam	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+3b73977f	nograss	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+658c3b78	noleaves	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+23db308d	noLight	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+98479c50	nonplantain	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5113d286	nosplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5917bb93	nospread	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ef106fcc	noWind	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+30295402	oarspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+62ba4f74	offBalance	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+4dd1edd5	onlywire	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6c5868ec	opague	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e5f7b493	optimise	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b6b941f2	outershell	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5c11dad6	overthetopsparks	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6cfd9a13	panelAttached	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+884446c7	panelDeform	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fac631ad	ped_size	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1f2d9c25	pentagram	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f613cfdb	petal_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e9810dcb	petal_stretch	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7eb8fd4b	pickle	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0d59b0c4	plastic_pot_type	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+59283274	portallightning	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cf78cedf	pos_inherit	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+477222d5	position_left	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d092adaa	position_right	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8e0058bf	poweronoff	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+50e89166	preroll	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+45770747	proportional	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6ab217a4	pStretch	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6bf26c1c	pyroHeight	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5353aa66	pyroLights	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0648500a	randomcolors	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+236a2c09	randomcolours	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ac77b3b5	randomRot	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+defcc9d2	randomRotAlt	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d6eaa4ce	reduceexposure	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+39c5f305	reducesize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ab36eb2a	reject_scale	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+da6c2e25	revchicken	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7e887cd8	rippleDensity	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+56806e53	rotspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5d5cec03	rough	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+6f2ed1c1	screen_b	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a82a43b7	screen_f	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+25853e6b	screen_l	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1df52f27	screen_r	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+cb4d914a	seedhead	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+4055960d	short_trail	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+31fa37aa	shortduration	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+f453ed46	shorten	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+bc294213	shutoff	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+031d8ab8	sizeStart	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5d0d7ad0	slump	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+aa477736	smokeonly	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ed2ba728	smokesize	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9b0503ee	smolder	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c67929a9	soak	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2f00738b	solder	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5fe05663	spawn_boost	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+82b6875e	speed_d	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ead9a835	speed_d_hi	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b71932f9	speed_d_lo	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d6b2c7cf	speed_hi	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1aceb730	speed_l	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+47ef2c5d	speed_l_hi	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+bf5a975a	speed_l_lo	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+94dbbfa6	speed_lo	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9a3d360b	speed_o	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c1200430	speed_r	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b664ee5a	speed_u	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+76f00e50	speed_u_hi	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ff7680dc	speed_v	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+ee1466f5	speed_v_hi	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+7f446a73	speed_v_lo	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+94b93d56	splatter	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a7d0f26b	spraysizereduce	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+9a5a1b9f	spurt	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8f3806f3	sputter	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b5448572	squeal	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2a973790	squeeze	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b695ba0c	srength	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+582266c0	staticbees	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+364d5ebf	Subsandwich_Bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+5bb959a4	surfacesplash	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+4c454eab	swirl	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8047f6d1	swirling	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+34f87a0e	swirlingdust	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+990d9aef	temp2	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+51028ad6	temp3	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+aee6614d	thigh	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+087f5287	tiledebris_off	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+80073786	tint_murky	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0e6a8ca4	tint_ocean	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2f6ebe62	tomato	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b151f88a	trailLength	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b14972be	trailonly	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+0028ff20	transparancy	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+dc1fbe7a	typeChips	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d97a0b25	typeDonut	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b9efd3db	upward	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e210e561	upwardFlip	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+dbb6a6f4	variant_1_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+22ca0a87	variant_2_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e442d58a	variant_3_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+b9b8d592	variant_4_count	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+e25cfaa1	vegan_bun	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+4b4815fc	veh_size	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+702e1933	velocty	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+2c276436	waffle	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+c80a343c	waterLevel	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+15be8fc8	waterspeedxy	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+942ed82a	waterspeedz	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+416a725e	weedleaf	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+aa03196e	wheelangle_dir	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+760e1b35	wheelangle_skid	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1ebdf2b3	wideness	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+59f77f64	windless	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8fb94b6e	windsim	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+1d035c26	windstrong	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+53606e9e	wingDeform	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+98055073	wrappedCount	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+8767fe67	wrappedWidth	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+fcc732fd	x_width	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+bc7afe43	xnegoffset	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+a9c39adf	y_length	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+d2b8961f	ynegoffset	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+826eeee7	zspeed	other	lower	particle evolution name: plain text in the evolution lists of the particle effect files, stored next to its hash	own research (string scan)	Xbox 1.0.2.1
+da123719	curlNoiseStrengthKFP	other	exact	field: curve member of the particle behaviour ptxu_Noise (offset 0x8) in the reflection data of the executable; the curve itself is registered as ptxu_Noise:m_curlNoiseStrengthKFP, and the sibling fields referenceSpace, keyframeMode, keepConstantSpeed and offsetMode are already named	own research (naming pattern)	Xbox 1.0.2.1
+de748af4	ptxu_Noise:m_curlNoiseStrengthKFP	other	lower	particle keyframe property: the hash is registered by the executable as a curve of ptxu_Noise, its only curve; the field name curlNoiseStrengthKFP matches the exact-case hash of the same member	own research (naming pattern)	Xbox 1.0.2.1
+87ecaf8d	bUseLinearAccuracyModel	other	exact	field: plain text element name in the ped distraction modifiers file (peddistraction.meta); the same exact-case hash is registered in the parameter table of the executable	own research (string scan)	Xbox 1.0.2.1
+88344337	DistractionFiringAmount	other	exact	field: float member of the weapon accuracy record (struct e771fedc) registered in the executable at offset 0x70; sits with DistractionDecayModifier, EnableFiringDistraction and FiringDistractionTime; the executable adds it to the distraction value on each shot	own research (naming pattern)	Xbox 1.0.2.1
+9341e947	FirstPersonScopeAccuracySpread	other	exact	field: float member of the weapon accuracy record (struct e771fedc) registered in the executable at offset 0x34; same form as AccuracySpread; the executable uses it as the base spread when aiming through a first-person scope	own research (naming pattern)	Xbox 1.0.2.1
+3c6cf97f	fMaxWeaponSpread_Longarm_SuppressiveFire	other	exact	field: plain text element name in the ped distraction modifiers file (peddistraction.meta); the same exact-case hash is registered in the parameter table of the executable	own research (string scan)	Xbox 1.0.2.1
+5f6b216d	fMaxWeaponSpread_Shortarm_SuppressiveFire	other	exact	field: plain text element name in the ped distraction modifiers file (peddistraction.meta); the same exact-case hash is registered in the parameter table of the executable	own research (string scan)	Xbox 1.0.2.1
+c50edf2d	PrecisionAimAccuracySpread	other	exact	field: float member of the weapon accuracy record (struct e771fedc) registered in the executable at offset 0x38; same form as AccuracySpread; the executable uses it as the base spread for precision aim	own research (naming pattern)	Xbox 1.0.2.1
+00c67c37	recoilpenalty	other	lower	weapon attribute name: value of the Name key in weapon attribute records; the executable looks it up with this constant in the function that returns the already named field RecoilPenalty and scales that field by it	own research (naming pattern)	Xbox 1.0.2.1
+d54c90e3	SuppressiveFireAccuracySpread	other	exact	field: float member of the weapon accuracy record (struct e771fedc) registered in the executable at offset 0x28; follows AccuracySpread and is the base spread the executable uses for suppressive fire	own research (naming pattern)	Xbox 1.0.2.1
+42cb0cd7	EAR_PINNA_LEFT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+a23a0831	EAR_PINNA_RIGHT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+5e516583	SPINE0_LEFT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+93a658c2	SPINE0_RIGHT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+0e514ffb	SPINE1_LEFT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+0c84aefa	SPINE1_RIGHT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+9ccb4b29	SPINE2_LEFT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+3b720804	SPINE2_RIGHT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+c0a1b2c2	SPINE3_LEFT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+f98afb55	SPINE3_RIGHT	other	lower	collision material name: plain text in the material table of common.rpf; the lower-case hash is a body part key in the blood effect tables	own research (string scan)	Xbox 1.0.2.1
+8babe5a3	SKEL_L_Acromion	other	lower	ped bone: the hash is a bone in the collision body data of the male and female ped and a bone key in the blood effect tables; the name is in the project's bone name table, both sides match and the bone carries the clavicle material	https://github.com/Atlantic1929/LeonidaWalker	Xbox 1.0.2.1
+f7b787d4	SKEL_R_Acromion	other	lower	ped bone: the hash is a bone in the collision body data of the male and female ped and a bone key in the blood effect tables; the name is in the project's bone name table, both sides match and the bone carries the clavicle material	https://github.com/Atlantic1929/LeonidaWalker	Xbox 1.0.2.1
+e2819189	distancedeltam	other	lower	field: member of the definition of the weapon component type variation (offset 0xc); the executable squares the value and uses it as the distance moved, in metres, that triggers a new random pick; siblings are orientationdeltadegrees and mindistancefromcamera	own research (naming pattern)	Xbox 1.0.2.1
+b5c42d1a	mindistancefromcamera	other	lower	field: member of the definition of the weapon component type variation (offset 0x14); the executable squares the value and compares it with the distance to the camera; siblings are distancedeltam and orientationdeltadegrees	own research (naming pattern)	Xbox 1.0.2.1
+049c4863	default_ped_variation	audio	lower	audio object name: key of one of the two definitions of the component type variation in the game sound data; this one is used by a component list that does not belong to a weapon, and the other one matches default_weapon_variation	own research (naming pattern)	Xbox 1.0.2.1
+a6748e4b	default_weapon_variation	audio	lower	audio object name: key of one of the two definitions of the component type variation in the game sound data; this one is used by the component lists of the weapons, and the other one matches default_ped_variation	own research (naming pattern)	Xbox 1.0.2.1
+6f0a89d4	le_none	other	lower	light emitter type name: value of emitterTypeHashName in light data; the executable compares the field with this constant and creates no emitter model when it matches; other values are le_ names such as le_bulb_reflector_01	own research (naming pattern)	Xbox 1.0.2.1
